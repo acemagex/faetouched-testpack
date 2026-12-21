@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "kind": "heddle:block_blob",
+  "blocks": "#faetouched:veins/tin",
+  "max_size": 64,
+  "unbreakable": true,
+  "floor": "ore",
+  "numbers": {
+    "richness": {
+      "type": "random",
+      "min": 0,
+      "max": 100,
+      "whole": true
+    }
+  },
+  "shown": [
+    "richness"
+  ],
+  "reveal": {
+    "colour": 943773896,
+    "style": "outline",
+    "edges": "near",
+    "flat_joins": false,
+    "width": "thin"
+  },
+  "sequence": "faetouched:vein/tier1"
+}

@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": [
+    "alexscaves:abyssal_chasm",
+    "alexscaves:forlorn_hollows",
+    "alexscaves:primordial_caves"
+  ],
+  "features": [
+    "alexscaves:deep_one_ruins",
+    "alexscaves:forlorn_posts",
+    "alexscaves:forlorn_ruins",
+    "alexscaves:caveman_house"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "target": "faetouched:h8_alembic",
+  "inputs": {
+    "ore": "minecraft:raw_iron",
+    "brine": { "fluid": "minecraft:water" }
+  },
+  "carry": [
+    { "quale": "faetouched:h3_purity", "to": ["minecraft:iron_ingot"],
+      "number": { "type": "sum", "terms": [
+        { "type": "product", "factors": [ { "type": "qualia:quale", "quale": "faetouched:h3_purity", "subject": "ore" }, 0.6 ] },
+        { "type": "product", "factors": [ { "type": "qualia:quale", "quale": "faetouched:h3_purity", "subject": "brine" }, 0.4 ] } ] } }
+  ]
+}

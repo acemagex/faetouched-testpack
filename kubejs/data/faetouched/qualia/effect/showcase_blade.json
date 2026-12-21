@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "quale": "faetouched:showcase_temper",
+  "on": {
+    "items": ["minecraft:iron_sword"],
+    "slots": "mainhand"
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "operation": "add_value",
+      "when": { "at_least": "brittle" },
+      "number": {
+        "type": "if",
+        "condition": { "type": "qualia:quale_is", "quale": "faetouched:showcase_temper", "exactly": "brittle" },
+        "then": -2,
+        "else": {
+          "type": "sum",
+          "terms": [
+            { "type": "product", "factors": [ { "type": "qualia:quale", "quale": "faetouched:showcase_purity" }, 0.05 ] },
+            {
+              "type": "curve",
+              "input": { "type": "qualia:quale", "quale": "faetouched:showcase_temper" },
+              "points": [[3, 0], [4, 1.5], [5, 3.0]]
+            },
+            {
+              "type": "if",
+              "condition": {
+                "type": "all",
+                "conditions": [
+                  { "type": "qualia:quale_is", "quale": "faetouched:showcase_marks", "has": "moonlit" },
+                  { "type": "compare", "left": { "type": "time_of_day" }, "op": ">=", "right": 13000 }
+                ]
+              },
+              "then": 3,
+              "else": 0
+            },
+            {
+              "type": "if",
+              "condition": { "type": "qualia:quale_is", "quale": "faetouched:showcase_marks", "has": "royal_ward" },
+              "then": 2,
+              "else": {
+                "type": "if",
+                "condition": { "type": "qualia:quale_is", "quale": "faetouched:showcase_marks", "has": "strong_ward" },
+                "then": 1,
+                "else": 0
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "operation": "add_value",
+      "when": { "at_least": "spring" },
+      "through": { "points": [[4, 0.2], [5, 0.5]] }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+name = "Unium"
+filename = "unium-neoforge-1.21.1-2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "965c80053b5434407b0eddce1697ad9b15dd008e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10325311
+project-id = 1771317

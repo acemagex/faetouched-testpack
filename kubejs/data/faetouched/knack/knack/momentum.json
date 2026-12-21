@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "behaviour": "knack:ramp",
+  "settings": { "max_multiplier": 2.5, "ramp_ticks": 600, "grace_ticks": 20, "step": 0.25, "worn_max_multiplier": 2, "block_bonus_ticks": 6 },
+  "cost": {
+    "when": "block",
+    "amount": { "type": "if", "condition": { "type": "compare", "left": { "type": "knack:charge" }, "op": ">", "right": 2 }, "then": 1 }
+  },
+  "sounds": { "full": "minecraft:block.note_block.chime" },
+  "cues": { "meter": "#FF55AAFF", "meter_full": "#FFFFC020" }
+}

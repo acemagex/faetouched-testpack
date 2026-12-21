@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "entities": ["minecraft:sheep"],
+  "inherit": ["faetouched:showcase_marks"],
+  "carry": [
+    {
+      "quale": "faetouched:showcase_vigour",
+      "from": ["parent_a", "parent_b"],
+      "aggregate": "mean"
+    }
+  ]
+}

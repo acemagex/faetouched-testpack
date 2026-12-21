@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "quale": "faetouched:h13_edge",
+  "on": {
+    "items": ["minecraft:netherite_sword"],
+    "slots": "mainhand"
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "operation": "add_value",
+      "number": {
+        "type": "sum",
+        "terms": [
+          {
+            "type": "product",
+            "factors": [
+              { "type": "qualia:quale", "quale": "faetouched:h13_edge" },
+              0.1
+            ]
+          },
+          { "type": "light", "kind": "sky" }
+        ]
+      }
+    }
+  ]
+}

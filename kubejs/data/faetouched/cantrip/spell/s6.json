@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "gem": "faetouched:j5",
+  "tags": [
+    "cantrip:movement",
+    "cantrip:arcane"
+  ],
+  "damage_types": [
+    "cantrip:arcane"
+  ],
+  "level": 1,
+  "stats": {
+    "range": 12,
+    "max_charges": 5,
+    "cooldown": 60,
+    "recovery": 10
+  },
+  "recharge": "faetouched:workhorse",
+  "cast": {
+    "piece": "cantrip:blink"
+  }
+}

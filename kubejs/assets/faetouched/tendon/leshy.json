@@ -1,0 +1,114 @@
+{
+  "entity": "faetouched:leshy",
+  "top": "leshy",
+  "lower": [
+    "body",
+    "left_leg",
+    "right_leg"
+  ],
+  "crouch": 1.25,
+  "off_during": [
+    "animation.leshy.jump",
+    "animation.leshy.jump_stand"
+  ],
+  "limbs": {
+    "left_leg": {
+      "kind": "leg",
+      "upper": "left_leg",
+      "bend": "left_shin",
+      "end": "left_foot",
+      "points": "forward",
+      "sole": [
+        -8,
+        8
+      ],
+      "width": 8
+    },
+    "right_leg": {
+      "kind": "leg",
+      "upper": "right_leg",
+      "bend": "right_shin",
+      "end": "right_foot",
+      "points": "forward",
+      "sole": [
+        -8,
+        8
+      ],
+      "width": 8
+    },
+    "left_arm": {
+      "kind": "arm",
+      "upper": "left_arm",
+      "bend": "left_forearm",
+      "end": "left_hand",
+      "points": "back",
+      "tips": [
+        [
+          -19,
+          10,
+          -6.5
+        ],
+        [
+          -19,
+          10,
+          -1.5
+        ],
+        [
+          -12,
+          13,
+          -6.5
+        ]
+      ],
+      "fold": 125,
+      "palm": [
+        [
+          -14,
+          21,
+          -7
+        ],
+        [
+          -14,
+          26,
+          -1
+        ]
+      ]
+    },
+    "right_arm": {
+      "kind": "arm",
+      "upper": "right_arm",
+      "bend": "right_forearm",
+      "end": "right_hand",
+      "points": "back",
+      "tips": [
+        [
+          19,
+          10,
+          -6.5
+        ],
+        [
+          19,
+          10,
+          -1.5
+        ],
+        [
+          12,
+          13,
+          -6.5
+        ]
+      ],
+      "fold": 125,
+      "palm": [
+        [
+          14,
+          21,
+          -7
+        ],
+        [
+          14,
+          26,
+          -1
+        ]
+      ]
+    }
+  }
+}

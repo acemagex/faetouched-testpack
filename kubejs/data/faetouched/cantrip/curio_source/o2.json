@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "items": [
+    "faetouched:cantrip_o2"
+  ],
+  "effect": "faetouched:chain",
+  "on": "cantrip:break",
+  "as": "caster",
+  "include_free": true,
+  "cooldown": 30
+}

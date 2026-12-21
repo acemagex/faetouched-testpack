@@ -50,7 +50,7 @@ ClientEvents.tick(function (event) {
   if (!bsc.warned && (window.getWidth() != BSC_WIDTH || window.getHeight() != BSC_HEIGHT)) {
     bsc.warned = true
     Client.player.tell('[biomeshots] The window is ' + window.getWidth() + 'x' + window.getHeight() + ', not ' + BSC_WIDTH + 'x' + BSC_HEIGHT +
-      ' (maximized?). Shots are saved at that size. For smaller files: /biomeshots stop, un-maximize the window, start again.')
+      ' (maximized?). Shots are saved at that size. For smaller files: /biome shots stop, un-maximize the window, start again.')
   }
 
   var seq = Number(S.get('seq'))

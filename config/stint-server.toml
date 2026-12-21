@@ -1,0 +1,7 @@
+[patterns]
+	#The data folder /stint pattern save writes in, from the game's folder: one that is loaded as a data pack.
+	#The default is the one KubeJS loads. A pattern pack:ember goes to <folder>/pack/stint/pattern/ember.json.
+	folder = "kubejs/data"
+	#The namespace a pattern named without one is given ("ember" becomes "<namespace>:ember").
+	#Empty: a pattern must be named with its namespace.
+	namespace = "faetouched"

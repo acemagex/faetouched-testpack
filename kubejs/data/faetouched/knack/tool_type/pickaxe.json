@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "stacks": { "type": "heddle:tool_can", "ability": "pickaxe_dig" },
+  "order": 100,
+  "slots": [
+    {
+      "id": "active",
+      "kind": "active",
+      "source": "conferred",
+      "knacks": ["faetouched:momentum", "faetouched:surge"]
+    }
+  ]
+}

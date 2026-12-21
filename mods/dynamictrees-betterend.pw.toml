@@ -1,13 +1,13 @@
-name = "Dynamic Trees - BetterEnd"
-filename = "dtbetterend-1.21.1-2.2.0.jar"
+name = "Dynamic Trees for Better End"
+filename = "dtbetterend-1.21.1-2.4.0h2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hsutGSf2/versions/khjt7tGj/dtbetterend-1.21.1-2.2.0.jar"
+url = "https://cdn.modrinth.com/data/hsutGSf2/versions/6uYWrTlK/dtbetterend-1.21.1-2.4.0h2.jar"
 hash-format = "sha512"
-hash = "3c3a5270b475c3774d43030f2412fc1aae56b2092d904c87a0e28c4891556fb10d114bb7f906472bd21f485a3d21f9e021efc6c2f1cb245deddf027db16daca4"
+hash = "5fce23f70157736dd3d9dda77db582bfeee4adc42f5cd1600143e833c1050db5b8c8206254af83627007b7052646c84e60428fe6d0d7e9698b62072d21f0cfc3"
 
 [update]
 [update.modrinth]
 mod-id = "hsutGSf2"
-version = "khjt7tGj"
+version = "6uYWrTlK"

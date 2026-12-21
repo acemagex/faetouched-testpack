@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "entities": [
+    "faetouched:cantrip_e3"
+  ],
+  "resistances": {
+    "cantrip:arcane": 50,
+    "cantrip:fire": -25
+  }
+}

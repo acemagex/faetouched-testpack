@@ -1,0 +1,6 @@
+{
+  "format": 1,
+  "immunities": {
+    "cantrip:poison": 100
+  }
+}

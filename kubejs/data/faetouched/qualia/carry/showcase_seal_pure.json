@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "target": "faetouched:showcase_seal_pure",
+  "carry": [
+    {
+      "quale": "faetouched:showcase_purity",
+      "from": ["faetouched:silver_ingot"],
+      "aggregate": "lowest",
+      "to": ["faetouched:sidhe_silver_ingot"]
+    },
+    {
+      "quale": "faetouched:showcase_marks",
+      "value": ["silvered", "strong_ward"],
+      "to": ["faetouched:sidhe_silver_ingot"]
+    }
+  ]
+}

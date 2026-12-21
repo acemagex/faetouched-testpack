@@ -1,13 +1,13 @@
 name = "Chunks Fade In"
-filename = "chunksfadein-neoforge-3.0.26-1.21.jar"
+filename = "chunksfadein-neoforge-3.0.30-1.21.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/JaNmzvA8/versions/XmAhOrYE/chunksfadein-neoforge-3.0.26-1.21.jar"
+url = "https://cdn.modrinth.com/data/JaNmzvA8/versions/QEJbupfX/chunksfadein-neoforge-3.0.30-1.21.jar"
 hash-format = "sha512"
-hash = "4ffa71b146ef8959530d1612c9b370e101b43b72a46c81a838765ea62b318d8ae10988487d6b9b03b01aacf1de7a5f48cc690827f214b513fc86976a9a308cb4"
+hash = "9a53c960fa93b454f32b89de9e396b87f52a944b06856936dec8301a68465791f9c6f61c1e18eef943afcb3824c508b52d3775b982b8676514c145b4ae9f5d02"
 
 [update]
 [update.modrinth]
 mod-id = "JaNmzvA8"
-version = "XmAhOrYE"
+version = "QEJbupfX"

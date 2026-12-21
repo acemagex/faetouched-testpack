@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "shape": "percentage",
+  "carriers": ["item"],
+  "combine": "weighted",
+  "name": { "text": "H11 purity" }
+}

@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "entities": ["minecraft:witch"],
+  "spawn_types": ["conversion"],
+  "outcome": { "type": "if",
+    "condition": { "type": "qualia:quale_is", "quale": "faetouched:h8_vigour", "at_least": 1 },
+    "then": { "type": "qualia:set_quale_from_number", "quale": "faetouched:h8_toughness", "number": 5 } }
+}

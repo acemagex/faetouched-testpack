@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "quale": "faetouched:h10_toughness",
+  "on": {
+    "entities": [
+      "minecraft:zombie"
+    ]
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "operation": "add_multiplied_base",
+      "through": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            100,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "operation": "add_value",
+      "through": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            100,
+            4
+          ]
+        ]
+      }
+    }
+  ]
+}

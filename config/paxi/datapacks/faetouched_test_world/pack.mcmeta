@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Faetouched Test: the test world type, whose worlds run the pack's automatic tests on load (B-090)"
+  }
+}

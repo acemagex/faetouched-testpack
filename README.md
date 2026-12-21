@@ -1,6 +1,6 @@
 # Faetouched test pack
 
-A self-updating test copy of Faetouched, a Minecraft 1.21.1 modpack on NeoForge, for friends who help test it. It's built from the pack's private repository by `tools/testpack.js`; don't edit files here by hand.
+A self-updating test copy of [Faetouched](https://github.com/acemagex/Faetouched), a Minecraft 1.21.1 modpack on NeoForge, for playtesters and contributors. It's built from the public [acemagex/Faetouched](https://github.com/acemagex/Faetouched) repository by `tools/testpack.js` (including bundled jars for the custom systems suite and Faetouched Fixes); don't edit files here by hand.
 
 ## Install (once)
 

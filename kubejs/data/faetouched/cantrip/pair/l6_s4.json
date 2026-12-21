@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "spell": "faetouched:s4",
+  "glyph": "faetouched:l6",
+  "add_children": {
+    "each_pulse": [
+      {
+        "piece": "cantrip:status",
+        "status": "faetouched:rooted"
+      }
+    ]
+  }
+}

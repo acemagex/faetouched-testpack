@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "entities": ["minecraft:witch"],
+  "spawn_types": ["conversion"],
+  "outcome": {
+    "type": "if",
+    "condition": {
+      "type": "qualia:quale_is",
+      "quale": "faetouched:showcase_vigour",
+      "at_least": 0.1
+    },
+    "then": [
+      {
+        "type": "qualia:set_quale",
+        "quale": "faetouched:showcase_marks",
+        "carrier": "entity",
+        "mode": "add",
+        "value": "dusk"
+      },
+      {
+        "type": "qualia:set_quale_from_number",
+        "quale": "faetouched:showcase_vigour",
+        "carrier": "entity",
+        "number": {
+          "type": "clamp",
+          "min": 0,
+          "max": 10,
+          "value": {
+            "type": "sum",
+            "terms": [
+              { "type": "qualia:quale", "quale": "faetouched:showcase_vigour", "carrier": "entity" },
+              2.0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

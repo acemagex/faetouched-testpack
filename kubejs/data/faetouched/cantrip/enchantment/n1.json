@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "break_effect": [
+    {
+      "piece": "cantrip:damage",
+      "element": "cantrip:arcane",
+      "amount": 6
+    }
+  ]
+}

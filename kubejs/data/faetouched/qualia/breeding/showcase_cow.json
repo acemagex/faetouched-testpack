@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "entities": ["minecraft:cow"],
+  "inherit": ["faetouched:showcase_marks"],
+  "carry": [
+    {
+      "quale": "faetouched:showcase_vigour",
+      "from": ["parent_a", "parent_b"],
+      "aggregate": "mean"
+    }
+  ],
+  "outcome": {
+    "type": "if",
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "any",
+          "conditions": [
+            {
+              "type": "all",
+              "conditions": [
+                { "type": "qualia:quale_is", "subject": "parent_a", "quale": "faetouched:showcase_marks", "has": "silvered" },
+                { "type": "qualia:quale_is", "subject": "parent_b", "quale": "faetouched:showcase_marks", "has": "dusk" }
+              ]
+            },
+            {
+              "type": "all",
+              "conditions": [
+                { "type": "qualia:quale_is", "subject": "parent_a", "quale": "faetouched:showcase_marks", "has": "dusk" },
+                { "type": "qualia:quale_is", "subject": "parent_b", "quale": "faetouched:showcase_marks", "has": "silvered" }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chance",
+          "probability": {
+            "type": "curve",
+            "input": {
+              "type": "max",
+              "values": [
+                { "type": "qualia:quale", "subject": "parent_a", "quale": "faetouched:showcase_vigour" },
+                { "type": "qualia:quale", "subject": "parent_b", "quale": "faetouched:showcase_vigour" }
+              ]
+            },
+            "points": [[0, 0.35], [10, 0.95]]
+          }
+        }
+      ]
+    },
+    "then": {
+      "type": "qualia:set_quale",
+      "subject": "offspring",
+      "quale": "faetouched:showcase_marks",
+      "mode": "add",
+      "value": "moonlit"
+    }
+  }
+}

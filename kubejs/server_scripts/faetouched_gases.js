@@ -4275,3 +4275,33 @@ ServerEvents.commandRegistry(function (event) {
       .then(GasCommands.argument('gas', GasWord.word())
         .executes(function (ctx) { return place(ctx, GasInt.getInteger(ctx, 'layers'), String(GasWord.getString(ctx, 'gas'))) }))))
 })
+
+// --- Heddle's medium interface (B-096; suite/heddle/docs/medium.md and scripts.md) ---
+// This engine answers Heddle's medium interface until the gas engine is ported into its own mod (Effluvia, phase 3a),
+// so a suite mod emits gas here without naming this script. A small adapter: it changes nothing above. Emitting places
+// whole 125 mB layers at the cell and around it (gasAdd's own spread, as the vent does); a reading is the cell's gas;
+// the engine stores no data on its cells, so readings are always the default (Heddle reports them so). "Simulating" is
+// whether the cell's chunk ticks, which is where this engine steps gas. The guard is safe without Heddle (or KubeJS's
+// HeddleEvents) and in the gas tests' stub, which defines neither.
+function gasMediumEmit(level, pos, stack, simulate) {
+  var gi = GAS_BY_FLUID.get(stack.getFluid())
+  if (gi == null) return 0
+  gi = Number(gi)
+  var layers = Math.floor(Number(stack.getAmount()) / GAS_LAYER_MB)
+  if (layers <= 0) return 0
+  if (simulate) return Math.min(layers, gasAddRoom(level, pos, gi)) * GAS_LAYER_MB
+  return (layers - gasAdd(level, pos, gi, layers)) * GAS_LAYER_MB
+}
+function gasMediumRead(level, pos) {
+  var code = gasCell(level, pos)
+  if (code < 0) return null
+  return new GasFluidStack(GASES[code >> 4].fluid, (code & 15) * GAS_LAYER_MB)
+}
+if (typeof HeddleEvents !== 'undefined') {
+  HeddleEvents.medium(function (e) {
+    e.engine('faetouched:gases')
+      .emit(function (level, pos, stack, simulate) { return gasMediumEmit(level, pos, stack, simulate == true) })
+      .read(function (level, pos) { return gasMediumRead(level, pos) })
+      .simulating(function (level, pos) { return level.shouldTickBlocksAt(pos) == true })
+  })
+}

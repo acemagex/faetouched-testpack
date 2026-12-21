@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "target": "faetouched:showcase_bind_ward",
+  "carry": [
+    {
+      "quale": "faetouched:showcase_purity",
+      "from": ["minecraft:iron_sword"],
+      "aggregate": "lowest",
+      "to": ["minecraft:iron_sword"]
+    },
+    {
+      "quale": "faetouched:showcase_temper",
+      "from": ["minecraft:iron_sword"],
+      "aggregate": "lowest",
+      "to": ["minecraft:iron_sword"]
+    },
+    {
+      "quale": "faetouched:showcase_marks",
+      "from": ["minecraft:iron_sword", "faetouched:sidhe_silver_ingot"],
+      "aggregate": "union",
+      "to": ["minecraft:iron_sword"]
+    }
+  ]
+}

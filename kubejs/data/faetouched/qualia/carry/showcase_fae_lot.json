@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "target": "faetouched:showcase_fae_lot",
+  "carry": [
+    {
+      "quale": "faetouched:showcase_marks",
+      "from": ["minecraft:amethyst_shard"],
+      "aggregate": "pick_each",
+      "to": ["minecraft:amethyst_shard"]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "target": "faetouched:h4_run_ore",
+  "carry": [
+    { "quale": "faetouched:h3_purity", "from": ["minecraft:raw_iron"], "aggregate": "lowest", "to": ["minecraft:iron_ingot"] }
+  ]
+}

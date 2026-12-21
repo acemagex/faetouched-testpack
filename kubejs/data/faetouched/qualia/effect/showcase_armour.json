@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "quale": "faetouched:showcase_vigour",
+  "on": {
+    "items": ["#faetouched:showcase_linings"],
+    "slots": "armor"
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "operation": "add_value",
+      "when": { "at_least": 0.1 },
+      "through": { "points": [[0, 0], [10, 8]] }
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "operation": "add_value",
+      "when": { "at_least": 0.1 },
+      "through": { "points": [[0, 0], [10, 3]] }
+    }
+  ]
+}

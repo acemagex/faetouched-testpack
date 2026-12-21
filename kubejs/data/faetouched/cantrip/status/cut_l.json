@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "stacking": "refresh",
+  "duration": 100,
+  "boon": {
+    "resistances": {
+      "cantrip:lightning": -25
+    }
+  }
+}

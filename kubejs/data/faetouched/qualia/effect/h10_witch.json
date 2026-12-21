@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "quale": "faetouched:h10_toughness",
+  "on": {
+    "entities": [
+      "minecraft:witch"
+    ]
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "operation": "add_value",
+      "through": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            100,
+            5
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "cooldown": 100,
+  "break_effect": [
+    {
+      "piece": "cantrip:self",
+      "do": [
+        {
+          "piece": "cantrip:ward",
+          "amount": 1,
+          "up_to": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "shape": { "type": "labels", "labels": ["a", "b", "weak", "strong"], "groups": [["weak", "strong"]] },
+  "carriers": ["item", "fluid"],
+  "combine": { "rule": "union", "min_share": 10 },
+  "name": { "text": "Marks" },
+  "colour": "#9FB0C8"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "minecraft:monster_room",
+    "minecraft:monster_room_deep",
+    "minecraft:desert_well",
+    "minecraft:fossil_upper",
+    "minecraft:fossil_lower",
+    "supplementaries:cave_urns",
+    "yungsbridges:bridge_list"
+  ]
+}

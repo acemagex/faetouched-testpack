@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "quale": "faetouched:h11_coat",
+  "on": { "entities": ["minecraft:cow"] },
+  "tint": [ { "when": { "has": "silver" }, "colour": "#E040C0" } ],
+  "overlays": [ { "when": { "has": "moonlit" }, "texture": "faetouched:textures/entity/h11_cow_moonlit.png", "render": "emissive" } ],
+  "name": [ { "when": { "has": "silver" }, "text": { "text": "Silver Cow" } } ]
+}

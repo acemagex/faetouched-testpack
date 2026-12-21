@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "spell": "faetouched:s5",
+  "glyph": "faetouched:l3",
+  "triggers": [
+    {
+      "on": "cantrip:summon_lost",
+      "as": "owner",
+      "match": {
+        "reason": "killed"
+      },
+      "include_free": false,
+      "do": [
+        {
+          "piece": "cantrip:burst",
+          "radius": 2,
+          "on_hit": [
+            {
+              "piece": "cantrip:damage",
+              "element": "cantrip:physical",
+              "amount": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

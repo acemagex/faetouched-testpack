@@ -1,0 +1,13 @@
+name = "Keeper Wisps"
+filename = "keeper-wisps-1.0.4+1.21.1+neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1l6SUAKR/versions/BFA7aSqi/keeper-wisps-1.0.4%2B1.21.1%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "5cc63b3024d631210e559d4bfb7e58f41a2d94468bf88ca890a9f9c47cf92630cd20f58b5c0df1c45b42d27d5a54daab84222dfec63d72ce59d7f6b3153d1e83"
+
+[update]
+[update.modrinth]
+mod-id = "1l6SUAKR"
+version = "BFA7aSqi"

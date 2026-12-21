@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "spell": "faetouched:s4",
+  "glyph": "faetouched:l4",
+  "stats": {
+    "duration": {
+      "flat": 60
+    }
+  }
+}

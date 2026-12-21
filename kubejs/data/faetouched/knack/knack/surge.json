@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "behaviour": "knack:burst",
+  "settings": { "multiplier": 8, "duration_ticks": 100, "cooldown_ticks": 600 },
+  "cost": { "when": "activation", "amount": 10 },
+  "sounds": { "start": "minecraft:block.beacon.power_select", "end": "minecraft:block.beacon.deactivate", "ready": "minecraft:block.note_block.bell" },
+  "cues": { "timer": "#FFFF8040", "cooldown": "#80FFFFFF" }
+}

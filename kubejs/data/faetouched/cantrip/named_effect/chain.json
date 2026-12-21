@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "deliver": {
+    "piece": "cantrip:chain",
+    "targets": 3,
+    "range": 5
+  },
+  "results": "on_hit"
+}

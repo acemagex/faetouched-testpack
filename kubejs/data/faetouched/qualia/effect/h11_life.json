@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "quale": "faetouched:h11_life",
+  "on": { "entities": ["minecraft:player"] },
+  "attributes": [
+    { "attribute": "minecraft:generic.max_health", "operation": "add_value", "through": { "points": [[0, 0], [100, 10]] } }
+  ],
+  "effects": [
+    { "effect": "minecraft:regeneration", "when": { "at_least": 50 }, "particles": false }
+  ]
+}

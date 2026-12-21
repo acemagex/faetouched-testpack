@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "target": "faetouched:showcase_charge_talisman",
+  "carry": [
+    {
+      "quale": "faetouched:showcase_purity",
+      "from": ["faetouched:silver_ingot"],
+      "aggregate": "lowest",
+      "to": ["minecraft:prismarine_shard"]
+    },
+    {
+      "quale": "faetouched:showcase_marks",
+      "from": ["faetouched:silver_ingot"],
+      "aggregate": "union",
+      "to": ["minecraft:prismarine_shard"]
+    }
+  ]
+}

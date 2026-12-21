@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "target": "faetouched:h13_tag",
+  "carry": [
+    {
+      "quale": "faetouched:h13_edge",
+      "from": ["minecraft:compass"],
+      "aggregate": "lowest",
+      "to": ["#minecraft:compasses"]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "shape": {
+    "type": "levels",
+    "steps": ["rough", "fair", "clean"]
+  },
+  "default": "rough",
+  "carriers": ["item"],
+  "name": { "text": "Cut" },
+  "colour": "#A8B4C4",
+  "description": { "text": "How cleanly ore or fleece was separated from waste. Unbanded: rough, fair, and clean each serve different crafts." }
+}

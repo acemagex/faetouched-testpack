@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "quale": "faetouched:h10_plating",
+  "on": {
+    "items": [
+      "minecraft:iron_helmet",
+      "minecraft:iron_chestplate"
+    ],
+    "slots": "armor"
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "operation": "add_value",
+      "through": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            100,
+            4
+          ]
+        ]
+      }
+    }
+  ]
+}

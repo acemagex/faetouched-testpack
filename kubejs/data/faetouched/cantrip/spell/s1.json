@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "gem": "faetouched:j1",
+  "tags": [
+    "faetouched:sorcery",
+    "cantrip:projectile",
+    "cantrip:fire"
+  ],
+  "damage_types": [
+    "cantrip:fire"
+  ],
+  "level": 1,
+  "stats": {
+    "damage": 6,
+    "range": 32,
+    "speed": 1.5,
+    "num_projectiles": 1,
+    "max_charges": 12,
+    "recovery": 10
+  },
+  "recharge": "faetouched:workhorse",
+  "cast": {
+    "piece": "cantrip:bolt",
+    "on_hit": [
+      {
+        "piece": "cantrip:damage"
+      }
+    ]
+  }
+}

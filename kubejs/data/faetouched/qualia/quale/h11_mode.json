@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "shape": { "type": "labels", "labels": ["multiply", "colourise", "hue_shift"] },
+  "carriers": ["entity"],
+  "name": { "text": "H11 tint mode" },
+  "colour": "#3A7BD5"
+}

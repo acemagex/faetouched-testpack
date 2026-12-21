@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "shape": { "type": "labels", "labels": ["silver", "gold"] },
+  "carriers": ["item"],
+  "combine": "union",
+  "name": { "text": "H12 marks" }
+}

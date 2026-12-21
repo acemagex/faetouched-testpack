@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:raw_iron",
+          "functions": [
+            { "function": "heddle:outcome", "outcome": { "type": "qualia:set_quale", "quale": "faetouched:h3_purity", "value": 70 } }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "quale": "faetouched:showcase_marks",
+  "on": {
+    "items": ["#faetouched:showcase_linings"],
+    "slots": "armor"
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "operation": "add_value",
+      "when": { "has": "moonlit" },
+      "number": 0.2
+    },
+    {
+      "attribute": "minecraft:generic.armor",
+      "operation": "add_value",
+      "when": { "has": "strong_ward" },
+      "number": 2
+    }
+  ]
+}

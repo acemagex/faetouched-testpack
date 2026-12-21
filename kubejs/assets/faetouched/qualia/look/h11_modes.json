@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "quale": "faetouched:h11_mode",
+  "on": { "entities": ["minecraft:cow"] },
+  "tint": [
+    { "when": { "has": "multiply" }, "colour": "#3A7BD5" },
+    { "when": { "has": "colourise" }, "mode": "colourise", "colour": "#3A7BD5" },
+    { "when": { "has": "hue_shift" }, "mode": "hue_shift", "degrees": 190, "colour": "#3A7BD5" }
+  ]
+}

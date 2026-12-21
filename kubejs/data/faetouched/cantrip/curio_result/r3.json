@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "items": [
+    "faetouched:cantrip_r3"
+  ],
+  "effect": "faetouched:linger",
+  "do": [
+    {
+      "piece": "cantrip:damage",
+      "element": "cantrip:fire",
+      "amount": 3
+    }
+  ]
+}

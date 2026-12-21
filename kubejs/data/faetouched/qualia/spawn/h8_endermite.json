@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "entities": ["minecraft:endermite"],
+  "spawn_types": ["command", "dispenser"],
+  "outcome": { "type": "qualia:set_quale_from_number", "quale": "faetouched:h8_toughness",
+    "number": { "type": "curve", "input": { "type": "faetouched:h8_progress" },
+      "points": [[0, 0], [25, 2], [60, 5], [100, 8]] } }
+}

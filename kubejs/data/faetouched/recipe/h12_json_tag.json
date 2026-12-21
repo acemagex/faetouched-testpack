@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "qualia:quale",
+      "items": "#c:ingots/iron",
+      "require": [{ "quale": "faetouched:h12_purity", "at_least": 90 }]
+    },
+    { "item": "minecraft:stick" }
+  ],
+  "result": { "id": "minecraft:iron_bars", "count": 1 }
+}

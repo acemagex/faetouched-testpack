@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "quale": "faetouched:h11_vigour",
+  "on": { "entities": ["minecraft:cow"] },
+  "glow": [ { "when": { "at_least": 95 }, "colour": "#FFD040" } ],
+  "particles": [ { "when": { "at_least": 80 }, "particle": "minecraft:happy_villager", "every": 40, "count": 2 } ]
+}

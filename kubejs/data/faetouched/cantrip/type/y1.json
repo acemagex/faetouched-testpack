@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "resistances": {
+    "cantrip:physical": 50,
+    "cantrip:fire": 50,
+    "cantrip:ice": 50,
+    "cantrip:lightning": -50
+  }
+}

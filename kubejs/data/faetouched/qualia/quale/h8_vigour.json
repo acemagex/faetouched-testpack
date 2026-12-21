@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "shape": "percentage",
+  "carriers": ["entity"],
+  "combine": "weighted",
+  "name": { "text": "Vigour" },
+  "colour": "#7FD08A",
+  "bands": [ { "to": 19, "band": "bad" }, { "from": 20, "to": 79, "band": "middle" }, { "from": 80, "band": "good" } ],
+  "on_death": "keep"
+}

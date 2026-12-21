@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "stacking": "refresh",
+  "duration": 60,
+  "boon": {
+    "resistances": {
+      "cantrip:fire": -25
+    }
+  }
+}

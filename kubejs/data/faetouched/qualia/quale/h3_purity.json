@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "shape": "percentage",
+  "default": 0,
+  "carriers": ["item", "fluid"],
+  "combine": "weighted",
+  "name": { "text": "Purity" },
+  "colour": "#E0C060",
+  "bands": [
+    { "to": 19, "band": "bad" },
+    { "from": 20, "to": 79, "band": "middle" },
+    { "from": 80, "band": "good" }
+  ]
+}

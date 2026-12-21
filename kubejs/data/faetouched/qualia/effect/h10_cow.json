@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "quale": "faetouched:h10_vigour",
+  "on": {
+    "entities": [
+      "minecraft:cow"
+    ]
+  },
+  "effects": [
+    {
+      "effect": "minecraft:regeneration",
+      "when": {
+        "at_least": 80
+      },
+      "particles": false
+    },
+    {
+      "effect": "minecraft:glowing",
+      "when": {
+        "at_least": 95
+      },
+      "particles": false,
+      "icon": false
+    }
+  ],
+  "particles": [
+    {
+      "particle": "minecraft:happy_villager",
+      "when": {
+        "at_least": 80
+      },
+      "every": 40,
+      "count": 2,
+      "on_gain": true
+    }
+  ]
+}

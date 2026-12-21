@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "items": [
+    "faetouched:cantrip_r1"
+  ],
+  "effect": "faetouched:chain",
+  "do": [
+    {
+      "piece": "cantrip:damage",
+      "element": "cantrip:lightning",
+      "amount": 3
+    }
+  ]
+}

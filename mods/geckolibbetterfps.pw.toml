@@ -1,0 +1,13 @@
+name = "GeckolibBetterFPS"
+filename = "gbf-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CZyWdBUo/versions/MDuAUSMh/gbf-1.21.1-1.1.0.jar"
+hash-format = "sha512"
+hash = "a682f4d82045010d3e568fad1f62be5c19ec9dc10699d4484ee4262d3bf0f74221e7031e7b57fd5903d7c45f0399802ac44e4d64d1fc6f2d2962b234ac057145"
+
+[update]
+[update.modrinth]
+mod-id = "CZyWdBUo"
+version = "MDuAUSMh"

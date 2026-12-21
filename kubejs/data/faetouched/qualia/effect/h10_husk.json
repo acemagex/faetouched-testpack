@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "quale": "faetouched:h10_frail",
+  "on": {
+    "entities": [
+      "minecraft:husk"
+    ]
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "operation": "add_value",
+      "through": {
+        "points": [
+          [
+            0,
+            10
+          ],
+          [
+            100,
+            0
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "stacking": "refresh",
+  "duration": 100,
+  "controls": [
+    {
+      "blocks": "cantrip:immobilize"
+    }
+  ],
+  "show": {
+    "on_start": {
+      "type": "if",
+      "condition": {
+        "type": "predicate",
+        "predicate": {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "#faetouched:cantrip_test_creatures"
+          }
+        }
+      },
+      "then": {
+        "type": "qualia:set_quale",
+        "quale": "faetouched:cantrip_status",
+        "carrier": "entity",
+        "mode": "add",
+        "value": "clear"
+      }
+    },
+    "on_end": {
+      "type": "if",
+      "condition": {
+        "type": "predicate",
+        "predicate": {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "#faetouched:cantrip_test_creatures"
+          }
+        }
+      },
+      "then": {
+        "type": "qualia:set_quale",
+        "quale": "faetouched:cantrip_status",
+        "carrier": "entity",
+        "mode": "remove",
+        "value": "clear"
+      }
+    }
+  }
+}

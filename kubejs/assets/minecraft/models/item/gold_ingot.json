@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/gold_ingot"
+  },
+  "overrides": [
+    { "predicate": { "faetouched:h13_finish/polished": 1 }, "model": "faetouched:item/h13_polished_gold_ingot" }
+  ]
+}

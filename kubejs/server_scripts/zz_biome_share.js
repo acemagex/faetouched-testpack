@@ -2,7 +2,7 @@
 // Samples the overworld's biome source on a grid, without generating chunks, and
 // reports each biome's share. This replaces the decision's table-level estimate.
 //
-// Command (op): /biomeshare [radius]   default 50000 blocks around 0,0, one sample every 128
+// Command (op): /biome share [radius]   default 50000 blocks around 0,0, one sample every 128
 //   (about 611,000 samples over a 100,000-block square, ten times the area of the old
 //   16000 default; the author's request, 2026-11-18). The run is done in one go, so the
 //   game pauses until it finishes; the time it took is reported.
@@ -13,11 +13,11 @@
 // Output: minecraft/local/visualizer/biome-share.json (git-ignored), and the top ten in chat.
 //   Readers that only use biomes[].biome and .percent (tools/tree-inventory.js) are unaffected.
 //
-// Samples each column at its surface (B-031 step 3, 2026-11-20), as /biomepatches does: the generator's
+// Samples each column at its surface (B-031 step 3, 2026-11-20), as /biome patches does: the generator's
 //   getBaseHeight (WORLD_SURFACE_WG, worked out from the noise without generating chunks). At a flat Y 64,
 //   as before, 6.5% of samples were cave biomes under high ground. The surface lookup costs about 1 ms a
 //   sample, so the default run takes about 10 minutes. The report's y is 'surface'.
-// Quick check: /biomeshare 20000 (about 98,000 samples, a sixth of the time) answers "did the surface change?"
+// Quick check: /biome share 20000 (about 98,000 samples, a sixth of the time) answers "did the surface change?"
 //   after underground work; keep the default radius for decisions about the distribution itself
 //   (knowledge/playbooks/testing-loop.md, "Headless server runs").
 // Works from the console too (tools/headless-test.js): messages go to the source, not a player.
@@ -94,11 +94,25 @@ function shareRun(ctx, radius) {
   return 1
 }
 
+// B-201: an old command name, kept for one release; it says the new name and runs nothing
+var ShareBrig = Java.loadClass('com.mojang.brigadier.arguments.StringArgumentType')
+function ShareGone(oldName, newName) {
+  return function (ctx) {
+    ctx.source.sendFailure(ShareComponent.literal('/' + oldName + ' is now /' + newName + ' (the old name is going away in the next release)'))
+    return 0
+  }
+}
+
 ServerEvents.commandRegistry(function (event) {
-  event.register(ShareCommands.literal('biomeshare')
+  var shareNode = (ShareCommands.literal('share')
     .requires(function (src) { return src.hasPermission(2) })
     .executes(function (ctx) { return shareRun(ctx, SHARE_DEFAULT_RADIUS) })
     // At least 576, so each axis has 10 sample points and every tile gets samples.
     .then(ShareCommands.argument('radius', ShareInteger.integer(576, 100000))
       .executes(function (ctx) { return shareRun(ctx, ShareInteger.getInteger(ctx, 'radius')) })))
+  event.register(ShareCommands.literal('biome').requires(function (src) { return src.hasPermission(2) }).then(shareNode))
+  event.register(ShareCommands.literal('biomeshare')
+    .requires(function (src) { return src.hasPermission(2) })
+    .executes(ShareGone('biomeshare', 'biome share'))
+    .then(ShareCommands.argument('rest', ShareBrig.greedyString()).executes(ShareGone('biomeshare', 'biome share'))))
 })

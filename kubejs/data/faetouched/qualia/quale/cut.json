@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "shape": {
+    "type": "levels",
+    "steps": [
+      "rough",
+      "fair",
+      "clean"
+    ],
+    "thresholds": [
+      0,
+      0.6,
+      0.9
+    ]
+  },
+  "default": "rough",
+  "carriers": [
+    "item"
+  ]
+}

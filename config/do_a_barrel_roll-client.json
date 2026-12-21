@@ -3,23 +3,23 @@
   "general": {
     "mod_enabled": true,
     "controls": {
-      "switch_roll_and_yaw": false,
+      "switch_roll_and_yaw": true,
       "invert_pitch": false,
       "momentum_based_mouse": false,
       "momentum_mouse_deadzone": 0.2,
       "show_momentum_widget": true,
-      "activation_behaviour": "VANILLA",
+      "activation_behaviour": "TRIPLE_JUMP",
       "disable_when_submerged": true
     },
     "hud": {
       "show_horizon": false
     },
     "banking": {
-      "enable_banking": true,
+      "enable_banking": false,
       "banking_strength": 20.0,
       "simulate_control_surface_efficacy": false,
       "automatic_righting": false,
-      "righting_strength": 50.0
+      "righting_strength": 0.0
     },
     "thrust": {
       "enable_thrust": false,
@@ -40,13 +40,13 @@
     },
     "camera_smoothing": {
       "pitch": 1.0,
-      "yaw": 2.5,
+      "yaw": 1.0,
       "roll": 1.0
     },
     "desktop": {
       "pitch": 1.0,
-      "yaw": 0.4,
-      "roll": 1.0
+      "yaw": 0.6,
+      "roll": 0.5
     },
     "controller": {
       "pitch": 1.0,

@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "quale": "faetouched:showcase_marks",
+  "on": {
+    "entities": ["minecraft:player"]
+  },
+  "effects": [
+    {
+      "effect": "minecraft:night_vision",
+      "when": { "has": "moonlit" },
+      "particles": false
+    }
+  ],
+  "particles": [
+    {
+      "particle": { "type": "minecraft:dust", "color": [0.75, 0.85, 1.0], "scale": 0.7 },
+      "when": { "has": "moonlit" },
+      "every": 20,
+      "count": 2,
+      "on_gain": true
+    }
+  ]
+}

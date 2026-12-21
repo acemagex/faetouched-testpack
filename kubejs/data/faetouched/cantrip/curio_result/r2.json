@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "items": [
+    "faetouched:cantrip_r2"
+  ],
+  "effect": "faetouched:chain",
+  "do": [
+    {
+      "piece": "cantrip:status",
+      "status": "faetouched:cut_l"
+    }
+  ]
+}

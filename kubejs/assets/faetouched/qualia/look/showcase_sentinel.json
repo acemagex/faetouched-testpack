@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "quale": "faetouched:showcase_marks",
+  "on": { "entities": ["minecraft:iron_golem"] },
+  "tint": [
+    { "when": { "has": "moonlit" }, "mode": "colourise", "colour": "#C498F8" },
+    { "when": { "has": "cold_iron" }, "mode": "multiply", "colour": "#666C74" }
+  ],
+  "glow": [
+    { "when": { "has": "moonlit" }, "colour": "#FFD050" }
+  ],
+  "particles": [
+    {
+      "when": { "has": "moonlit" },
+      "particle": { "type": "minecraft:dust", "color": [1.0, 0.85, 0.35], "scale": 0.9 },
+      "every": 10,
+      "count": 3
+    },
+    {
+      "when": { "has": "cold_iron" },
+      "particle": "minecraft:smoke",
+      "every": 20,
+      "count": 2
+    }
+  ],
+  "name": [
+    { "when": { "has": "moonlit" }, "text": { "text": "Awakened Veil Sentinel", "color": "gold" }, "show": "always" },
+    { "when": { "has": "cold_iron" }, "text": { "text": "Stunted Iron Husk", "color": "gray" }, "show": "always" }
+  ]
+}
