@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "target": "faetouched:showcase_weave_lining",
+  "carry": [
+    {
+      "quale": "faetouched:showcase_vigour",
+      "from": ["minecraft:white_wool"],
+      "aggregate": "weighted",
+      "to": ["minecraft:white_carpet"]
+    },
+    {
+      "quale": "faetouched:showcase_cut",
+      "from": ["minecraft:white_wool"],
+      "aggregate": "lowest",
+      "to": ["minecraft:white_carpet"]
+    },
+    {
+      "quale": "faetouched:showcase_marks",
+      "from": ["minecraft:white_wool"],
+      "aggregate": { "rule": "union", "min_share": 35 },
+      "to": ["minecraft:white_carpet"]
+    }
+  ]
+}

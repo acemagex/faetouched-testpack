@@ -2,7 +2,7 @@
     // The version of the config file. Do not change this unless you know what you are doing.
     "rconfig:version": 0,
     "can_loop_de_loop": true,
-    "armor_slows": true,
+    "armor_slows": false,
     "can_slow_fall": true,
     // Type: Float
     "max_slowed_multiplier": 3.0,
@@ -11,16 +11,16 @@
     // Type: Integer
     "wings_durability": 0,
     // Type: Float
-    "exhaustion_amount": 0.03,
+    "exhaustion_amount": 0.0,
     // Type: Float
-    "required_food_amount": 6.001,
-    "max_height_enabled": true,
+    "required_food_amount": 0.0,
+    "max_height_enabled": false,
     "drop_out_of_sky_when_tired": false,
-    "use_stamina_for_flight": true,
+    "use_stamina_for_flight": false,
     // Type: Float
-    "stamina_amount": 1.0,
+    "stamina_amount": 0.0,
     // Type: Float
-    "stamina_regen": 2.0,
+    "stamina_regen": 0.0,
     // Type: Integer
     "max_height_above_world": 64,
     // Type: Float

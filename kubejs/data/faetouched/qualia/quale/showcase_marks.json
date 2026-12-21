@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "shape": {
+    "type": "labels",
+    "labels": ["silvered", "dusk", "moonlit", "wightbane", "cold_iron", "faint_ward", "strong_ward", "royal_ward"],
+    "groups": [["faint_ward", "strong_ward", "royal_ward"]]
+  },
+  "carriers": ["item", "fluid", "entity"],
+  "combine": { "rule": "union", "min_share": 20 },
+  "on_death": "clear",
+  "name": { "text": "Marks" },
+  "colour": "#B496F0",
+  "description": { "text": "Fae imprints carried by beasts, baths, gear, and bearers. Stronger wards overwrite weaker ones on merge." }
+}

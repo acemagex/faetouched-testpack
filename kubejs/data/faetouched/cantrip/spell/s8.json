@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "gem": "faetouched:j3",
+  "tags": [
+    "faetouched:sorcery",
+    "cantrip:line",
+    "cantrip:ice"
+  ],
+  "damage_types": [
+    "cantrip:ice"
+  ],
+  "level": 3,
+  "stats": {
+    "damage": 3,
+    "range": 18,
+    "cast_time": 60,
+    "pulse": 10,
+    "max_charges": 5,
+    "cooldown": 40,
+    "recovery": 10
+  },
+  "recharge": "faetouched:workhorse",
+  "channel": "stream",
+  "cast": {
+    "piece": "cantrip:line",
+    "width": 0.5,
+    "on_hit": [
+      {
+        "piece": "cantrip:damage"
+      }
+    ]
+  }
+}

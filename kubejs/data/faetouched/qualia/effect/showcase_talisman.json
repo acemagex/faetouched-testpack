@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "quale": "faetouched:showcase_purity",
+  "on": {
+    "items": ["minecraft:prismarine_shard"],
+    "slots": "offhand"
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "add_multiplied_base",
+      "when": { "at_least": 1 },
+      "through": { "points": [[0, 0], [100, 0.2]] }
+    },
+    {
+      "attribute": "minecraft:generic.armor",
+      "operation": "add_value",
+      "when": { "at_least": 1 },
+      "through": { "points": [[0, 0], [100, 4]] }
+    }
+  ]
+}

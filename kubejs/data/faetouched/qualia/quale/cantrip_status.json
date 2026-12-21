@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "shape": {
+    "type": "labels",
+    "labels": [
+      "chill",
+      "burning",
+      "rooted",
+      "clear",
+      "broken"
+    ]
+  },
+  "carriers": [
+    "entity"
+  ],
+  "name": {
+    "text": "Magic"
+  },
+  "colour": "#B496F0"
+}

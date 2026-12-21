@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "faetouched:item/silver_ingot"
+  },
+  "overrides": [
+    {
+      "predicate": { "faetouched:showcase_purity": 80 },
+      "model": "faetouched:item/showcase_gleaming_silver"
+    }
+  ]
+}

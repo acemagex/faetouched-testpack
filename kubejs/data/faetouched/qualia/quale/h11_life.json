@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "shape": "percentage",
+  "carriers": ["entity"],
+  "on_death": "keep",
+  "name": { "text": "H11 life (kept)" }
+}

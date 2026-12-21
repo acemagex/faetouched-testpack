@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "gem": "faetouched:j4",
+  "tags": [
+    "faetouched:ritualism",
+    "cantrip:zone",
+    "cantrip:poison"
+  ],
+  "damage_types": [
+    "cantrip:poison"
+  ],
+  "level": 2,
+  "stats": {
+    "damage": 3,
+    "range": 16,
+    "radius": 2.5,
+    "duration": 160,
+    "pulse": 20,
+    "max_charges": 4,
+    "cooldown": 60,
+    "recovery": 10
+  },
+  "recharge": "faetouched:heavy",
+  "cast": {
+    "piece": "cantrip:zone",
+    "each_pulse": [
+      {
+        "piece": "cantrip:damage"
+      }
+    ]
+  }
+}

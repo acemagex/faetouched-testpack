@@ -1,0 +1,60 @@
+#Unium. A switch set to false turns its feature back to vanilla. Changes apply after a restart.
+[general]
+	#Chunky pre-generation: how many chunks Chunky requests at once (Chunky's default is 50). Not applied when the chunky.maxWorkingCount JVM property is set; 0 leaves Chunky's default.
+	# Default: 200
+	# Range: 0 ~ 1000
+	chunkyInFlight = 200
+	#Player chunk tickets in flight while exploring (vanilla 4; 0 = 4 per CPU, 16..64; other values up to 128, 1..3 count as 4). The server lowers it by itself when ticks run late.
+	# Default: 0
+	# Range: 0 ~ 128
+	playerTicketSlots = 0
+	#Fast travel: generate the chunks a player is heading into a few seconds early (ordinary FULL chunks, not ticking).
+	prefetch = true
+	#Seconds of travel prepared ahead.
+	# Default: 4
+	# Range: 1 ~ 12
+	prefetchSeconds = 4
+	#Show land at once: chunks a player can see that the server has not finished yet are sent as a preview (the ground with tree crowns sketched in, no buildings or other features) until the real chunk replaces them. Only players with Unium on their client get them (client map mods do not record them, Bobby does not keep them in its cache, Distant Horizons does not receive them); others get the real chunks only.
+	distantPreviews = false
+	#Distant previews are built by the world generator's own terrain steps while those keep up, so they show the land the world will have there. Off, and while they fall behind: cheaper previews from the generator's terrain heights only (top block chosen by biome, water up to sea level).
+	exactPreviews = true
+	#Flight without waiting: in creative flight and spectator mode (movement and teleports) the server does not stall on unfinished chunks around the player. Ready chunks keep their normal checks.
+	flightNoWait = true
+
+#World generation steps and shortcuts. Each entry says what it changes.
+[worldgen]
+	#Surface pass on worker threads.
+	asyncSurface = true
+	#Caves/ravines pass on worker threads.
+	asyncCarvers = true
+	#Structure starts on worker threads (one lock per mod).
+	asyncStructures = true
+	#Ores, trees, structure pieces on worker threads (area locks, one lock per mod).
+	asyncFeatures = true
+	#Worker tasks in vanilla's nearest-first order; chunks the server waits for first.
+	priorityPool = true
+	#Terrain noise and biome steps in the same nearest-first order.
+	prioritizedNoise = true
+	#Skip per-block work in air provably above the terrain.
+	skyCells = true
+	#Don't wait for stronghold placement near spawn (provably none there).
+	ringShortcut = true
+	#Vanilla jigsaw structures (villages...) without the per-mod lock (they keep no state).
+	lockFreeJigsaw = true
+	#Vanilla shipwrecks, ruins, monuments, mineshafts, temples... and Mowzie's Mobs 1.8.2 structures start without the per-mod lock (they keep no state; fortresses, strongholds and end cities stay locked).
+	lockFreeVanillaStructures = true
+	#Exact column cache for count_on_every_layer placements.
+	layerCache = true
+	#Remember terrain heights that structure placement asks for again (exact).
+	columnCache = true
+	#Skip biome lookups in searches whose biome filter accepts everything.
+	fastBiomeSearch = true
+
+#Compatibility and small caches.
+[compat]
+	#Lost Cities: run its per-tick follow-up work only on generated chunks.
+	lostCitiesTodo = true
+	#Remember game-rule objects per world (values stay live).
+	gameRuleCache = true
+	#Build the vanilla registry set once (mods like Just Enough Resources ask for it on every join).
+	cacheVanillaLookup = true

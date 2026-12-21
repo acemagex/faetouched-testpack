@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "target": "faetouched:showcase_attune_moon",
+  "carry": [
+    {
+      "quale": "faetouched:showcase_purity",
+      "from": ["faetouched:sidhe_silver_ingot"],
+      "aggregate": "lowest",
+      "to": ["faetouched:sidhe_silver_ingot"]
+    },
+    {
+      "quale": "faetouched:showcase_marks",
+      "value": ["silvered", "moonlit", "royal_ward"],
+      "to": ["faetouched:sidhe_silver_ingot"]
+    }
+  ]
+}

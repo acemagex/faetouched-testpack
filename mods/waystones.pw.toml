@@ -1,13 +1,13 @@
 name = "Waystones"
-filename = "waystones-neoforge-1.21.1-21.1.46.jar"
+filename = "waystones-neoforge-1.21.1-21.1.48.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/LOpKHB2A/versions/6Z6MQ6os/waystones-neoforge-1.21.1-21.1.46.jar"
+url = "https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar"
 hash-format = "sha512"
-hash = "ca90b58d884d4bc2b08a870484ae7ede397e71d31eaaf01ff2603ad498d584763e099c2094e57031522385339705d2c011ed4910bf36efae688e64935b49ece9"
+hash = "470a7141d90b55fe0cb615ecec2f8d39b503cbd8a9203f6f9e906dca3ffdc1fbf98a0662440658af012829a4dcf36f0b412c102e3bddcd61366a2ed8efcd78f0"
 
 [update]
 [update.modrinth]
 mod-id = "LOpKHB2A"
-version = "6Z6MQ6os"
+version = "EpHwPiaA"

@@ -1,13 +1,13 @@
-name = "WorldWeaver: New Dawn"
-filename = "worldweaver-21.0.30.jar"
+name = "WorldWeaver"
+filename = "worldweaver-21.0.37.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/R8uGDQpB/versions/21KphEsG/worldweaver-21.0.30.jar"
+url = "https://cdn.modrinth.com/data/R8uGDQpB/versions/Vo5Z2GLO/worldweaver-21.0.37.jar"
 hash-format = "sha512"
-hash = "4a136bc2f4b86c4d3e2ba75c691f241a8af1c16ce1580f1c205f3a6c1a904cd881e0df369564f2d1011769756fc99e8d42593268a575c9545fd8bda430dc3846"
+hash = "7911c400240fa517ba2be5c6088b8546e768279363e2395e012a6635fc8625944cf4fe6a61519d3a5266f675947a2de42f077d2411bbedf8bfd17e6cd2022a90"
 
 [update]
 [update.modrinth]
 mod-id = "R8uGDQpB"
-version = "21KphEsG"
+version = "Vo5Z2GLO"

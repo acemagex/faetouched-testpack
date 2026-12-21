@@ -1,0 +1,164 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.smoke_flyer",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [
+          0,
+          0.5,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [
+            0,
+            5,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                2,
+                -5
+              ],
+              "size": [
+                8,
+                6,
+                10
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "body",
+          "pivot": [
+            0,
+            5,
+            -5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3,
+                3,
+                -10
+              ],
+              "size": [
+                6,
+                5,
+                5
+              ],
+              "uv": [
+                0,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_wing",
+          "parent": "body",
+          "pivot": [
+            4,
+            7,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4,
+                7,
+                -4
+              ],
+              "size": [
+                10,
+                1,
+                8
+              ],
+              "uv": [
+                0,
+                32
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_wing",
+          "parent": "body",
+          "pivot": [
+            -4,
+            7,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -14,
+                7,
+                -4
+              ],
+              "size": [
+                10,
+                1,
+                8
+              ],
+              "uv": [
+                0,
+                41
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tail_fin",
+          "parent": "body",
+          "pivot": [
+            0,
+            5,
+            5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1,
+                4,
+                5
+              ],
+              "size": [
+                2,
+                2,
+                8
+              ],
+              "uv": [
+                32,
+                16
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "spell": "faetouched:s3",
+  "glyph": "faetouched:l1",
+  "stats": {
+    "radius": {
+      "flat": 1
+    }
+  }
+}

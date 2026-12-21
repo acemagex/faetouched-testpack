@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [ { "type": "minecraft:item", "name": "minecraft:raw_iron" } ],
+      "conditions": [
+        {
+          "condition": "heddle:rule",
+          "rule": { "type": "predicate", "subject": "this_entity",
+            "predicate": { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "type": "minecraft:pig" } } }
+        }
+      ]
+    }
+  ]
+}

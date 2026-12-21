@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "target": "faetouched:showcase_alembic",
+  "inputs": {
+    "metal": "faetouched:silver_ingot",
+    "bath": { "fluid": "faetouched:moonwater" }
+  },
+  "carry": [
+    {
+      "quale": "faetouched:showcase_purity",
+      "to": [{ "slot": "elixir" }],
+      "number": {
+        "type": "sum",
+        "terms": [
+          { "type": "product", "factors": [ { "type": "qualia:quale", "quale": "faetouched:showcase_purity", "subject": "metal" }, 0.6 ] },
+          {
+            "type": "if",
+            "condition": { "type": "qualia:quale_is", "subject": "bath", "quale": "faetouched:showcase_purity", "at_least": 0 },
+            "then": { "type": "product", "factors": [ { "type": "qualia:quale", "quale": "faetouched:showcase_purity", "subject": "bath" }, 0.4 ] },
+            "else": 0
+          }
+        ]
+      }
+    },
+    {
+      "quale": "faetouched:showcase_vigour",
+      "to": [{ "slot": "elixir" }],
+      "number": {
+        "type": "clamp",
+        "min": 0,
+        "max": 10,
+        "value": {
+          "type": "sum",
+          "terms": [
+            { "type": "product", "factors": [ { "type": "qualia:quale", "quale": "faetouched:showcase_purity", "subject": "metal" }, 0.06 ] },
+            {
+              "type": "if",
+              "condition": { "type": "fluid_is", "subject": "bath", "fluid": "faetouched:moonwater", "amount": { "min": 250 } },
+              "then": { "type": "product", "factors": [ { "type": "qualia:quale", "quale": "faetouched:showcase_purity", "subject": "bath" }, 0.04 ] },
+              "else": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "quale": "faetouched:showcase_marks",
+      "from": ["faetouched:silver_ingot", { "fluid": "faetouched:moonwater" }],
+      "aggregate": "union",
+      "to": [{ "slot": "elixir" }]
+    },
+    {
+      "quale": "faetouched:showcase_cut",
+      "from": ["faetouched:silver_ingot"],
+      "aggregate": "lowest",
+      "to": [{ "slot": "dross" }]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "shape": "percentage",
+  "default": 0,
+  "carriers": ["item", "fluid"],
+  "combine": "weighted",
+  "name": { "text": "Purity" },
+  "colour": "#E6C65C",
+  "bands": [
+    { "to": 29, "band": "bad" },
+    { "from": 30, "to": 74, "band": "middle" },
+    { "from": 75, "band": "good" }
+  ],
+  "description": { "text": "How clean and unblemished a metal, ore, or reagent is. Carries across refining and sets a blade's keenness." }
+}

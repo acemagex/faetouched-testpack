@@ -1,0 +1,75 @@
+{
+  "format": 1,
+  "quale": "faetouched:cantrip_status",
+  "on": {
+    "entities": [
+      "faetouched:cantrip_e1",
+      "faetouched:cantrip_e2",
+      "faetouched:cantrip_e3",
+      "faetouched:cantrip_e4",
+      "faetouched:cantrip_minion"
+    ]
+  },
+  "glow": [
+    {
+      "when": {
+        "has": "broken"
+      },
+      "colour": "#FFC83C"
+    }
+  ],
+  "particles": [
+    {
+      "when": {
+        "has": "chill"
+      },
+      "particle": {
+        "type": "minecraft:snowflake"
+      },
+      "every": 6,
+      "count": 2
+    },
+    {
+      "when": {
+        "has": "burning"
+      },
+      "particle": {
+        "type": "minecraft:flame"
+      },
+      "every": 8,
+      "count": 1
+    }
+  ],
+  "name": [
+    {
+      "when": {
+        "has": "rooted"
+      },
+      "text": {
+        "text": "rooted",
+        "color": "green"
+      },
+      "show": "always"
+    },
+    {
+      "when": {
+        "has": "broken"
+      },
+      "text": {
+        "text": "broken",
+        "color": "gold"
+      },
+      "show": "always"
+    },
+    {
+      "when": {
+        "has": "clear"
+      },
+      "text": {
+        "text": "clear",
+        "color": "aqua"
+      },
+      "show": "always"
+    }
+  ]
+}

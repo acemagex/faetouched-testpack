@@ -3,5 +3,10 @@
   "patches": {
     "apply_patches": true
   },
-  "modify_version": "21.0.26"
+  "modify_version": "21.0.35",
+  "wooden_content": {
+    "wooden_furniture": true,
+    "wooden_utility_blocks": true,
+    "vanilla_wooden_utility_blocks": true
+  }
 }

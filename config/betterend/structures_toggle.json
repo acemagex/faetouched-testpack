@@ -7,14 +7,14 @@
     "end_lake": true,
     "end_lake_normal": true,
     "end_lake_rare": true,
-    "end_bridge": true,
+    "end_bridge": false,
     "mountain": true,
     "painted_mountain": true,
-    "eternal_portal": true,
+    "eternal_portal": false,
     "giant_ice_star": true,
     "small_island": true,
     "sulphuric_cave": true,
-    "end_village": true
+    "end_village": false
   },
   "modify_version": "21.0.36"
 }

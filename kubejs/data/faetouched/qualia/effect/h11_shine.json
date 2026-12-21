@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "quale": "faetouched:h11_shine",
+  "on": { "entities": ["minecraft:cow"] },
+  "effects": [
+    { "effect": "minecraft:glowing", "when": { "at_least": 95 }, "particles": false, "icon": false }
+  ]
+}

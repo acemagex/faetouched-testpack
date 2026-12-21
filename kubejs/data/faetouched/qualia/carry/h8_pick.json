@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "target": "faetouched:h8_pick",
+  "carry": [
+    { "quale": "faetouched:h3_purity", "from": ["minecraft:raw_iron"], "aggregate": "pick_each", "to": ["minecraft:iron_ingot"] }
+  ]
+}

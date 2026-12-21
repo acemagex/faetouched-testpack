@@ -1,0 +1,14 @@
+{
+  "chance": 6,
+  "count": 1,
+  "size": { "min": 8, "typical": 28, "max": 48 },
+  "height": { "min": 8, "max": 80, "shape": "uniform" },
+  "biomes": "#minecraft:is_overworld",
+  "hosts": [
+    { "host": "#minecraft:stone_ore_replaceables", "vein": "faetouched:tin_vein" }
+  ],
+  "spacing": 2,
+  "cover": 1,
+  "shape": "round",
+  "tries": 20
+}

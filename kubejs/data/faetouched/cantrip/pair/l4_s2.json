@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "spell": "faetouched:s2",
+  "glyph": "faetouched:l4",
+  "stats": {
+    "cooldown": {
+      "flat": -10
+    }
+  }
+}

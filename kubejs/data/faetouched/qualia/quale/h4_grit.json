@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "shape": { "type": "number", "min": 0, "max": 10, "decimals": 1 },
+  "default": 0,
+  "carriers": ["item", "fluid"],
+  "combine": "weighted",
+  "name": { "text": "Grit" },
+  "colour": "#A0A0C8",
+  "bands": [
+    { "to": 2.9, "band": "good" },
+    { "from": 3, "to": 6.9, "band": "middle" },
+    { "from": 7, "band": "bad" }
+  ]
+}

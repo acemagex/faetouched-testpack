@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "rest": "all",
+  "site": "all",
+  "items": true,
+  "triggers": true,
+  "respawn": "keep"
+}

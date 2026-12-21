@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "shape": "percentage",
+  "carriers": [
+    "entity"
+  ],
+  "name": {
+    "text": "H10 frailty"
+  }
+}

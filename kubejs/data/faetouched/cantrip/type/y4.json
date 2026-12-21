@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "entities": [
+    "faetouched:cantrip_e4"
+  ],
+  "resistances": {
+    "cantrip:lightning": -50
+  }
+}

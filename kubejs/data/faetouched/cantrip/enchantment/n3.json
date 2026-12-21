@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "break_effect": [
+    {
+      "piece": "cantrip:burst",
+      "radius": 2,
+      "on_hit": [
+        {
+          "piece": "cantrip:damage",
+          "element": "cantrip:arcane",
+          "amount": 6
+        }
+      ]
+    }
+  ]
+}

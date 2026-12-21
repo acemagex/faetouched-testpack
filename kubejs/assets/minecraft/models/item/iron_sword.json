@@ -1,0 +1,24 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/iron_sword"
+  },
+  "overrides": [
+    {
+      "predicate": { "faetouched:showcase_temper": 2 },
+      "model": "faetouched:item/showcase_brittle_blade"
+    },
+    {
+      "predicate": { "faetouched:showcase_temper": 3 },
+      "model": "faetouched:item/showcase_annealed_blade"
+    },
+    {
+      "predicate": { "faetouched:showcase_temper": 5 },
+      "model": "faetouched:item/showcase_keen_blade"
+    },
+    {
+      "predicate": { "faetouched:showcase_marks/wightbane": 1 },
+      "model": "faetouched:item/showcase_wightbane_blade"
+    }
+  ]
+}

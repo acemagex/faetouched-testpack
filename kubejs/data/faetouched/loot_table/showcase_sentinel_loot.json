@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:argetlam_ingot",
+          "functions": [
+            {
+              "function": "heddle:outcome",
+              "outcome": [
+                {
+                  "type": "qualia:set_quale_from_number",
+                  "quale": "faetouched:showcase_purity",
+                  "carrier": "item",
+                  "number": {
+                    "type": "clamp",
+                    "min": 0,
+                    "max": 100,
+                    "value": {
+                      "type": "sum",
+                      "terms": [
+                        { "type": "product", "factors": [ { "type": "qualia:quale", "quale": "faetouched:showcase_vigour", "subject": "this_entity" }, 6 ] },
+                        { "type": "product", "factors": [ { "type": "qualia:quale", "quale": "faetouched:showcase_purity", "subject": "tool" }, 0.4 ] }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "qualia:set_quale",
+                  "quale": "faetouched:showcase_marks",
+                  "carrier": "item",
+                  "value": ["silvered", "moonlit", "royal_ward"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

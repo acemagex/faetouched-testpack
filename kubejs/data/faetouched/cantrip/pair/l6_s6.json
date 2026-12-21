@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "spell": "faetouched:s6",
+  "glyph": "faetouched:l6",
+  "triggers": [
+    {
+      "on": "cantrip:moved",
+      "as": "caster",
+      "do": [
+        {
+          "piece": "cantrip:burst",
+          "radius": 2,
+          "on_hit": [
+            {
+              "piece": "cantrip:damage",
+              "element": "cantrip:arcane",
+              "amount": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

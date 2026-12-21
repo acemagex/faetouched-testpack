@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "spell": "faetouched:s1",
+  "glyph": "faetouched:l5",
+  "add_children": {
+    "on_hit": [
+      {
+        "piece": "cantrip:status",
+        "status": "faetouched:burning"
+      }
+    ]
+  }
+}

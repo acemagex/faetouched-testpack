@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "quale": "faetouched:h13_edge",
+  "on": {
+    "items": ["minecraft:wooden_axe"],
+    "slots": "mainhand"
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "operation": "add_value",
+      "when": { "at_least": 1 },
+      "number": {
+        "type": "if",
+        "condition": {
+          "type": "compare",
+          "left": { "type": "time_of_day" },
+          "op": ">=",
+          "right": 13000
+        },
+        "then": 6,
+        "else": 2
+      }
+    }
+  ]
+}

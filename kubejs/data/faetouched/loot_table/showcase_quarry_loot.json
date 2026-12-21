@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:starfall_iron_ingot",
+          "functions": [
+            {
+              "function": "heddle:outcome",
+              "outcome": [
+                {
+                  "type": "qualia:set_quale_from_number",
+                  "quale": "faetouched:showcase_purity",
+                  "carrier": "item",
+                  "number": {
+                    "type": "product",
+                    "factors": [
+                      { "type": "qualia:quale", "quale": "faetouched:showcase_vigour", "subject": "this_entity" },
+                      10
+                    ]
+                  }
+                },
+                {
+                  "type": "if",
+                  "condition": {
+                    "type": "any",
+                    "conditions": [
+                      { "type": "qualia:quale_is", "subject": "tool", "quale": "faetouched:showcase_marks", "has": "wightbane" },
+                      { "type": "qualia:quale_is", "subject": "tool", "quale": "faetouched:showcase_marks", "has": "silvered" }
+                    ]
+                  },
+                  "then": {
+                    "type": "qualia:set_quale",
+                    "quale": "faetouched:showcase_marks",
+                    "carrier": "item",
+                    "mode": "add",
+                    "value": "moonlit"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "heddle:rule",
+          "rule": {
+            "type": "all",
+            "conditions": [
+              { "type": "qualia:quale_is", "subject": "this_entity", "quale": "faetouched:showcase_vigour", "at_least": 5.0 },
+              {
+                "type": "any",
+                "conditions": [
+                  { "type": "qualia:quale_is", "subject": "tool", "quale": "faetouched:showcase_marks", "has": "wightbane" },
+                  { "type": "qualia:quale_is", "subject": "tool", "quale": "faetouched:showcase_marks", "has": "silvered" }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:amethyst_shard"
+        }
+      ]
+    }
+  ]
+}

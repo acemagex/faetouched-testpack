@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "logs": [
+    "minecraft:oak_log",
+    "minecraft:stripped_oak_log"
+  ],
+  "bonuses": [
+    {
+      "scope": "tag",
+      "tag": "cantrip:fire",
+      "stat": "cantrip:damage",
+      "percent": 25
+    },
+    {
+      "scope": "tag",
+      "tag": "cantrip:ice",
+      "stat": "cantrip:radius",
+      "flat": 1
+    }
+  ]
+}

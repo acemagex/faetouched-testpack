@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "items": [
+    "faetouched:cantrip_o3"
+  ],
+  "effect": "faetouched:linger",
+  "on": "cantrip:hit",
+  "as": "caster",
+  "match": {
+    "has_stat": "cantrip:radius"
+  },
+  "include_periodic": true,
+  "once_per_cast": true,
+  "cooldown": 60
+}

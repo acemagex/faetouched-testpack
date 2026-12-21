@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "shape": {
+    "type": "number",
+    "min": 0,
+    "max": 10,
+    "decimals": 1
+  },
+  "default": 0,
+  "carriers": ["item", "entity"],
+  "combine": "weighted",
+  "on_death": {
+    "keep": true,
+    "then": {
+      "type": "qualia:set_quale_from_number",
+      "quale": "faetouched:showcase_vigour",
+      "carrier": "entity",
+      "number": {
+        "type": "product",
+        "factors": [
+          { "type": "qualia:quale", "quale": "faetouched:showcase_vigour", "carrier": "entity" },
+          0.5
+        ]
+      }
+    }
+  },
+  "name": { "text": "Vigour" },
+  "colour": "#66D68A",
+  "bands": [
+    { "to": 2.9, "band": "bad" },
+    { "from": 3.0, "to": 6.9, "band": "middle" },
+    { "from": 7.0, "band": "good" }
+  ],
+  "description": { "text": "Living vitality in beasts, woven fleece, armour lining, and players. Halves on player death." }
+}

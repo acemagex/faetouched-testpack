@@ -1,13 +1,13 @@
-name = "Dynamic Trees - BetterNether"
-filename = "dtbetternether-1.21.1-2.2.0.jar"
+name = "Dynamic Trees for Better Nether"
+filename = "dtbetternether-1.21.1-2.4.0h2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/STvBgZH8/versions/z7SrRBW6/dtbetternether-1.21.1-2.2.0.jar"
+url = "https://cdn.modrinth.com/data/STvBgZH8/versions/AtxMSJXY/dtbetternether-1.21.1-2.4.0h2.jar"
 hash-format = "sha512"
-hash = "532d7c30aac5be144e85a400b4fbf74820fab3d3e4fb67bf7323ac86b7d88b63a75adf6529287e5d60e79c77bf1f2bf335cc0a2edd3adcfdae8dc4d052619262"
+hash = "0e441d221ffbe1f90946aab2fa33023278cf0412bb66b1e39c887e11c5563dad079f260f04505aaf3a80424512ec51e8c55b2e67361ccde9c9c8f00f60dd224d"
 
 [update]
 [update.modrinth]
 mod-id = "STvBgZH8"
-version = "z7SrRBW6"
+version = "AtxMSJXY"

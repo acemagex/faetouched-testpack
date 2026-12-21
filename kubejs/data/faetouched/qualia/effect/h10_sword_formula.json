@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "quale": "faetouched:h10_temper",
+  "on": {
+    "items": [
+      "minecraft:golden_sword"
+    ],
+    "slots": "mainhand"
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "operation": "add_value",
+      "number": {
+        "type": "sum",
+        "terms": [
+          {
+            "type": "product",
+            "factors": [
+              {
+                "type": "qualia:quale",
+                "quale": "faetouched:h10_edge"
+              },
+              0.1
+            ]
+          },
+          {
+            "type": "product",
+            "factors": [
+              {
+                "type": "qualia:quale",
+                "quale": "faetouched:h10_temper"
+              },
+              0.05
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

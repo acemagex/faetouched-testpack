@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "items": [
+    "faetouched:cantrip_o1"
+  ],
+  "effect": "faetouched:chain",
+  "on": "cantrip:hit",
+  "as": "caster",
+  "match": {
+    "target_status": "faetouched:chill"
+  },
+  "include_free": true,
+  "once_per_cast": true,
+  "cooldown": 20
+}

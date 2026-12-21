@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "shape": { "type": "labels", "labels": ["rough", "polished"] },
+  "carriers": ["item"],
+  "combine": "union",
+  "name": { "text": "H13 finish" }
+}

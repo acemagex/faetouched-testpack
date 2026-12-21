@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "entities": ["minecraft:goat"],
+  "spawn_types": ["spawn_egg", "dispenser", "command"],
+  "outcome": {
+    "type": "if",
+    "condition": {
+      "type": "predicate",
+      "predicate": {
+        "condition": "minecraft:location_check",
+        "predicate": {
+          "dimension": "faetouched:testlab"
+        }
+      }
+    },
+    "then": [
+      {
+        "type": "qualia:set_quale_from_number",
+        "quale": "faetouched:showcase_vigour",
+        "carrier": "entity",
+        "number": {
+          "type": "clamp",
+          "min": 1.0,
+          "max": 10.0,
+          "value": {
+            "type": "sum",
+            "terms": [
+              1.0,
+              { "type": "product", "factors": [ { "type": "faetouched:showcase_rank" }, 0.04 ] },
+              {
+                "type": "curve",
+                "input": { "type": "light", "kind": "combined" },
+                "points": [[0, 3.0], [15, 0]]
+              },
+              {
+                "type": "if",
+                "condition": { "type": "predicate", "predicate": "faetouched:showcase_night" },
+                "then": 1.5,
+                "else": 0
+              },
+              {
+                "type": "if",
+                "condition": { "type": "predicate", "predicate": { "condition": "minecraft:weather_check", "raining": true } },
+                "then": 1.0,
+                "else": 0
+              },
+              {
+                "type": "product",
+                "factors": [
+                  {
+                    "type": "loot_number",
+                    "subject": "player",
+                    "provider": { "type": "minecraft:score", "target": "this", "score": "showcase_bonus" }
+                  },
+                  0.1
+                ]
+              },
+              { "type": "random", "min": 0, "max": 0.5 }
+            ]
+          }
+        }
+      },
+      {
+        "type": "if",
+        "condition": {
+          "type": "any",
+          "conditions": [
+            { "type": "predicate", "predicate": "faetouched:showcase_night" },
+            { "type": "compare", "left": { "type": "light", "kind": "combined" }, "op": "<=", "right": 7 }
+          ]
+        },
+        "then": [
+          { "type": "qualia:set_quale", "quale": "faetouched:showcase_marks", "carrier": "entity", "mode": "add", "value": "dusk" },
+          {
+            "type": "if",
+            "condition": { "type": "predicate", "predicate": { "condition": "minecraft:weather_check", "raining": true } },
+            "then": { "type": "qualia:set_quale", "quale": "faetouched:showcase_marks", "carrier": "entity", "mode": "add", "value": "moonlit" }
+          }
+        ],
+        "else": { "type": "qualia:set_quale", "quale": "faetouched:showcase_marks", "carrier": "entity", "mode": "add", "value": "silvered" }
+      }
+    ]
+  }
+}

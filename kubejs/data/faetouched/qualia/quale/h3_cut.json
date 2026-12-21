@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "shape": { "type": "levels", "steps": ["rough", "fair", "clean"] },
+  "carriers": ["item"],
+  "name": { "text": "Cut" },
+  "colour": "#B08D57"
+}

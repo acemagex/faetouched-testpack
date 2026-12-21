@@ -1,0 +1,13 @@
+name = "EntityJS"
+filename = "entityjs-1.5.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OvPZ16yX/versions/93alAkc2/entityjs-1.5.3.jar"
+hash-format = "sha512"
+hash = "a98d1566c358588fdc96f3caa0f6141825df2c1d943c49a9585781b715d5dabce12e01f36a32124b77d66ee34917b1410408a0c9cfaa6263adbdedfbb39c89c4"
+
+[update]
+[update.modrinth]
+mod-id = "OvPZ16yX"
+version = "93alAkc2"

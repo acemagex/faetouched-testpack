@@ -1,16 +1,16 @@
 {
   "create_version": "21.0.27",
   "structures": {
-    "nether_city": true,
-    "pyramid": true,
-    "ghast_hive": true,
-    "spawn_altar_ladder": true,
-    "respawn_points": true,
+    "nether_city": false,
+    "pyramid": false,
+    "ghast_hive": false,
+    "spawn_altar_ladder": false,
+    "respawn_points": false,
     "pillars": true,
-    "gardens": true,
-    "portals": true,
-    "altars": true,
-    "jungle_temples": true
+    "gardens": false,
+    "portals": false,
+    "altars": false,
+    "jungle_temples": false
   },
   "modify_version": "21.0.27"
 }

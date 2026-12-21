@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "steps": 4,
+  "on_fill": {
+    "type": "if",
+    "condition": {
+      "type": "predicate",
+      "predicate": {
+        "condition": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "type": "#faetouched:cantrip_test_creatures"
+        }
+      }
+    },
+    "then": {
+      "type": "qualia:set_quale_from_number",
+      "quale": "faetouched:cantrip_break",
+      "carrier": "entity",
+      "number": {
+        "type": "cantrip:break_step"
+      }
+    }
+  },
+  "on_break": {
+    "type": "if",
+    "condition": {
+      "type": "predicate",
+      "predicate": {
+        "condition": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "type": "#faetouched:cantrip_test_creatures"
+        }
+      }
+    },
+    "then": {
+      "type": "qualia:set_quale",
+      "quale": "faetouched:cantrip_status",
+      "carrier": "entity",
+      "mode": "add",
+      "value": "broken"
+    }
+  },
+  "on_end": [
+    {
+      "type": "if",
+      "condition": {
+        "type": "predicate",
+        "predicate": {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "#faetouched:cantrip_test_creatures"
+          }
+        }
+      },
+      "then": {
+        "type": "qualia:set_quale",
+        "quale": "faetouched:cantrip_status",
+        "carrier": "entity",
+        "mode": "remove",
+        "value": "broken"
+      }
+    },
+    {
+      "type": "if",
+      "condition": {
+        "type": "predicate",
+        "predicate": {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "#faetouched:cantrip_test_creatures"
+          }
+        }
+      },
+      "then": {
+        "type": "qualia:set_quale_from_number",
+        "quale": "faetouched:cantrip_break",
+        "carrier": "entity",
+        "number": 0
+      }
+    }
+  ]
+}

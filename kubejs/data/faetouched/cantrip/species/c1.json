@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "entities": [
+    "faetouched:cantrip_e2"
+  ],
+  "kind": "faetouched:k2",
+  "types": [
+    "faetouched:y1"
+  ],
+  "resistances": {
+    "cantrip:holy": 10
+  }
+}

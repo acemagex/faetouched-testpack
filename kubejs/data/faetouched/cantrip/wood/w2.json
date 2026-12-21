@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "logs": [
+    "minecraft:birch_log",
+    "minecraft:stripped_birch_log"
+  ],
+  "bonuses": [
+    {
+      "scope": "tag",
+      "tag": "cantrip:lightning",
+      "stat": "cantrip:max_charges",
+      "flat": 2
+    },
+    {
+      "scope": "tag",
+      "tag": "cantrip:poison",
+      "stat": "cantrip:duration",
+      "flat": 40
+    }
+  ]
+}

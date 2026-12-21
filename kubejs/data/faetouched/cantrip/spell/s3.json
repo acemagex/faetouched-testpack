@@ -1,0 +1,34 @@
+{
+  "format": 1,
+  "gem": "faetouched:j3",
+  "tags": [
+    "faetouched:sorcery",
+    "cantrip:area",
+    "cantrip:ice"
+  ],
+  "damage_types": [
+    "cantrip:ice"
+  ],
+  "level": 2,
+  "stats": {
+    "damage": 7,
+    "range": 20,
+    "radius": 3,
+    "max_charges": 5,
+    "cooldown": 40,
+    "recovery": 10
+  },
+  "recharge": "faetouched:workhorse",
+  "cast": {
+    "piece": "cantrip:burst",
+    "on_hit": [
+      {
+        "piece": "cantrip:damage"
+      },
+      {
+        "piece": "cantrip:status",
+        "status": "faetouched:chill"
+      }
+    ]
+  }
+}

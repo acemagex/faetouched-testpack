@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "shape": {
+    "type": "number",
+    "min": 0,
+    "max": 4,
+    "decimals": 0
+  },
+  "default": 0,
+  "carriers": [
+    "entity"
+  ],
+  "name": {
+    "text": "Break"
+  },
+  "colour": "#E8C040"
+}

@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "quale": "faetouched:showcase_marks",
+  "on": { "entities": ["minecraft:cow"] },
+  "tint": [
+    { "when": { "has": "cold_iron" }, "mode": "multiply", "colour": "#606870" },
+    { "when": { "has": "silvered" }, "mode": "colourise", "colour": "#88B4E8" },
+    { "when": { "has": "dusk" }, "mode": "hue_shift", "degrees": 220, "colour": "#8870B8" }
+  ],
+  "overlays": [
+    { "when": { "has": "moonlit" }, "texture": "faetouched:textures/entity/h11_cow_moonlit.png", "render": "emissive" }
+  ],
+  "glow": [
+    { "when": { "has": "moonlit" }, "colour": "#A0D8FF" },
+    { "when": { "has": "silvered" }, "colour": "#FFD060" }
+  ],
+  "particles": [
+    {
+      "when": { "has": "moonlit" },
+      "particle": { "type": "minecraft:dust", "color": [0.7, 0.85, 1.0], "scale": 0.7 },
+      "every": 12,
+      "count": 2
+    }
+  ],
+  "name": [
+    { "when": { "has": "moonlit" }, "text": { "text": "Moonlit Cow", "color": "aqua" }, "show": "always" },
+    { "when": { "has": "silvered" }, "text": { "text": "Silver-Crowned Cow", "color": "gold" }, "show": "looked_at" },
+    { "when": { "has": "dusk" }, "text": { "text": "Dusk-Hide Cow", "color": "light_purple" }, "show": "looked_at" },
+    { "when": { "has": "cold_iron" }, "text": { "text": "Iron-Blighted Cow", "color": "gray" }, "show": "looked_at" }
+  ]
+}

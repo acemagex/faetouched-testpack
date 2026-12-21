@@ -4,15 +4,15 @@
 // render and saves the screenshot. The two halves talk through global.biomeShots,
 // a map made by startup_scripts/biome_shots.js (only startup scripts may assign to global).
 //
-// Commands (op): /biomeshots start [filter]  resume the run (filter: parts of biome IDs, comma-separated)
-//                /biomeshots stop | status
-//                /biomeshots redo <filter>   shoot the matching biomes again (same filter as start)
-//                /biomeshots restart         forget every result and start over
-//                /biomeshots reshoot <ids>   twelve new shots of each biome (exact IDs, comma-separated):
+// Commands (op): /biome shots start [filter]  resume the run (filter: parts of biome IDs, comma-separated)
+//                /biome shots stop | status
+//                /biome shots redo <filter>   shoot the matching biomes again (same filter as start)
+//                /biome shots restart         forget every result and start over
+//                /biome shots reshoot <ids>   twelve new shots of each biome (exact IDs, comma-separated):
 //                                            four in the middle of each of three places 10,000+ blocks apart
-//                /biomeshots far [filter]    eight new shots of each biome: four at each of two such places (B-028).
+//                /biome shots far [filter]    eight new shots of each biome: four at each of two such places (B-028).
 //                                            No filter: BS_FAR_LIST. Filter as start. Resumes: biomes already searched are skipped
-//                /biomeshots surface [filter] the same for BS_SURFACE_LIST, after TerraBlenderFix came off (B-028). Its own resume marker
+//                /biome shots surface [filter] the same for BS_SURFACE_LIST, after TerraBlenderFix came off (B-028). Its own resume marker
 // Output: minecraft/screenshots/fae-biome__<ns>__<path>__<n>.png (git-ignored; a reshoot's are __r<n>.png, far's __f<n>.png, surface's __s<n>.png)
 //         minecraft/local/visualizer/biome-shots.json, the run log (git-ignored),
 //         which the visualizer's dev server reads for the review page.
@@ -26,18 +26,18 @@ var BS_SECOND_SPOT = 1600       // the second spot is searched from this far out
 var BS_SEARCH_RADIUS = 6400     // as /locate biome
 var BS_MIN_SPOT_GAP = 256
 var BS_FAR_SPOTS = 3            // a reshoot's places
-var BS_FAR_PAIR = 2             // /biomeshots far's places
+var BS_FAR_PAIR = 2             // /biome shots far's places
 var BS_FAR_GAP = 10000          // how far apart they must be
 var BS_PATCH = 320              // how far around a found spot its biome patch is measured
 var BS_FAR_RINGS = [8000, 16000, 24000, 32000]      // searched from these distances out,
 var BS_FAR_BEARINGS = [0, 120, 240, 60, 180, 300]   // the widest-spread bearings first
-// What /biomeshots far shoots with no filter: every Terralith biome, and the kept
+// What /biome shots far shoots with no filter: every Terralith biome, and the kept
 // vanilla biomes Terralith changes (their first shots show the old look).
 var BS_FAR_LIST = ['terralith:', 'minecraft:cherry_grove', 'minecraft:dark_forest', 'minecraft:flower_forest',
   'minecraft:frozen_peaks', 'minecraft:frozen_ocean', 'minecraft:deep_frozen_ocean', 'minecraft:frozen_river',
   'minecraft:snowy_plains', 'minecraft:snowy_slopes', 'minecraft:savanna_plateau', 'minecraft:sunflower_plains',
   'minecraft:stony_shore', 'minecraft:mushroom_fields', 'minecraft:dripstone_caves', 'minecraft:lush_caves']
-// What /biomeshots surface shoots with no filter: the biomes with ground of their own that
+// What /biome shots surface shoots with no filter: the biomes with ground of their own that
 // TerraBlenderFix buried under Climate Rivers' grass, read from each mod's rules. Left out:
 // ground hidden by snow or deep water in shots, and biomes that are off. Exact IDs.
 var BS_SURFACE_LIST = [
@@ -79,6 +79,16 @@ var BsEffects = Java.loadClass('net.minecraft.world.effect.MobEffects')
 var BsEffectInstance = Java.loadClass('net.minecraft.world.effect.MobEffectInstance')
 var BsCommands = Java.loadClass('net.minecraft.commands.Commands')
 var BsString = Java.loadClass('com.mojang.brigadier.arguments.StringArgumentType')
+// B-201: an old command name, kept for one release; it says the new name and runs nothing
+var BsComponent = Java.loadClass('net.minecraft.network.chat.Component')
+var BsBrig = BsString
+function BsGone(oldName, newName) {
+  return function (ctx) {
+    ctx.source.sendFailure(BsComponent.literal('/' + oldName + ' is now /' + newName + ' (the old name is going away in the next release)'))
+    return 0
+  }
+}
+
 var BsJsonParser = Java.loadClass('com.google.gson.JsonParser')
 
 
@@ -643,7 +653,7 @@ ServerEvents.commandRegistry(function (event) {
     return 1
   }
   var text = function (ctx, arg) { return String(BsString.getString(ctx, arg)) }
-  event.register(BsCommands.literal('biomeshots')
+  var shotsNode = (BsCommands.literal('shots')
     .requires(function (src) { return src.hasPermission(2) })
     .then(BsCommands.literal('start')
       .executes(function (ctx) { return run(ctx, null, false) })
@@ -669,4 +679,9 @@ ServerEvents.commandRegistry(function (event) {
     .then(BsCommands.literal('reshoot')
       .then(BsCommands.argument('biomes', BsString.greedyString())
         .executes(function (ctx) { return run(ctx, text(ctx, 'biomes'), true, true) }))))
+  event.register(BsCommands.literal('biome').requires(function (src) { return src.hasPermission(2) }).then(shotsNode))
+  event.register(BsCommands.literal('biomeshots')
+    .requires(function (src) { return src.hasPermission(2) })
+    .executes(BsGone('biomeshots', 'biome shots'))
+    .then(BsCommands.argument('rest', BsBrig.greedyString()).executes(BsGone('biomeshots', 'biome shots'))))
 })

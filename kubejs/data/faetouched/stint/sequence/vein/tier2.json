@@ -1,0 +1,151 @@
+{
+  "format": 1,
+  "steps": [
+    {
+      "id": "mark",
+      "type": "stint:mark"
+    },
+    {
+      "id": "spikes",
+      "type": "stint:set_props",
+      "input": {
+        "item": "faetouched:spike",
+        "count": {
+          "type": "clamp",
+          "value": {
+            "type": "round",
+            "value": {
+              "type": "product",
+              "factors": [
+                {
+                  "type": "target_number",
+                  "name": "size"
+                },
+                0.1
+              ]
+            }
+          },
+          "min": 3,
+          "max": 4
+        },
+        "returns": "on_complete"
+      },
+      "settings": {
+        "prop": {
+          "model": "faetouched:heddle_prop/spike"
+        },
+        "grid": 3,
+        "min_spacing": 1.5,
+        "max_gap": 12,
+        "draw": "each",
+        "take_back": false,
+        "min_count": 3,
+        "placement": "lenient",
+        "score": "accuracy"
+      }
+    },
+    {
+      "id": "memory",
+      "type": "stint:recall",
+      "on_fail": "count_as_missed",
+      "settings": {
+        "from": "notches",
+        "along": "spikes",
+        "notches_per_gap": 3,
+        "length": {
+          "type": "clamp",
+          "value": {
+            "type": "sum",
+            "terms": [
+              3,
+              {
+                "type": "round",
+                "value": {
+                  "type": "product",
+                  "factors": [
+                    {
+                      "type": "target_number",
+                      "name": "richness"
+                    },
+                    0.04
+                  ]
+                }
+              }
+            ]
+          },
+          "min": 3,
+          "max": 7
+        },
+        "sound": "minecraft:block.note_block.pling",
+        "loop": true,
+        "loop_gap_ticks": 40,
+        "outline": {
+          "colour": "flash",
+          "width": "medium",
+          "through": true
+        },
+        "answer_sound": {
+          "id": "minecraft:block.note_block.bell",
+          "pitch": 0.7071,
+          "step": 2
+        },
+        "fade_in": {
+          "share": 0.6,
+          "exponent": 3
+        },
+        "spectrum": true,
+        "highlight": {
+          "ticks": 16
+        },
+        "dots": {
+          "colour": 2583691263,
+          "length": 0.12
+        }
+      }
+    },
+    {
+      "id": "drive",
+      "type": "stint:drive",
+      "settings": {
+        "props": "spikes",
+        "effect": "faetouched:vein_split",
+        "stagger": 4,
+        "drive_ticks": 8,
+        "depth": 0.28125
+      }
+    }
+  ],
+  "yield": [
+    {
+      "score": {
+        "spikes": 1
+      },
+      "run": {
+        "type": "qualia:set_quale_from_score",
+        "quale": "faetouched:cut",
+        "carrier": "item"
+      }
+    },
+    {
+      "score": {
+        "memory": 1
+      },
+      "run": {
+        "type": "qualia:set_quale_from_score",
+        "quale": "faetouched:vein_memory",
+        "carrier": "item"
+      }
+    },
+    {
+      "run": {
+        "type": "qualia:set_quale_from_number",
+        "quale": "faetouched:richness",
+        "carrier": "item",
+        "number": {
+          "type": "target_number",
+          "name": "richness"
+        }
+      }
+    }
+  ]
+}

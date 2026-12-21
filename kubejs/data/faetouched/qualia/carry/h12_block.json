@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "target": "faetouched:h12_block",
+  "carry": [
+    { "quale": "faetouched:h12_purity", "from": ["minecraft:iron_ingot"], "aggregate": "lowest", "to": ["minecraft:iron_block"] }
+  ]
+}

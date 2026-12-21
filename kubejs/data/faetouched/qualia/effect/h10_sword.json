@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "quale": "faetouched:h10_edge",
+  "on": {
+    "items": [
+      "minecraft:iron_sword"
+    ],
+    "slots": "mainhand"
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "operation": "add_value",
+      "through": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            100,
+            6
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "gem": "faetouched:j5",
+  "tags": [
+    "faetouched:summoning",
+    "cantrip:summon"
+  ],
+  "damage_types": [],
+  "level": 2,
+  "stats": {
+    "num_summons": 1,
+    "minion_health": 20,
+    "minion_damage": 4,
+    "minion_duration": 400,
+    "max_charges": 3,
+    "recovery": 10
+  },
+  "recharge": "faetouched:heavy",
+  "cast": {
+    "piece": "cantrip:summon",
+    "entity": "faetouched:cantrip_minion",
+    "element": "cantrip:physical"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "quale": "faetouched:showcase_marks",
+  "on": { "entities": ["minecraft:sheep"] },
+  "tint": [
+    { "when": { "has": "moonlit" }, "mode": "colourise", "colour": "#A8D8FF" },
+    { "when": { "has": "cold_iron" }, "mode": "multiply", "colour": "#686870" }
+  ],
+  "glow": [
+    { "when": { "has": "moonlit" }, "colour": "#88E0FF" }
+  ],
+  "particles": [
+    {
+      "when": { "has": "moonlit" },
+      "particle": { "type": "minecraft:dust", "color": [0.75, 0.92, 1.0], "scale": 0.65 },
+      "every": 15,
+      "count": 2
+    }
+  ],
+  "name": [
+    { "when": { "has": "moonlit" }, "text": { "text": "Moonlit Ram", "color": "aqua" }, "show": "always" },
+    { "when": { "has": "cold_iron" }, "text": { "text": "Stunted Ewe", "color": "gray" }, "show": "looked_at" }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "target": "faetouched:showcase_refine_silver",
+  "carry": [
+    {
+      "quale": "faetouched:showcase_purity",
+      "from": ["#faetouched:showcase_silver_ores"],
+      "aggregate": "lowest",
+      "through": { "offset": -4 },
+      "to": ["faetouched:silver_ingot"]
+    },
+    {
+      "quale": "faetouched:showcase_cut",
+      "from": ["#faetouched:showcase_silver_ores"],
+      "aggregate": "lowest",
+      "to": ["faetouched:silver_ingot"]
+    },
+    {
+      "quale": "faetouched:showcase_marks",
+      "from": ["#faetouched:showcase_silver_ores"],
+      "aggregate": "union",
+      "to": ["faetouched:silver_ingot"]
+    }
+  ]
+}

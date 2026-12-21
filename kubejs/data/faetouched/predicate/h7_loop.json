@@ -1,0 +1,4 @@
+{
+  "condition": "heddle:rule",
+  "rule": { "type": "predicate", "predicate": "faetouched:h7_loop" }
+}

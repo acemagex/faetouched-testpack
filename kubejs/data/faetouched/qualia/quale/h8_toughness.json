@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "shape": { "type": "number", "min": 0, "max": 10, "decimals": 1 },
+  "carriers": ["entity"],
+  "name": { "text": "Toughness" },
+  "colour": "#C05050",
+  "bands": [ { "from": 7, "band": "bad" } ]
+}

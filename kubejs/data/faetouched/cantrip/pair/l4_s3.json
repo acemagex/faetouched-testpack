@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "spell": "faetouched:s3",
+  "glyph": "faetouched:l4",
+  "stats": {
+    "max_charges": {
+      "flat": 2
+    }
+  }
+}

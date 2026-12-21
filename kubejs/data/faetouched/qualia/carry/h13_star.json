@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "target": "faetouched:h13_star",
+  "carry": [
+    {
+      "quale": "faetouched:h13_finish",
+      "from": [{ "item": "*" }],
+      "aggregate": "union",
+      "to": [{ "item": "*" }]
+    }
+  ]
+}

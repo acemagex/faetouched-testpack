@@ -5,7 +5,7 @@
     "disable_all_structures": false,
     "prevent_structure_overlap": true,
     "enable_global_spacing_and_separation_modifier": false,
-    "global_spacing_and_separation_modifier": 1.0
+    "global_spacing_and_separation_modifier": 1
   },
   "structure_namespaces": [],
   "structures": [
@@ -136,7 +136,224 @@
       "blacklisted_biomes": [],
       "step": "strongholds",
       "terrain_adaptation": "beard_thin"
+    },
+    {
+      "name": "minecraft:ancient_city",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:bastion_remnant",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:buried_treasure",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:desert_pyramid",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:end_city",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:fortress",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:igloo",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:jungle_pyramid",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:mansion",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:mineshaft",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:mineshaft_mesa",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:monument",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ocean_ruin_cold",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ocean_ruin_warm",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:pillager_outpost",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:shipwreck",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:shipwreck_beached",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:swamp_hut",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:trail_ruins",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:trial_chambers",
+      "is_disabled": true
+    },
+    {
+      "name": "betterend:blossoming_spires_house",
+      "is_disabled": true
+    },
+    {
+      "name": "betterend:chorus_forest_ruins",
+      "is_disabled": true
+    },
+    {
+      "name": "betterend:crashed_ship",
+      "is_disabled": true
+    },
+    {
+      "name": "betterend:foggy_mushroomland_tree_house",
+      "is_disabled": true
+    },
+    {
+      "name": "betterend:lantern_woods_cabin",
+      "is_disabled": true
+    },
+    {
+      "name": "betterend:shadow_forest_small_mansion",
+      "is_disabled": true
+    },
+    {
+      "name": "betterend:umbrella_jungle_house_1",
+      "is_disabled": true
+    },
+    {
+      "name": "betterend:umbrella_jungle_house_2",
+      "is_disabled": true
+    },
+    {
+      "name": "betterend:umbrella_jungle_ruins",
+      "is_disabled": true
+    },
+    {
+      "name": "hearths:crimson_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "hearths:warped_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "alexscaves:abyssal_ruins",
+      "is_disabled": true
+    },
+    {
+      "name": "alexscaves:forlorn_bridge",
+      "is_disabled": true
+    },
+    {
+      "name": "alexscaves:volcano",
+      "is_disabled": true
+    },
+    {
+      "name": "alexscaves:underground_cabin",
+      "is_disabled": true
+    },
+    {
+      "name": "alexscaves:acid_pit",
+      "is_disabled": true
+    },
+    {
+      "name": "alexscaves:cake_cave",
+      "is_disabled": true
+    },
+    {
+      "name": "alexscaves:donut_arch",
+      "is_disabled": true
+    },
+    {
+      "name": "alexscaves:ferrocave",
+      "is_disabled": true
+    },
+    {
+      "name": "alexscaves:gingerbread_town",
+      "is_disabled": true
+    },
+    {
+      "name": "alexscaves:licowitch_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "alexscaves:soda_bottle",
+      "is_disabled": true
+    },
+    {
+      "name": "biomeswevegone:village/pumpkin_patch",
+      "is_disabled": true
+    },
+    {
+      "name": "mowziesmobs:frostmaw_spawn",
+      "is_disabled": true
+    },
+    {
+      "name": "mowziesmobs:monastery",
+      "is_disabled": true
+    },
+    {
+      "name": "mowziesmobs:umvuthana_grove",
+      "is_disabled": true
+    },
+    {
+      "name": "mowziesmobs:wrought_chamber",
+      "is_disabled": true
+    },
+    {
+      "name": "supplementaries:galleon",
+      "is_disabled": true
+    },
+    {
+      "name": "betterfortresses:fortress",
+      "is_disabled": true
     }
   ],
-  "structure_sets": []
+  "structure_sets": [
+    {
+      "name": "minecraft:ruined_portals",
+      "is_disabled": true
+    },
+    {
+      "name": "biomeswevegone:villages",
+      "is_disabled": true
+    },
+    {
+      "name": "biomeswevegone:aspen_manors",
+      "is_disabled": true
+    },
+    {
+      "name": "biomeswevegone:prairie_houses",
+      "is_disabled": true
+    },
+    {
+      "name": "biomeswevegone:bog_trial",
+      "is_disabled": true
+    }
+  ]
 }

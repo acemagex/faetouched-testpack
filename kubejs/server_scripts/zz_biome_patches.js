@@ -3,7 +3,7 @@
 // tools/biome-patches.js, which joins samples into patches and measures them. Kept while the
 // distribution is being tuned; remove with zz_biome_share.js once it's settled.
 //
-// Command (op): /biomepatches [half] [step]   a square of 2*half blocks centred on the caller,
+// Command (op): /biome patches [half] [step]   a square of 2*half blocks centred on the caller,
 //   one sample every step blocks (defaults 4000 and 16: 501 x 501 = 251,001 samples, 237 s in the first
 //   surface run, 2026-11-19: about 0.94 ms each). The game pauses until it finishes.
 // Output: minecraft/local/visualizer/biome-patches.json (git-ignored): the palette of biome IDs
@@ -11,11 +11,11 @@
 //   exists (the pack's permanent copy, prototypes/biome-size/build.js PC --permanent), also `s`: the size
 //   field S at each sample, one string per row of numbers rounded to 3 decimals, comma-separated.
 //
-// Command (op): /biomesize [half] [step]   S only, no biome or surface lookup (step 2's zone survey):
+// Command (op): /biome size [half] [step]   S only, no biome or surface lookup (step 2's zone survey):
 //   defaults 32000 and 64 (1001 x 1001 = 1,002,001 samples), at most 4,000,000. Writes
 //   minecraft/local/visualizer/biome-size.json: the grid `s` (as above), its mean, spread and percentiles,
 //   the share of samples by the massive weight t_big = clamp((S - 0.155) / 0.1) and by zone (S at least
-//   0.205, the middle of the blend), and suggested centres for /biomepatches: the 8,000-block squares at
+//   0.205, the middle of the blend), and suggested centres for /biome patches: the 8,000-block squares at
 //   least 5,000 blocks from the caller (run it at spawn) with the most and the least massive zone.
 //
 // S is read as the size field's density function reads it: the noise faetouched:size_field (or a test
@@ -25,11 +25,11 @@
 //
 // Same calls as zz_biome_share.js (getNoiseBiome with the random state's sampler), but at each column's
 // surface, as a player standing there sees it: the generator's getBaseHeight (WORLD_SURFACE_WG, worked
-// out from the noise without generating chunks). At a flat Y 64, as /biomeshare samples, 6.2% of the
+// out from the noise without generating chunks). At a flat Y 64, as /biome share samples, 6.2% of the
 // first survey's samples were cave biomes under high ground, cutting surface patches apart (2026-11-19).
 // Both commands work from the console too (messages go through patchSay): tools/headless-test.js runs them as
-//   biomesize
-//   execute positioned <x> 320 <z> run biomepatches      (the centre is read from the source's position)
+//   biome size
+//   execute positioned <x> 320 <z> run biome patches      (the centre is read from the source's position)
 // Biome IDs come from the game at runtime; none are written here.
 // Rhino rejects const/let redeclared inside loop bodies, so this file uses var.
 
@@ -52,7 +52,7 @@ var SIZE_FILE = 'local/visualizer/biome-size.json'
 var SIZE_MAX_SAMPLES = 4000000
 var SIZE_SBIG = 0.155 // build.js's defaults: the massive zone's threshold and blend width
 var SIZE_W = 0.1
-var SIZE_SQUARE = 8000 // the side of /biomepatches' default square
+var SIZE_SQUARE = 8000 // the side of /biome patches' default square
 var SIZE_MIN_DISTANCE = 5000 // survey squares this far from spawn at least (the analyst: the scales correlate near spawn)
 
 // Returns { noise, id } for the first size field installed, { missing: true } when none is, { error, id } when a
@@ -265,19 +265,37 @@ function sizeRun(ctx, half, step) {
   return 1
 }
 
+// B-201: an old command name, kept for one release; it says the new name and runs nothing
+var PatchBrig = Java.loadClass('com.mojang.brigadier.arguments.StringArgumentType')
+function PatchGone(oldName, newName) {
+  return function (ctx) {
+    ctx.source.sendFailure(PatchComponent.literal('/' + oldName + ' is now /' + newName + ' (the old name is going away in the next release)'))
+    return 0
+  }
+}
+
 ServerEvents.commandRegistry(function (event) {
-  event.register(PatchCommands.literal('biomepatches')
+  var patchesNode = (PatchCommands.literal('patches')
     .requires(function (src) { return src.hasPermission(2) })
     .executes(function (ctx) { return patchRun(ctx, 4000, 16) })
     .then(PatchCommands.argument('half', PatchInteger.integer(256, 20000))
       .executes(function (ctx) { return patchRun(ctx, PatchInteger.getInteger(ctx, 'half'), 16) })
       .then(PatchCommands.argument('step', PatchInteger.integer(4, 128))
         .executes(function (ctx) { return patchRun(ctx, PatchInteger.getInteger(ctx, 'half'), PatchInteger.getInteger(ctx, 'step')) }))))
-  event.register(PatchCommands.literal('biomesize')
+  var sizeNode = (PatchCommands.literal('size')
     .requires(function (src) { return src.hasPermission(2) })
     .executes(function (ctx) { return sizeRun(ctx, 32000, 64) })
     .then(PatchCommands.argument('half', PatchInteger.integer(1000, 64000))
       .executes(function (ctx) { return sizeRun(ctx, PatchInteger.getInteger(ctx, 'half'), 64) })
       .then(PatchCommands.argument('step', PatchInteger.integer(8, 1024))
         .executes(function (ctx) { return sizeRun(ctx, PatchInteger.getInteger(ctx, 'half'), PatchInteger.getInteger(ctx, 'step')) }))))
+  event.register(PatchCommands.literal('biome').requires(function (src) { return src.hasPermission(2) }).then(patchesNode).then(sizeNode))
+  event.register(PatchCommands.literal('biomepatches')
+    .requires(function (src) { return src.hasPermission(2) })
+    .executes(PatchGone('biomepatches', 'biome patches'))
+    .then(PatchCommands.argument('rest', PatchBrig.greedyString()).executes(PatchGone('biomepatches', 'biome patches'))))
+  event.register(PatchCommands.literal('biomesize')
+    .requires(function (src) { return src.hasPermission(2) })
+    .executes(PatchGone('biomesize', 'biome size'))
+    .then(PatchCommands.argument('rest', PatchBrig.greedyString()).executes(PatchGone('biomesize', 'biome size'))))
 })

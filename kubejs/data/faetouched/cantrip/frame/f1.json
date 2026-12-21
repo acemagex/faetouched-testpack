@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "pattern": "faetouched:stave_1",
+  "bonuses": [
+    {
+      "scope": "tag",
+      "tag": "faetouched:sorcery",
+      "stat": "cantrip:damage",
+      "percent": 50
+    },
+    {
+      "scope": "tag",
+      "tag": "faetouched:sorcery",
+      "stat": "cantrip:range",
+      "percent": 25
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "shape": { "type": "labels", "labels": ["silver", "moonlit"] },
+  "carriers": ["entity"],
+  "name": { "text": "H11 coat" },
+  "colour": "#B9A9E8"
+}

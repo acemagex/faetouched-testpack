@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "shape": {
+    "type": "levels",
+    "steps": ["unworked", "brittle", "annealed", "spring", "keen"],
+    "thresholds": [0, 0.2, 0.45, 0.7, 0.9]
+  },
+  "default": "unworked",
+  "carriers": ["item"],
+  "combine": { "rule": "lowest", "min_share": 25 },
+  "name": { "text": "Temper" },
+  "colour": "#E07840",
+  "bands": [
+    { "from": "brittle", "to": "brittle", "band": "bad" },
+    { "from": "annealed", "to": "annealed", "band": "middle" },
+    { "from": "spring", "band": "good" }
+  ],
+  "description": { "text": "The internal grain of worked metal. A cold-iron quench leaves a blade brittle; a moonlit quench draws a keen edge." }
+}

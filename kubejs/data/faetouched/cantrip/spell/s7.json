@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "gem": "faetouched:j1",
+  "tags": [
+    "faetouched:ritualism",
+    "cantrip:area",
+    "cantrip:fire"
+  ],
+  "damage_types": [
+    "cantrip:fire"
+  ],
+  "level": 3,
+  "stats": {
+    "damage": 14,
+    "range": 20,
+    "radius": 3,
+    "cast_time": 30,
+    "max_charges": 4,
+    "cooldown": 40,
+    "recovery": 10
+  },
+  "recharge": "faetouched:heavy",
+  "channel": "windup",
+  "cast": {
+    "piece": "cantrip:burst",
+    "needs_surface": true,
+    "on_hit": [
+      {
+        "piece": "cantrip:damage"
+      }
+    ]
+  }
+}

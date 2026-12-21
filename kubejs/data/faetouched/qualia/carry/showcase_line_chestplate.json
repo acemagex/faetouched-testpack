@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "target": "faetouched:showcase_line_chestplate",
+  "inputs": {
+    "lining": "minecraft:white_carpet"
+  },
+  "carry": [
+    {
+      "quale": "faetouched:showcase_vigour",
+      "to": ["#faetouched:showcase_linings"],
+      "number": {
+        "type": "clamp",
+        "min": 0,
+        "max": 10,
+        "value": {
+          "type": "sum",
+          "terms": [
+            { "type": "qualia:quale", "subject": "lining", "quale": "faetouched:showcase_vigour" },
+            {
+              "type": "curve",
+              "input": { "type": "qualia:quale", "subject": "lining", "quale": "faetouched:showcase_cut" },
+              "points": [[1, 0], [2, 0.5], [3, 1.0]]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "quale": "faetouched:showcase_marks",
+      "from": ["minecraft:white_carpet"],
+      "aggregate": "union",
+      "to": ["#faetouched:showcase_linings"]
+    }
+  ]
+}

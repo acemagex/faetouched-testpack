@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "entities": [
+    "faetouched:cantrip_e3"
+  ],
+  "immunities": {
+    "cantrip:poison": 100
+  }
+}

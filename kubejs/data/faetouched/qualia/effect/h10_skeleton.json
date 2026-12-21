@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "quale": "faetouched:h10_toughness",
+  "on": {
+    "entities": [
+      "minecraft:skeleton"
+    ]
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "operation": "add_value",
+      "number": {
+        "type": "sum",
+        "terms": [
+          {
+            "type": "product",
+            "factors": [
+              {
+                "type": "qualia:quale",
+                "quale": "faetouched:h10_toughness"
+              },
+              0.2
+            ]
+          },
+          {
+            "type": "product",
+            "factors": [
+              {
+                "type": "qualia:quale",
+                "quale": "faetouched:h10_vigour"
+              },
+              0.1
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

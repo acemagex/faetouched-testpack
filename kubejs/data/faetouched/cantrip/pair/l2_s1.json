@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "spell": "faetouched:s1",
+  "glyph": "faetouched:l2",
+  "add_tags": [
+    "cantrip:ice"
+  ],
+  "add_damage_types": [
+    "cantrip:ice"
+  ],
+  "stats": {
+    "damage": {
+      "flat": -2
+    }
+  }
+}

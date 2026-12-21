@@ -7,7 +7,7 @@
   "buildFullVertChunk": false,
   "backgroundSampleVertChunk": false,
   "sampleStructures": false,
-  "sampleHeightmap": false,
+  "sampleHeightmap": true,
   "sampleIntersections": false,
   "storeNoiseSamples": false,
   "heightmapMinY": 32,

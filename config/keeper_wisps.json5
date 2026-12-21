@@ -1,0 +1,27 @@
+// Keeper Wisps config, changes apply after a restart.
+// All options are described on the mod page.
+{
+	// Share of the experience above the last Wisp's level that the Wisps keep, from 0.0 to 1.0
+	"excess_xp_refund": 0.1,
+
+	// Level needed for the first Wisp
+	"first_wisp_level": 8,
+
+	// Extra levels needed for each next Wisp
+	"levels_per_wisp": 1,
+
+	// Whether the Wisp has to look back at you before you can take your items
+	"require_eye_contact": true,
+
+	// How far in blocks the Wisps can float away from the place you died, sideways
+	"horizontal_range": 8,
+
+	// How far in blocks the Wisps can float away from the place you died, up and down
+	"vertical_range": 3,
+
+	// How close in blocks you need to come for your Wisps to start following you, 0 turns it off
+	"follow_range": 8,
+
+	// Whether items fly from the Wisp into you when you take them
+	"item_particles": true
+}

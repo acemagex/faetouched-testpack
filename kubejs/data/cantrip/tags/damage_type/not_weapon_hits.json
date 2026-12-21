@@ -1,0 +1,22 @@
+{
+  "values": [
+    "minecraft:thorns",
+    "minecraft:indirect_magic",
+    {
+      "id": "apothic_attributes:current_hp_damage",
+      "required": false
+    },
+    {
+      "id": "apothic_attributes:fire_damage",
+      "required": false
+    },
+    {
+      "id": "apothic_attributes:cold_damage",
+      "required": false
+    },
+    {
+      "id": "apothic_attributes:bleeding",
+      "required": false
+    }
+  ]
+}

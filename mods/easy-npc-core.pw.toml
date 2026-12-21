@@ -1,13 +1,13 @@
-name = "Easy NPC: Core"
-filename = "easy_npc-neoforge-1.21.1-7.18.0.jar"
+name = "Easy NPC"
+filename = "easy_npc-neoforge-1.21.1-7.22.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Epm6R3P2/versions/9TVwS7rU/easy_npc-neoforge-1.21.1-7.18.0.jar"
+url = "https://cdn.modrinth.com/data/Epm6R3P2/versions/a2kHLUMF/easy_npc-neoforge-1.21.1-7.22.2.jar"
 hash-format = "sha512"
-hash = "2bcabc384dcc5c6cb4eb28712b583df3228002f27d2c3801efff6681673c113001b10ce333fa48ee206486500d9b8a83f62bfc2208820466319dc5ce6043ec5c"
+hash = "27b40c81aa459c5933af9b90a732dea0e8cc32b7d8ca991f1ad4b3dceb73d3391033ffa7260ab1732e4bffbaf6dc98e7ae74501d40364059556ff7d442e0d879"
 
 [update]
 [update.modrinth]
 mod-id = "Epm6R3P2"
-version = "9TVwS7rU"
+version = "a2kHLUMF"

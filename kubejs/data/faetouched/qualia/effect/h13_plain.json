@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "quale": "faetouched:h13_edge",
+  "on": {
+    "items": ["minecraft:wooden_sword"],
+    "slots": "mainhand"
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "operation": "add_value",
+      "number": {
+        "type": "product",
+        "factors": [
+          { "type": "qualia:quale", "quale": "faetouched:h13_edge" },
+          0.1
+        ]
+      }
+    }
+  ]
+}

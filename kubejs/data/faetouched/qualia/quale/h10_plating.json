@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "shape": "percentage",
+  "carriers": [
+    "item"
+  ],
+  "name": {
+    "text": "H10 plating"
+  }
+}

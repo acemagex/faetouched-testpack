@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "gem": "faetouched:j2",
+  "tags": [
+    "faetouched:sorcery",
+    "cantrip:line",
+    "cantrip:lightning"
+  ],
+  "damage_types": [
+    "cantrip:lightning"
+  ],
+  "level": 2,
+  "stats": {
+    "damage": 10,
+    "range": 24,
+    "max_charges": 6,
+    "cooldown": 30,
+    "recovery": 10
+  },
+  "recharge": "faetouched:workhorse",
+  "cast": {
+    "piece": "cantrip:line",
+    "width": 0.5,
+    "on_hit": [
+      {
+        "piece": "cantrip:damage"
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "target": "faetouched:showcase_quench",
+  "inputs": {
+    "blade": "minecraft:iron_sword",
+    "quench": { "fluid": "*" }
+  },
+  "carry": [
+    {
+      "quale": "faetouched:showcase_purity",
+      "from": ["minecraft:iron_sword"],
+      "aggregate": "lowest",
+      "to": ["minecraft:iron_sword"]
+    },
+    {
+      "quale": "faetouched:showcase_marks",
+      "from": ["minecraft:iron_sword", { "fluid": "faetouched:moonwater" }],
+      "aggregate": "union",
+      "to": ["minecraft:iron_sword"]
+    },
+    {
+      "quale": "faetouched:showcase_temper",
+      "to": ["minecraft:iron_sword"],
+      "number": {
+        "type": "if",
+        "condition": { "type": "faetouched:showcase_iron_shadow" },
+        "then": {
+          "type": "if",
+          "condition": { "type": "qualia:quale_is", "subject": "blade", "quale": "faetouched:showcase_purity", "at_least": 50 },
+          "then": 3,
+          "else": 2
+        },
+        "else": {
+          "type": "if",
+          "condition": {
+            "type": "all",
+            "conditions": [
+              { "type": "fluid_is", "subject": "quench", "fluid": "faetouched:moonwater", "amount": { "min": 250 } },
+              { "type": "qualia:quale_is", "subject": "quench", "quale": "faetouched:showcase_purity", "at_least": 75 }
+            ]
+          },
+          "then": {
+            "type": "clamp",
+            "min": 2,
+            "max": 5,
+            "value": {
+              "type": "sum",
+              "terms": [
+                {
+                  "type": "curve",
+                  "input": { "type": "qualia:quale", "subject": "blade", "quale": "faetouched:showcase_purity" },
+                  "points": [[0, 2], [40, 3], [65, 4], [85, 5]]
+                },
+                {
+                  "type": "if",
+                  "condition": { "type": "compare", "left": { "type": "time_of_day" }, "op": ">=", "right": 13000 },
+                  "then": 1,
+                  "else": 0
+                },
+                {
+                  "type": "if",
+                  "condition": { "type": "predicate", "subject": "hearth", "predicate": { "condition": "minecraft:block_state_property", "block": "minecraft:amethyst_block" } },
+                  "then": 0.5,
+                  "else": 0
+                }
+              ]
+            }
+          },
+          "else": {
+            "type": "curve",
+            "input": { "type": "qualia:quale", "subject": "blade", "quale": "faetouched:showcase_purity" },
+            "points": [[0, 2], [45, 3], [85, 4]]
+          }
+        }
+      }
+    }
+  ]
+}

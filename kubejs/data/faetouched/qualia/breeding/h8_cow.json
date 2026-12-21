@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "entities": ["minecraft:cow"],
+  "inherit": ["faetouched:h8_coat", "faetouched:h8_vigour"],
+  "outcome": {
+    "type": "if",
+    "condition": { "type": "all", "conditions": [
+      { "type": "qualia:quale_is", "subject": "parent_a", "quale": "faetouched:h8_coat", "has": "silver" },
+      { "type": "qualia:quale_is", "subject": "parent_b", "quale": "faetouched:h8_coat", "has": "dusk" },
+      { "type": "chance", "probability": { "type": "curve",
+          "input": { "type": "qualia:quale", "subject": "parent_a", "quale": "faetouched:h8_vigour" },
+          "points": [[0, 0.02], [100, 0.2]] } }
+    ] },
+    "then": { "type": "qualia:set_quale", "subject": "offspring", "quale": "faetouched:h8_coat", "mode": "add", "value": "moonlit" }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "shape": "percentage",
+  "default": 0,
+  "carriers": ["item", "fluid"],
+  "combine": "weighted",
+  "name": { "text": "H12 purity" },
+  "description": { "text": "How much of the metal is metal. A test quale of the test world's H12." },
+  "colour": "#E0C060",
+  "bands": [
+    { "to": 19, "band": "bad" },
+    { "from": 20, "to": 79, "band": "middle" },
+    { "from": 80, "band": "good" }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "pattern": "faetouched:stave_2",
+  "bonuses": [
+    {
+      "scope": "tag",
+      "tag": "faetouched:summoning",
+      "stat": "cantrip:num_summons",
+      "flat": 1
+    },
+    {
+      "scope": "tag",
+      "tag": "faetouched:summoning",
+      "stat": "cantrip:minion_health",
+      "percent": 50
+    },
+    {
+      "scope": "tag",
+      "tag": "faetouched:summoning",
+      "stat": "cantrip:minion_damage",
+      "flat": -1
+    }
+  ]
+}

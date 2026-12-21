@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "spell": "faetouched:s5",
+  "glyph": "faetouched:l1",
+  "stats": {
+    "num_summons": {
+      "flat": 1
+    }
+  }
+}

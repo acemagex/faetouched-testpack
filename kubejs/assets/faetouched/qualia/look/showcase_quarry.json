@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "quale": "faetouched:showcase_marks",
+  "on": { "entities": ["minecraft:goat"] },
+  "tint": [
+    { "when": { "has": "dusk" }, "mode": "colourise", "colour": "#9468D8" },
+    { "when": { "has": "silvered" }, "mode": "hue_shift", "degrees": 45, "colour": "#E6D088" }
+  ],
+  "glow": [
+    { "when": { "has": "moonlit" }, "colour": "#A0E0FF" },
+    { "when": { "has": "dusk" }, "colour": "#B478FF" }
+  ],
+  "particles": [
+    {
+      "when": { "has": "dusk" },
+      "particle": { "type": "minecraft:dust", "color": [0.65, 0.35, 0.95], "scale": 0.7 },
+      "every": 14,
+      "count": 2
+    }
+  ],
+  "name": [
+    { "when": { "has": "moonlit" }, "text": { "text": "Storm-Moon Quarry", "color": "aqua" }, "show": "always" },
+    { "when": { "has": "dusk" }, "text": { "text": "Night-Sworn Quarry", "color": "light_purple" }, "show": "always" },
+    { "when": { "has": "silvered" }, "text": { "text": "Sunlit Quarry", "color": "gold" }, "show": "looked_at" }
+  ]
+}
