@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "says": "The Leshy and its hounds (knowledge/world/creatures/hunting-together.md). Every number is a placeholder, and every sound stands in for one of the author's.",
+  "leads": "faetouched:leshy",
+  "together": 24,
+  "members": {
+    "faetouched:leshy": { "body": "leshy.body.json", "attacks": { "gore": { "weight": "all", "clip": "gore", "at": "hook", "points": 4 }, "grab": { "weight": "all", "clip": "grab", "at": "shut", "points": 4 } } },
+    "faetouched:hound": { "body": "hound.body.json", "attacks": { "bite": { "weight": 4, "clip": "bite", "at": "snap", "sound": "minecraft:entity.wolf.growl" } } }
+  },
+  "room": { "calm": 8, "angry": 12, "angry_below": 0.5 },
+  "between": 10,
+  "pause": [40, 60],
+  "begin_within": 20,
+  "openings": { "turned_away": 3, "healing": 3, "swinging": 2, "shield_elsewhere": 2 },
+  "places": { "off": 5, "outer": 8 },
+  "parts": { "cut_off": { "most": 1, "ahead": 6, "faster": 0.15 }, "drive": { "most": 1 }, "behind": { "most": 2 }, "feint": { "most": 1, "off": 3 } },
+  "keep_part": 30,
+  "disorder": { "scatter": 100, "off": 12 },
+  "calls": {
+    "hunt": "minecraft:entity.wolf.howl", "answer": "minecraft:entity.wolf.howl", "answer_after": [5, 20], "cut_off": "minecraft:entity.wolf.howl",
+    "feint": "minecraft:entity.wolf.ambient", "lost": "minecraft:entity.wolf.whine", "heard": 48
+  }
+}

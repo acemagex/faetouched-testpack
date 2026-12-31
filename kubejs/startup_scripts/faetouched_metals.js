@@ -1,4 +1,4 @@
-// Faetouched metals (B-017, knowledge/systems/materials.md): items, blocks and the quicksilver fluid.
+// Faetouched metals (B-017, knowledge/gameplay/materials/metals-and-ores.md): items, blocks and the quicksilver fluid.
 // Barebones on purpose: every metal exists so it can be adjusted later.
 // Recipes and tags: server_scripts/faetouched_metals.js. Worldgen, ore loot tables: kubejs/data/faetouched/.
 // Textures are scripted placeholders (tools/placeholder-art.mjs, listed in kubejs/placeholders-faetouched.md);

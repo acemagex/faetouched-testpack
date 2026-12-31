@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "kind": "heddle:block_blob",
+  "blocks": "stint:workpiece",
+  "max_size": 2,
+  "floor": "none",
+  "sequence": "faetouched:staff/carve",
+  "session": {
+    "idle_ticks": 6000
+  }
+}

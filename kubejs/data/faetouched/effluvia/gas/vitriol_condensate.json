@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "cloud": "faetouched:vitriol_condensate_cloud",
+  "fluid": "faetouched:vitriol_condensate",
+  "density": 6500,
+  "interval": 1,
+  "settles": {
+    "into": "faetouched:vitriol",
+    "after": 20
+  }
+}

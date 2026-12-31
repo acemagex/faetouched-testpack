@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "grade": "easy",
+  "movement": "walking",
+  "speed": 1.5,
+  "health": 2,
+  "strength": 1,
+  "pattern": "plain",
+  "model": "nibbler"
+}

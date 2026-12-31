@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "of": {
+    "garment": "doublet",
+    "lining": "lining",
+    "fastening": [
+      "points",
+      "rivets"
+    ]
+  },
+  "may_have": {
+    "outer": "outer"
+  },
+  "makes": "faetouched:haft_doublet"
+}

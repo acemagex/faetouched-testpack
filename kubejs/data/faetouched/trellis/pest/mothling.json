@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "grade": "medium",
+  "movement": "flying",
+  "speed": 3,
+  "health": 1,
+  "strength": 1,
+  "pattern": "flee",
+  "model": "mothling"
+}

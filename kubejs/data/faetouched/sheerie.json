@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "says": "Where Sheeries come by themselves, and what is heard while one leads (knowledge/world/creatures/sheerie.md). The author's: anywhere in the bog, always one near a destination, a sound while one leads. Every number and the sound are placeholders. Distances are in blocks, times in ticks. Where they come changes with /reload; when they leave, and the sound, need a restart.",
+  "appears": true,
+  "destinations": {
+    "says": "One at each building of the tag faetouched:sheerie_finds, as soon as a player is about there. It is put down so far from the side of the building that it can lead there from wherever it drifts to. A kind of building that also stands elsewhere counts only in a bog. One that was killed or carried off is followed by another.",
+    "player_within": 80,
+    "nearest": 28,
+    "farthest": 32,
+    "only_in_a_bog": ["minecraft:ruined_portal"],
+    "deep": 3,
+    "next_after": 1200
+  },
+  "drifting": {
+    "says": "Besides those, by night, anywhere on the surface of a biome of the tag faetouched:sheerie_bogs: one try for each player every so often, until so many are about them. They go by day, and when no player is left near them.",
+    "most": 3,
+    "every": 100,
+    "nearest": 24,
+    "farthest": 48,
+    "leave_at": 96
+  },
+  "leads": {
+    "says": "Heard from one that leads, the same whether it means well or not. A volume of 1.5 carries 24 blocks; its light is noticed at 16.",
+    "sound": "minecraft:block.amethyst_block.resonate",
+    "every": 60,
+    "volume": 1.5,
+    "pitch": 0.8
+  }
+}

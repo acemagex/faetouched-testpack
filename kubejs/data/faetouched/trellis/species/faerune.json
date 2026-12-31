@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 11,
+  "difficulty": 12,
+  "plot": 12,
+  "water": 40,
+  "growth": 50,
+  "hardiness": 5,
+  "fertility": 120,
+  "mana": 20,
+  "wilt": 30,
+  "model": "faerune"
+}

@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:mud",
+    { "id": "biomeswevegone:peat", "required": false },
+    { "id": "biomeswevegone:pale_mud", "required": false },
+    { "id": "biomeswevegone:quicksand", "required": false },
+    { "id": "regions_unexplored:peat_mud", "required": false },
+    { "id": "regions_unexplored:silt_mud", "required": false }
+  ]
+}

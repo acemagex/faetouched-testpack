@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "name": "Rust",
+  "states": [
+    {
+      "id": "bright",
+      "name": "bright",
+      "from": 0
+    },
+    {
+      "id": "tarnished",
+      "name": "tarnished",
+      "from": 60
+    },
+    {
+      "id": "rusted",
+      "name": "rusted",
+      "from": 160,
+      "fault": true,
+      "symptoms": {
+        "protection": 0.85
+      }
+    }
+  ],
+  "most": 200
+}

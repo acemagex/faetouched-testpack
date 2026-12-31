@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "items": [
+    "minecraft:leather",
+    "#minecraft:wool_carpets"
+  ],
+  "place": "wrap",
+  "shape": "cloth",
+  "attributes": {
+    "minecraft:generic.attack_speed": 0.1
+  },
+  "out_with": "#c:tools/shear",
+  "sound": "minecraft:block.wool.place"
+}

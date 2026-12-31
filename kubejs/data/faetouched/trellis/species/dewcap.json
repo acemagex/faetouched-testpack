@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 1,
+  "difficulty": 1,
+  "plot": 4,
+  "water": 50,
+  "growth": 20,
+  "hardiness": 2,
+  "fertility": 40,
+  "mana": 2,
+  "wilt": 45,
+  "model": "dewcap"
+}

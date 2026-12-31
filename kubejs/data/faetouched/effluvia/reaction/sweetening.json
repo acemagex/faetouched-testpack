@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "order": 190,
+  "gas": "faetouched:bog_miasma",
+  "with": [
+    {
+      "gas": "faetouched:chlorine"
+    }
+  ],
+  "chance": 0.3,
+  "consume": 1,
+  "consume_other": 1,
+  "burst": {
+    "particle": "minecraft:white_ash",
+    "count": 8
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "format": 1,
+  "order": 40,
+  "from": "#c:concretes",
+  "to": "minecraft:white_concrete"
+}

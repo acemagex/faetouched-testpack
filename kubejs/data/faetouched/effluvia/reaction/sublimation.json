@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "order": 340,
+  "gas": "faetouched:rime",
+  "when": [
+    "warm"
+  ],
+  "chance": 0.02,
+  "consume": 1,
+  "result": {
+    "gas": "faetouched:steam",
+    "layers": "same"
+  },
+  "rig": {
+    "expect": "the rime should lose a layer to steam now and then (2% a check, about 25 s a layer)"
+  }
+}

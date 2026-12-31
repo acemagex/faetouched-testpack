@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "name": "Head",
+  "states": [
+    {
+      "id": "tight",
+      "name": "glued",
+      "from": 0
+    },
+    {
+      "id": "loose",
+      "name": "working loose",
+      "from": 300,
+      "fault": true,
+      "symptoms": {
+        "rattle": "minecraft:block.slime_block.step",
+        "damage": 0.8
+      }
+    }
+  ],
+  "most": 320
+}

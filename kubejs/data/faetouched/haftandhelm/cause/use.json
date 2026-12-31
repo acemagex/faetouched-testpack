@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "on": "use_on_block",
+  "wear": {
+    "edge": 1,
+    "finish": 1
+  }
+}

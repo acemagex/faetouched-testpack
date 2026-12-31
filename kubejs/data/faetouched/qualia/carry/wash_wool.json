@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "target": "faetouched:wash_wool",
+  "carry": [
+    {
+      "quale": "faetouched:textile_grade",
+      "from": [
+        "minecraft:white_wool"
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "faetouched:washed_wool"
+      ]
+    }
+  ]
+}

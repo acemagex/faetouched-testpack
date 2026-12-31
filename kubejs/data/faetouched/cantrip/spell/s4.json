@@ -3,7 +3,7 @@
   "gem": "faetouched:j4",
   "tags": [
     "faetouched:ritualism",
-    "cantrip:zone",
+    "cantrip:pool",
     "cantrip:poison"
   ],
   "damage_types": [
@@ -22,11 +22,20 @@
   },
   "recharge": "faetouched:heavy",
   "cast": {
-    "piece": "cantrip:zone",
+    "piece": "cantrip:pool",
     "each_pulse": [
       {
         "piece": "cantrip:damage"
       }
     ]
+  },
+  "look": {
+    "cast": {
+      "sound": "cantrip:none"
+    },
+    "pool": {
+      "sound": "minecraft:block.brewing_stand.brew",
+      "effect": "faetouched:cantrip_mire"
+    }
   }
 }

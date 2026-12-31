@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "faetouched:thistle",
+      "required": false
+    },
+    {
+      "id": "faetouched:silver_thistle",
+      "required": false
+    },
+    {
+      "id": "faetouched:withered_thistle",
+      "required": false
+    }
+  ]
+}

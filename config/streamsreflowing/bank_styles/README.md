@@ -48,10 +48,14 @@ A ring can be one block, a list of blocks (mixed as patches by default), or an o
 `"bank": { "reach": 50, "block": [...], "pattern": "blobs", "scale": 30, "edge_noise": 0.3, "overrides": [...], "features": [...] }`
 
 ## Which style a stream uses
-Tags are written without `#`: `"tags": ["minecraft:is_forest"]`.
-1. **Exact biome** (`biomes`) beats any tag style, and both beat a style with no biomes/tags.
-2. Within each of those, a **starred** style (`"star": true`) beats every unstarred one.
-3. Then a config style here beats a datapack one; among tag styles, more matching tags beat fewer.
+`"tags": ["minecraft:is_forest", "c:is_swamp"]` matches a biome with ANY of those tags. Put tags in
+brackets to need ALL of them: `"tags": [["minecraft:is_forest", "c:is_cold"], "c:is_swamp"]` = a cold
+forest, or a swamp. (Before 3.0 a plain list needed all of its tags.) `#` is optional.
+1. **Where it comes from, first**: a style in this folder beats any datapack or mod's style, which beats
+   the mod's own built-in styles -- whatever the biomes or tags they name.
+2. Then **exact biome** (`biomes`) beats any tag style, and both beat a style with no biomes/tags;
+   among tag styles, the larger matching bracket beats a single tag.
+3. Within each of those, a **starred** style (`"star": true`) beats every unstarred one.
 
 ## Special blocks
 - `streamsreflowing:chameleon` -- the column's OWN material (dirt under grass, sandstone under sand).

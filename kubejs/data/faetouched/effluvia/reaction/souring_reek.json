@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "order": 70,
+  "gas": "faetouched:glimmermist",
+  "with": [
+    {
+      "gas": "faetouched:reek"
+    }
+  ],
+  "chance": 0.1,
+  "consume": 1,
+  "result": {
+    "gas": "faetouched:reek",
+    "layers": 1,
+    "at": "partner",
+    "when_full": "flip"
+  },
+  "rig": {
+    "gas": "faetouched:reek",
+    "layers": 1
+  }
+}

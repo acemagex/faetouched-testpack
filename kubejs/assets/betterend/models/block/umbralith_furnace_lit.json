@@ -1,0 +1,10 @@
+{
+  "parent": "bclib:block/furnace_glow",
+  "textures": {
+    "particle": "betterend:block/umbralith_furnace_side",
+    "front": "betterend:block/umbralith_furnace_front_on",
+    "glow": "betterend:block/umbralith_furnace_glow",
+    "side": "betterend:block/umbralith_furnace_side",
+    "top": "betterend:block/umbralith_furnace_top"
+  }
+}

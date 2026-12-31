@@ -1,0 +1,25 @@
+{
+  "note": "What the placeholder moon moth's clips and paces are. Its clips' ticks count the 2 they are blended in for: assets/faetouched/animations/entity/moon_moth.animation.json.",
+  "paces": {
+    "still": 0,
+    "flit": 0.08,
+    "seek": 0.16,
+    "flee": 0.3
+  },
+  "boxes": {},
+  "way": {
+    "fly": {
+      "over": 1
+    }
+  },
+  "clips": {
+    "eat": {
+      "ticks": 62,
+      "marks": {}
+    },
+    "lay": {
+      "ticks": 62,
+      "marks": {}
+    }
+  }
+}

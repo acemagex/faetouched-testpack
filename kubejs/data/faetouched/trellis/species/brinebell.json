@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 6,
+  "difficulty": 7,
+  "plot": 8,
+  "water": 60,
+  "growth": 35,
+  "hardiness": 3,
+  "fertility": 80,
+  "mana": 11,
+  "wilt": 30,
+  "model": "brinebell"
+}

@@ -21,7 +21,7 @@
   "mobInstrumentDropFactor": 0.085,
   "showOtherPlayersMelodies": true,
   "autoSynchronize": true,
-  "forceMobsToPickUp": true,
+  "forceMobsToPickUp": false,
   "clickedHelp": true,
   "loadInbuiltMidis": true,
   "stopGameMusicForPlayers": true,

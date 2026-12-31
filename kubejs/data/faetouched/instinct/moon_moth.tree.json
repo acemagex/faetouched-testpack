@@ -1,0 +1,307 @@
+{
+  "format": 1,
+  "creature": "faetouched:moon_moth",
+  "says": "A pale moth that flits through the woods by night. Hungry, it seeks the flower it lives on; fed, it seeks a frame lined with the leaves its worms eat, and lays there. Every number is a placeholder.",
+  "body": "moon_moth.body.json",
+  "start": "rest",
+  "numbers": {
+    "wakes_at": {
+      "value": 5,
+      "says": "light at which it comes out: the darkest night under the open sky reads 4"
+    },
+    "sleeps_at": {
+      "value": 10,
+      "says": "light at which it rests, by day"
+    },
+    "seeks_within": {
+      "value": 32,
+      "says": "blocks round itself in which it finds a flower or a frame"
+    },
+    "round_home": {
+      "value": 24,
+      "says": "blocks from where it came that it flits about in, while it seeks nothing"
+    },
+    "hungry_after": {
+      "value": 1200,
+      "says": "ticks from a laying until it seeks a flower again"
+    },
+    "fright": {
+      "value": 100,
+      "says": "ticks it flees after a blow"
+    }
+  },
+  "facts": {
+    "light": {
+      "type": "light"
+    },
+    "night": {
+      "type": "rule",
+      "condition": {
+        "type": "predicate",
+        "predicate": {
+          "condition": "minecraft:time_check",
+          "period": 24000,
+          "value": {
+            "min": 13000,
+            "max": 23000
+          }
+        }
+      }
+    },
+    "flower": {
+      "type": "spot",
+      "within": "seeks_within",
+      "where": {
+        "type": "predicate",
+        "predicate": {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#faetouched:moon_moth_flowers"
+            }
+          }
+        }
+      }
+    },
+    "frame": {
+      "type": "spot",
+      "within": "seeks_within",
+      "where": {
+        "type": "handandhearth:station",
+        "station": "faetouched:leaf_lined_frame",
+        "below": 1,
+        "pool": "leaves",
+        "least": 1,
+        "free": true
+      }
+    },
+    "going": {
+      "type": "going"
+    },
+    "since_hurt": {
+      "type": "since_hurt"
+    },
+    "home": {
+      "type": "home"
+    }
+  },
+  "memory": {
+    "fed": {
+      "is": "yesno",
+      "says": "whether it has eaten since it last laid"
+    },
+    "goal": {
+      "is": "place",
+      "says": "the flower or the frame it flies to"
+    }
+  },
+  "anytime": [
+    {
+      "to": "flee",
+      "when": "since_hurt < 5"
+    }
+  ],
+  "states": {
+    "rest": {
+      "says": "By day it stays where it is. By night no lamp holds it.",
+      "while": {
+        "pace": "still"
+      },
+      "stays": true,
+      "go": [
+        {
+          "to": "roam",
+          "when": "light <= wakes_at or night"
+        }
+      ]
+    },
+    "roam": {
+      "says": "Flits about the wood, and looks for what it needs next.",
+      "while": {
+        "pace": "flit"
+      },
+      "do": [
+        {
+          "type": "wander",
+          "within": "round_home",
+          "round": "home"
+        }
+      ],
+      "stays": true,
+      "go": [
+        {
+          "to": "rest",
+          "when": "light >= sleeps_at and not night"
+        },
+        {
+          "to": "to_flower",
+          "when": "time_here >= 60 and not fed and has(flower)"
+        },
+        {
+          "to": "to_frame",
+          "when": "time_here >= 60 and fed and has(frame)"
+        }
+      ]
+    },
+    "to_flower": {
+      "says": "Flies to the flower it has found.",
+      "set": {
+        "goal": "flower"
+      },
+      "while": {
+        "pace": "seek"
+      },
+      "do": [
+        {
+          "type": "go_to",
+          "to": "goal",
+          "within": 0.8
+        }
+      ],
+      "most": 900,
+      "otherwise": "roam",
+      "go": [
+        {
+          "to": "eat",
+          "when": "going == 'arrived'"
+        },
+        {
+          "to": "roam",
+          "when": "going == 'no_way' and time_here >= 20"
+        }
+      ]
+    },
+    "eat": {
+      "says": "Drinks from the flower, which stays as it is.",
+      "while": {
+        "pace": "still"
+      },
+      "do": [
+        {
+          "type": "play",
+          "clip": "eat"
+        }
+      ],
+      "most": 100,
+      "then": "sated",
+      "otherwise": "roam"
+    },
+    "sated": {
+      "says": "Has eaten, and can lay now.",
+      "set": {
+        "fed": "true"
+      },
+      "while": {
+        "pace": "flit"
+      },
+      "do": [
+        {
+          "type": "wander",
+          "within": "round_home",
+          "round": "home"
+        }
+      ],
+      "stays": true,
+      "go": [
+        {
+          "to": "rest",
+          "when": "light >= sleeps_at and not night"
+        },
+        {
+          "to": "roam",
+          "when": "time_here >= 20"
+        }
+      ]
+    },
+    "to_frame": {
+      "says": "Flies to a lined frame with room on it.",
+      "set": {
+        "goal": "frame"
+      },
+      "while": {
+        "pace": "seek"
+      },
+      "do": [
+        {
+          "type": "go_to",
+          "to": "goal",
+          "within": 0.8
+        }
+      ],
+      "most": 900,
+      "otherwise": "roam",
+      "go": [
+        {
+          "to": "lay",
+          "when": "going == 'arrived'"
+        },
+        {
+          "to": "roam",
+          "when": "going == 'no_way' and time_here >= 20"
+        }
+      ]
+    },
+    "lay": {
+      "says": "Lays its eggs. How many, and how good they are, is server_scripts/faetouched_moon_moth.js.",
+      "set": {
+        "fed": "false"
+      },
+      "while": {
+        "pace": "still"
+      },
+      "do": [
+        {
+          "type": "play",
+          "clip": "lay"
+        }
+      ],
+      "most": 100,
+      "then": "spent",
+      "otherwise": "spent"
+    },
+    "spent": {
+      "says": "Has laid, and is not hungry yet.",
+      "while": {
+        "pace": "flit"
+      },
+      "do": [
+        {
+          "type": "wander",
+          "within": "round_home",
+          "round": "home"
+        }
+      ],
+      "stays": true,
+      "go": [
+        {
+          "to": "rest",
+          "when": "light >= sleeps_at and not night"
+        },
+        {
+          "to": "roam",
+          "when": "time_here >= hungry_after"
+        }
+      ]
+    },
+    "flee": {
+      "says": "Was hurt, and flutters off.",
+      "while": {
+        "pace": "flee"
+      },
+      "do": [
+        {
+          "type": "wander",
+          "within": "round_home",
+          "round": "home"
+        }
+      ],
+      "stays": true,
+      "go": [
+        {
+          "to": "roam",
+          "when": "time_here >= fright"
+        }
+      ]
+    }
+  }
+}

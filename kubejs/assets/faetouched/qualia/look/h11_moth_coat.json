@@ -1,0 +1,6 @@
+{
+  "format": 1,
+  "quale": "faetouched:h11_coat",
+  "on": { "entities": ["betterend:silk_moth"] },
+  "tint": [ { "when": { "has": "silver" }, "colour": "#E040C0" } ]
+}

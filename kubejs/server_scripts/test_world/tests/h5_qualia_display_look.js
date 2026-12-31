@@ -54,7 +54,7 @@ TEST_WORLD_TESTS['H5'] = {
     cases.forEach(function (c, i) {
       var x = t.x + 1 + i * 2 + 0.5
       summoned += run('summon item ' + x + ' ' + (t.y + 1) + ' ' + (rowZ + 0.5) + ' {Item:' + itemSnbt(c.values) + ',PickupDelay:32767,Age:-32768,NoGravity:1b,Tags:["qualia_h5"]}')
-      summoned += run('summon text_display ' + x + ' ' + (t.y + 1.9) + ' ' + (rowZ + 0.5) + ' {billboard:"center",Tags:["qualia_h5"],text:\'"' + c.label.replace(/'/g, '') + '"\'}')
+      summoned += run('summon text_display ' + x + ' ' + (t.y + 1.9) + ' ' + (rowZ + 0.5) + ' {billboard:"center",alignment:"center",Tags:["qualia_h5"],text:\'"' + c.label.replace(/'/g, '') + '"\'}')
     })
     // the chest at the front, holding the same stacks
     var cx = t.x + 8, cz = t.z + 11

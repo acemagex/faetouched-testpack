@@ -1,0 +1,55 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "faetouched:block/armour_ring",
+    "ring": "faetouched:block/armour_ring"
+  },
+  "elements": [
+    {
+      "from": [
+        -2,
+        3,
+        -2
+      ],
+      "to": [
+        8,
+        3,
+        18
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            4,
+            8
+          ],
+          "texture": "#ring"
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        5,
+        -2
+      ],
+      "to": [
+        18,
+        5,
+        18
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            0,
+            8,
+            8
+          ],
+          "texture": "#ring"
+        }
+      }
+    }
+  ]
+}

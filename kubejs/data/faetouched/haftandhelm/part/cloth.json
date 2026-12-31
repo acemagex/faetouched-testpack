@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "name": "Cloth",
+  "states": [
+    {
+      "id": "whole",
+      "name": "whole",
+      "from": 0
+    },
+    {
+      "id": "frayed",
+      "name": "frayed",
+      "from": 60
+    },
+    {
+      "id": "torn",
+      "name": "torn",
+      "from": 140,
+      "fault": true,
+      "symptoms": {
+        "protection": 0.8
+      }
+    }
+  ],
+  "most": 200
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "framedblocks:block/framed_tank",
+  "textures": {
+    "particle": "framedblocks:block/framed_block"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "tier": 5,
+  "introduces": [
+    "spares"
+  ],
+  "timer": 780,
+  "rounds": 1,
+  "weeds": {
+    "faetouched:creepvine": 1
+  },
+  "weed_interval": 40,
+  "pests": {
+    "faetouched:nibbler": 1
+  },
+  "pest_interval": 40,
+  "pest_cap": 6,
+  "defence_multiplier": 3
+}

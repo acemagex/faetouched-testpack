@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 10,
+  "difficulty": 10,
+  "plot": 12,
+  "water": 45,
+  "growth": 45,
+  "hardiness": 4,
+  "fertility": 100,
+  "mana": 16,
+  "wilt": 30,
+  "model": "wyrdrose"
+}

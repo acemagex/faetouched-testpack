@@ -1,5 +1,6 @@
 {
   "format": 1,
+  "colour": "#C98A4B",
   "logs": [
     "minecraft:oak_log",
     "minecraft:stripped_oak_log"

@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "on": "worn",
+  "tools": "faetouched:doublet",
+  "when": {
+    "type": "haftandhelm:wet"
+  },
+  "wear": {
+    "rust": 0.2
+  }
+}

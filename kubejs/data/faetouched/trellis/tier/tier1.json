@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "tier": 1,
+  "introduces": [
+    "obstacles"
+  ],
+  "timer": 540,
+  "rounds": 1,
+  "defence_multiplier": 3
+}

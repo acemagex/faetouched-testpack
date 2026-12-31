@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": {
+    "id": "haftandhelm:layers",
+    "optional": true
+  },
+  "textures": {
+    "layer0": "faetouched:item/haft_on/long_handle",
+    "layer1": "faetouched:item/haft_seam"
+  }
+}

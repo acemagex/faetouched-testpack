@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "items": "faetouched:thistledown_silk",
+  "place": "lining",
+  "shape": "lining",
+  "parts": {
+    "lining": "faetouched:lining"
+  },
+  "against": {
+    "#minecraft:is_fall": 0.4
+  },
+  "out_with": "minecraft:stick",
+  "sound": "minecraft:block.wool.place"
+}

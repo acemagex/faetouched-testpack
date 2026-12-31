@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "cloud": "faetouched:bog_miasma_cloud",
+  "fluid": "faetouched:bog_miasma",
+  "density": 400,
+  "interval": 4,
+  "effects": [
+    {
+      "effect": "minecraft:nausea",
+      "seconds": 8,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:poison",
+      "seconds": 4,
+      "amplifier": 0
+    }
+  ]
+}

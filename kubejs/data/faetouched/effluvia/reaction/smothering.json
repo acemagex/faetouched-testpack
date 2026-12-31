@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "order": 290,
+  "gas": "faetouched:carbon_dioxide",
+  "with": [
+    {
+      "block": "#minecraft:fire"
+    }
+  ],
+  "chance": 0.5,
+  "consume": 0,
+  "result": {
+    "block": "minecraft:air",
+    "at": "partner"
+  },
+  "rig": {
+    "block": "minecraft:fire",
+    "floor": "minecraft:netherrack",
+    "expect": "the Fire goes out; the Carbon Dioxide stays"
+  }
+}

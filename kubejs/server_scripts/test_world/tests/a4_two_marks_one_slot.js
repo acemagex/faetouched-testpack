@@ -1,4 +1,4 @@
-// Spike A4 (knowledge/proposals/systems-suite-spike.md; prototypes/suite-spike/README.md; B-119 rerun with real
+// Spike A4 (knowledge/archive/proposals/systems-suite-spike.md; prototypes/suite-spike/README.md; B-119 rerun with real
 // qualia): two stacks that differ only in a real quale value (faetouched:a_purity 30 and 70), fed through a hopper
 // into one furnace slot. They must not merge in the input slot, nothing may be lost or doubled, and the two plain
 // results must stack.

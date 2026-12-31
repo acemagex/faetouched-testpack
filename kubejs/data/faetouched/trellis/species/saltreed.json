@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 5,
+  "difficulty": 4,
+  "plot": 6,
+  "water": 55,
+  "growth": 30,
+  "hardiness": 3,
+  "fertility": 60,
+  "mana": 5,
+  "wilt": 30,
+  "model": "saltreed"
+}

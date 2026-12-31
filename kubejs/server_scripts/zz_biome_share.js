@@ -19,7 +19,7 @@
 //   sample, so the default run takes about 10 minutes. The report's y is 'surface'.
 // Quick check: /biome share 20000 (about 98,000 samples, a sixth of the time) answers "did the surface change?"
 //   after underground work; keep the default radius for decisions about the distribution itself
-//   (knowledge/playbooks/testing-loop.md, "Headless server runs").
+//   (knowledge/guides/testing/headless-server.md).
 // Works from the console too (tools/headless-test.js): messages go to the source, not a player.
 // Biome IDs come from the game at runtime; none are written here.
 // Rhino rejects const/let redeclared inside loop bodies, so this file uses var.

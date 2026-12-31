@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "order": 200,
+  "gas": "faetouched:reek",
+  "with": [
+    {
+      "gas": "faetouched:steam"
+    },
+    {
+      "gas": "faetouched:scalding_steam"
+    }
+  ],
+  "min_layers": 8,
+  "chance": 0.25,
+  "consume": 8,
+  "consume_other": 4,
+  "result": {
+    "gas": "faetouched:vitriol_condensate",
+    "layers": "same"
+  }
+}

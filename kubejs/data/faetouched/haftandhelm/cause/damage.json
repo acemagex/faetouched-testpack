@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "on": "damage",
+  "wear": {
+    "edge": 0.5
+  }
+}

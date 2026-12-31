@@ -1,4 +1,4 @@
-// Spike B1 (knowledge/proposals/systems-suite-spike.md, "Tier B, cut by the three rules"; prototypes/suite-spike/tier-b.md):
+// Spike B1 (knowledge/archive/proposals/systems-suite-spike.md, "Tier B, cut by the three rules"; prototypes/suite-spike/tier-b.md):
 // can a KubeJS callback write data on a crafted result, per craft?
 // The test recipe faetouched:spike_b1 (one raw iron into an iron nugget, shapeless) has .modifyResult, and its
 // ServerEvents.modifyRecipeResult handler (server_scripts/test_world/spike_tier_b.js) copies the input's spike mark onto the

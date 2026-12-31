@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "target": "faetouched:weave_thistledown_silk",
+  "carry": [
+    {
+      "quale": "faetouched:textile_grade",
+      "from": [
+        "faetouched:linen_thread",
+        {
+          "fluid": "faetouched:thistledown"
+        }
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "faetouched:thistledown_silk"
+      ]
+    },
+    {
+      "quale": "faetouched:textile_quality",
+      "from": [
+        "faetouched:linen_thread"
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "faetouched:thistledown_silk"
+      ]
+    },
+    {
+      "quale": "faetouched:textile_grain",
+      "from": [
+        "faetouched:linen_thread"
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "faetouched:thistledown_silk"
+      ]
+    }
+  ]
+}

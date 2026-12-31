@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "on": "struck",
+  "by": "#minecraft:is_projectile",
+  "tools": [
+    "faetouched:doublet",
+    "faetouched:cap"
+  ],
+  "wear": {
+    "cloth": 0.5,
+    "mail": 0.5
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    { "id": "biomesoplenty:hanging_cobweb", "required": false },
+    { "id": "biomesoplenty:hanging_cobweb_strand", "required": false },
+    { "id": "biomeswevegone:blueberry_bush", "required": false },
+    { "id": "biomeswevegone:prickly_pear_cactus", "required": false },
+    { "id": "biomeswevegone:shrub", "required": false },
+    { "id": "regions_unexplored:salmonberry_bush", "required": false },
+    { "id": "yungscavebiomes:prickly_vines", "required": false },
+    { "id": "yungscavebiomes:prickly_vines_plant", "required": false }
+  ]
+}

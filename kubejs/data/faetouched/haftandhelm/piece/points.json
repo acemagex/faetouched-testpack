@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "items": "minecraft:string",
+  "place": "fastening",
+  "shape": "points",
+  "parts": {
+    "cords": "faetouched:cords"
+  },
+  "out_with": "#c:tools/shear",
+  "sound": "minecraft:item.armor.equip_leather"
+}

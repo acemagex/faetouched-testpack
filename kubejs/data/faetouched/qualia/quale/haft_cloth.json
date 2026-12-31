@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "shape": {
+    "type": "levels",
+    "steps": [
+      "plain",
+      "fine",
+      "finest"
+    ]
+  },
+  "carriers": [
+    "item"
+  ],
+  "name": {
+    "text": "Cloth"
+  }
+}

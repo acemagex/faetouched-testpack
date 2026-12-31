@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 6,
+  "difficulty": 5,
+  "plot": 6,
+  "water": 50,
+  "growth": 35,
+  "hardiness": 3,
+  "fertility": 70,
+  "mana": 6,
+  "wilt": 30,
+  "model": "ghostcap"
+}

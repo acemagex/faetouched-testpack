@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "air": {
+    "degrees": 20,
+    "slow": 3000
+  },
+  "blend": 20,
+  "bands": [
+    {
+      "name": "black",
+      "from": 0,
+      "colour": "#8A8A8A",
+      "glow": 0
+    },
+    {
+      "name": "dark_red",
+      "from": 600,
+      "colour": "#8E2A1E",
+      "glow": 0.35
+    },
+    {
+      "name": "cherry",
+      "from": 780,
+      "colour": "#E03A24",
+      "glow": 0.6
+    },
+    {
+      "name": "orange",
+      "from": 850,
+      "colour": "#FF8A2B",
+      "glow": 0.8,
+      "works": true
+    },
+    {
+      "name": "yellow",
+      "from": 1000,
+      "colour": "#FFD84A",
+      "glow": 0.95,
+      "works": true
+    },
+    {
+      "name": "white",
+      "from": 1150,
+      "colour": "#FFFFF0",
+      "glow": 1,
+      "works": true,
+      "burns": true
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 name = "Joy of Painting"
-filename = "xercapaint-neoforge-1.21.1-2.0.1.jar"
+filename = "xercapaint-neoforge-1.21.1-3.0.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/YOs4tZea/versions/73U02HbA/xercapaint-neoforge-1.21.1-2.0.1.jar"
+url = "https://cdn.modrinth.com/data/YOs4tZea/versions/V6xYiN2f/xercapaint-neoforge-1.21.1-3.0.0.jar"
 hash-format = "sha512"
-hash = "a79e8f5af0a744492a09e1be417a76f4d4a03786b80d9b9fad298480c09a443a2a1ac54826d42fa8d6b5d1c4b4edc8dc227ba2aa642e7ffb3993bbfbf99c971a"
+hash = "17c9cebca78413486a31f9f15e60edd23d7d03203f8ee96f5b8a18ee5555ba8582cca04e664845570445260451d4592fa6d67a1e1a12382abec4846c3ffee309"
 
 [update]
 [update.modrinth]
 mod-id = "YOs4tZea"
-version = "73U02HbA"
+version = "V6xYiN2f"

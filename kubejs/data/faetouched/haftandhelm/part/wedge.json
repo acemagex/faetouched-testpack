@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "name": "Head",
+  "states": [
+    {
+      "id": "tight",
+      "name": "tight",
+      "from": 0
+    },
+    {
+      "id": "loose",
+      "name": "loose",
+      "from": 120,
+      "fault": true,
+      "symptoms": {
+        "rattle": "minecraft:block.chain.step",
+        "slips": {
+          "chance": 0.04,
+          "to": "off"
+        },
+        "sound": "minecraft:block.chain.place"
+      }
+    },
+    {
+      "id": "off",
+      "name": "off",
+      "from": 200,
+      "fault": true,
+      "symptoms": {
+        "works": false,
+        "flies": {
+          "piece": "head",
+          "shows": "faetouched:haft_pickaxe_head",
+          "back_to": "loose"
+        },
+        "sound": "minecraft:block.chain.break"
+      }
+    }
+  ],
+  "most": 200
+}

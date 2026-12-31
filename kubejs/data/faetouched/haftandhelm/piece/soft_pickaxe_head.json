@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_soft_pickaxe_head",
+  "place": "head",
+  "shape": "pick",
+  "parts": {
+    "edge": "faetouched:edge"
+  },
+  "mining_speed": 0.7,
+  "too_hard": "#minecraft:needs_iron_tool",
+  "attributes": {
+    "minecraft:generic.attack_damage": -1
+  },
+  "sound": "minecraft:block.copper.place"
+}

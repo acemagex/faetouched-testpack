@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 1,
+  "difficulty": 3,
+  "plot": 6,
+  "water": 80,
+  "growth": 30,
+  "hardiness": 4,
+  "fertility": 60,
+  "mana": 4,
+  "wilt": 45,
+  "model": "hushmoss"
+}

@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "name": "Filling the crack",
+  "where": "bench",
+  "parts": "faetouched:haft",
+  "with": "minecraft:gold_nugget",
+  "to": "sound",
+  "at_least": "cracked",
+  "takes": 3,
+  "uses": 1,
+  "mark": {
+    "id": "seam",
+    "name": "a gold seam"
+  },
+  "sound": "minecraft:block.copper.hit"
+}

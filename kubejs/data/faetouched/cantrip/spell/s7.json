@@ -29,5 +29,11 @@
         "piece": "cantrip:damage"
       }
     ]
+  },
+  "look": {
+    "effect": "faetouched:cantrip_ember",
+    "charge": {
+      "sound": "minecraft:block.beacon.power_select"
+    }
   }
 }

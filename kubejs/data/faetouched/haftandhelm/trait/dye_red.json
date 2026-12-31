@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "name": "haft.faetouched.trait.dye_red",
+  "places": [
+    "garment",
+    "lining",
+    "outer",
+    "fastening"
+  ],
+  "when": {
+    "type": "qualia:quale_is",
+    "quale": "faetouched:haft_dye",
+    "has": "red",
+    "carrier": "item"
+  },
+  "against": {
+    "#minecraft:is_fire": {
+      "type": "curve",
+      "input": {
+        "type": "qualia:quale",
+        "quale": "faetouched:haft_cloth",
+        "carrier": "item"
+      },
+      "points": [
+        [
+          1,
+          0.1
+        ],
+        [
+          3,
+          0.2
+        ]
+      ]
+    },
+    "#minecraft:is_explosion": {
+      "type": "curve",
+      "input": {
+        "type": "qualia:quale",
+        "quale": "faetouched:haft_cloth",
+        "carrier": "item"
+      },
+      "points": [
+        [
+          1,
+          0.1
+        ],
+        [
+          3,
+          0.2
+        ]
+      ]
+    }
+  }
+}

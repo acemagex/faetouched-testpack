@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "order": 50,
+  "gas": "faetouched:glimmermist",
+  "with": [
+    {
+      "gas": "faetouched:bog_miasma"
+    }
+  ],
+  "chance": 0.1,
+  "consume": 1,
+  "result": {
+    "gas": "faetouched:bog_miasma",
+    "layers": 1,
+    "at": "partner",
+    "when_full": "flip"
+  },
+  "rig": {
+    "gas": "faetouched:bog_miasma",
+    "layers": 1
+  }
+}

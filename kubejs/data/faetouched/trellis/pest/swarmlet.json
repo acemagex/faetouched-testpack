@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "grade": "medium",
+  "movement": "walking",
+  "speed": 2,
+  "health": 1,
+  "strength": 1,
+  "pattern": "swarm",
+  "group": 3,
+  "model": "swarmlet"
+}

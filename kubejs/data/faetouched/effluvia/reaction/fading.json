@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "order": 350,
+  "gas": "faetouched:glimmermist",
+  "when": [
+    "sky",
+    "day"
+  ],
+  "chance": 0.2,
+  "consume": 1,
+  "rig": {
+    "expect": "the glimmermist should fade away layer by layer (20% a check); under a stained glass roof, or at night, it should not"
+  }
+}

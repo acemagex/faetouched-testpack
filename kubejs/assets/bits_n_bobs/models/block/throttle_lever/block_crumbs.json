@@ -1,0 +1,6 @@
+{
+  "parent": "bits_n_bobs:block/throttle_lever/block",
+  "textures": {
+    "particle": "bits_n_bobs:block/throttle_lever"
+  }
+}

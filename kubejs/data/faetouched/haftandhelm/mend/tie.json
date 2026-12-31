@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "name": "Tying the points",
+  "where": "hand",
+  "parts": "faetouched:cords",
+  "to": "tied",
+  "at_least": "slack",
+  "takes": 20,
+  "sound": "minecraft:item.armor.equip_leather"
+}

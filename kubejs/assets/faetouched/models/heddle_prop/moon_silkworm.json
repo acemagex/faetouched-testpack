@@ -1,0 +1,105 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "faetouched:block/moon_silkworm",
+    "worm": "faetouched:block/moon_silkworm"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        6
+      ],
+      "to": [
+        6,
+        3,
+        10
+      ],
+      "faces": {
+        "down": {
+          "texture": "#worm"
+        },
+        "up": {
+          "texture": "#worm"
+        },
+        "north": {
+          "texture": "#worm"
+        },
+        "south": {
+          "texture": "#worm"
+        },
+        "west": {
+          "texture": "#worm"
+        },
+        "east": {
+          "texture": "#worm"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        0,
+        6
+      ],
+      "to": [
+        10,
+        4,
+        10
+      ],
+      "faces": {
+        "down": {
+          "texture": "#worm"
+        },
+        "up": {
+          "texture": "#worm"
+        },
+        "north": {
+          "texture": "#worm"
+        },
+        "south": {
+          "texture": "#worm"
+        },
+        "west": {
+          "texture": "#worm"
+        },
+        "east": {
+          "texture": "#worm"
+        }
+      }
+    },
+    {
+      "from": [
+        10,
+        0,
+        6
+      ],
+      "to": [
+        14,
+        3,
+        10
+      ],
+      "faces": {
+        "down": {
+          "texture": "#worm"
+        },
+        "up": {
+          "texture": "#worm"
+        },
+        "north": {
+          "texture": "#worm"
+        },
+        "south": {
+          "texture": "#worm"
+        },
+        "west": {
+          "texture": "#worm"
+        },
+        "east": {
+          "texture": "#worm"
+        }
+      }
+    }
+  ]
+}

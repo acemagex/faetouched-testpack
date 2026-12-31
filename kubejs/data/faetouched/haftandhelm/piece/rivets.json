@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "items": "minecraft:iron_nugget",
+  "place": "fastening",
+  "shape": "rivets",
+  "sound": "minecraft:block.anvil.hit"
+}

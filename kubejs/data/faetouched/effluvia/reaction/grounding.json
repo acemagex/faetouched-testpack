@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "order": 250,
+  "gas": "faetouched:zephyr",
+  "with": [
+    {
+      "block": "minecraft:iron_block"
+    },
+    {
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "block": "minecraft:chain"
+    },
+    {
+      "block": "minecraft:iron_door"
+    },
+    {
+      "block": "minecraft:iron_trapdoor"
+    },
+    {
+      "block": "faetouched:steel_block"
+    }
+  ],
+  "chance": 0.25,
+  "consume": 1
+}

@@ -1,6 +1,6 @@
 // Cantrip 0.4.0's play stop, worked by a stand-in player through the commands he will type (B-212; the pens and the ready staves
 // are test_world/cantrip_pens.js, the parts prototypes/magic/pack-slice.js).
-//   the files          Cantrip read the pack's parts: eight spells, the Species and the break display
+//   the files          Cantrip read the pack's parts: nine spells, the Species and the break display
 //   the pens           /cantrip test pens: five seconds later every creature is there, alive, in its pen
 //   staff 1            the command's staff is attuned, full and has four spells; each face cast from the lane at a creature
 //   what shows         the chilled, the rooted and the broken carry the quales the look file reads
@@ -30,7 +30,7 @@ TEST_WORLD_TESTS['C1'] = {
     var lab = twLevel(server, CP_LAB)
     var defs = Cantrip.definitions()
     var id = function (s) { return twRl(s) }
-    t.row('the files', defs.spells().size() == 8 && defs.species().size() == 1 && defs.breakDisplay().isPresent() ? 'pass' : 'fail',
+    t.row('the files', defs.spells().size() == 9 && defs.species().size() == 3 && defs.breakDisplay().isPresent() ? 'pass' : 'fail',
       defs.spells().size() + ' spells, ' + defs.species().size() + ' species, break display ' + defs.breakDisplay().isPresent())
 
     var me = null

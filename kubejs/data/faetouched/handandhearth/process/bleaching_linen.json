@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "at": [
+    "faetouched:linen_laid_out"
+  ],
+  "takes": "faetouched:linen",
+  "away": "waits",
+  "stages": [
+    {
+      "name": "raw",
+      "doses": [
+        {
+          "name": "bleached",
+          "gains": [
+            {
+              "add": 1,
+              "when": {
+                "glimmermist": "any",
+                "open_sky": "any",
+                "daylight": "any"
+              }
+            }
+          ],
+          "right": {
+            "min": 6000
+          }
+        }
+      ],
+      "goes": {
+        "right": "white"
+      }
+    },
+    {
+      "name": "white",
+      "lift": {
+        "right": {
+          "item": "faetouched:linen",
+          "run": {
+            "type": "sequence",
+            "outcomes": [
+              {
+                "type": "qualia:set_quale_from_number",
+                "quale": "faetouched:textile_grade",
+                "carrier": "item",
+                "number": {
+                  "type": "qualia:quale",
+                  "quale": "faetouched:textile_grade",
+                  "carrier": "item"
+                }
+              },
+              {
+                "type": "qualia:set_quale_from_number",
+                "quale": "faetouched:textile_quality",
+                "carrier": "item",
+                "number": {
+                  "type": "qualia:quale",
+                  "quale": "faetouched:textile_quality",
+                  "carrier": "item"
+                }
+              },
+              {
+                "type": "qualia:set_quale_from_number",
+                "quale": "faetouched:textile_grain",
+                "carrier": "item",
+                "number": {
+                  "type": "qualia:quale",
+                  "quale": "faetouched:textile_grain",
+                  "carrier": "item"
+                }
+              },
+              {
+                "type": "qualia:set_quale",
+                "quale": "faetouched:textile_colour",
+                "value": "white"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

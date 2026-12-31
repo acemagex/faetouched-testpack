@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "order": 300,
+  "gas": "faetouched:carbon_dioxide",
+  "with": [
+    {
+      "block": "#minecraft:campfires",
+      "state": {
+        "lit": true
+      }
+    },
+    {
+      "block": "#minecraft:candles",
+      "state": {
+        "lit": true
+      }
+    }
+  ],
+  "chance": 0.5,
+  "consume": 0,
+  "result": {
+    "state": {
+      "lit": false
+    }
+  },
+  "rig": {
+    "block": "minecraft:campfire",
+    "state": {
+      "lit": "true"
+    },
+    "expect": "the campfire should go out (lit false); the carbon dioxide stays"
+  }
+}

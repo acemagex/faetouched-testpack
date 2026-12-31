@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "of": {
+    "head": "pick",
+    "haft": [
+      "short",
+      "long"
+    ],
+    "joint": [
+      "wedge",
+      "glue"
+    ]
+  },
+  "may_have": {
+    "wrap": "cloth"
+  },
+  "makes": "faetouched:haft_pickaxe",
+  "components": {
+    "minecraft:rarity": "uncommon"
+  }
+}

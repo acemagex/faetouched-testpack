@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 11,
+  "difficulty": 13,
+  "plot": 14,
+  "water": 40,
+  "growth": 52,
+  "hardiness": 5,
+  "fertility": 130,
+  "mana": 22,
+  "wilt": 30,
+  "model": "aurorabell"
+}

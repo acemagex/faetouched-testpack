@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "at": [
+    "faetouched:flax_heap"
+  ],
+  "takes": "faetouched:retted_flax",
+  "stages": [
+    {
+      "name": "lying",
+      "lift": {
+        "right": {
+          "item": "faetouched:retted_flax",
+          "run": {
+            "type": "sequence",
+            "outcomes": [
+              {
+                "type": "qualia:set_quale_from_number",
+                "quale": "faetouched:textile_grade",
+                "carrier": "item",
+                "number": {
+                  "type": "qualia:quale",
+                  "quale": "faetouched:textile_grade",
+                  "carrier": "item"
+                }
+              },
+              {
+                "type": "qualia:set_quale_from_number",
+                "quale": "faetouched:textile_quality",
+                "carrier": "item",
+                "number": {
+                  "type": "qualia:quale",
+                  "quale": "faetouched:textile_quality",
+                  "carrier": "item"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

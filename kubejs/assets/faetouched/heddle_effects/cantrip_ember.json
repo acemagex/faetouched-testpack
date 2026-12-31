@@ -1,0 +1,53 @@
+{
+  "format": 2,
+  "note": "Test slice: every moment of S7, none of it art",
+  "moments": {
+    "charge": [
+      {
+        "sprite": "minecraft:generic_0",
+        "glow": false,
+        "rate": [
+          6,
+          40
+        ],
+        "shape": "sphere",
+        "radius": 0.6,
+        "speed": -1.5,
+        "life": 8,
+        "size": [
+          0.03,
+          0.1
+        ],
+        "colour": [
+          "wood",
+          "gem"
+        ]
+      }
+    ],
+    "release": [
+      {
+        "from": "heddle:example_ring",
+        "size": [
+          0.2,
+          1.1
+        ],
+        "life": 6
+      }
+    ],
+    "impact": [
+      {
+        "from": "heddle:example_ring",
+        "start": 1
+      },
+      {
+        "from": "heddle:example_sparks",
+        "burst": 24
+      }
+    ],
+    "fade": [
+      {
+        "from": "heddle:example_smoke"
+      }
+    ]
+  }
+}

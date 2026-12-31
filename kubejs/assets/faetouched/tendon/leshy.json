@@ -9,7 +9,9 @@
   "crouch": 1.25,
   "off_during": [
     "animation.leshy.jump",
-    "animation.leshy.jump_stand"
+    "animation.leshy.jump_stand",
+    "animation.leshy.climb_2",
+    "animation.leshy.climb_3"
   ],
   "limbs": {
     "left_leg": {

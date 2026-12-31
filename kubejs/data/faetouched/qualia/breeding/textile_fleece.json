@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "entities": [
+    "minecraft:sheep"
+  ],
+  "inherit": [
+    "faetouched:textile_grade"
+  ],
+  "outcome": {
+    "type": "if",
+    "condition": {
+      "type": "chance",
+      "probability": 0.2
+    },
+    "then": {
+      "type": "qualia:set_quale_from_number",
+      "quale": "faetouched:textile_grade",
+      "carrier": "entity",
+      "number": {
+        "type": "clamp",
+        "min": 1,
+        "max": 3,
+        "value": {
+          "type": "sum",
+          "terms": [
+            {
+              "type": "qualia:quale",
+              "quale": "faetouched:textile_grade",
+              "carrier": "entity"
+            },
+            1
+          ]
+        }
+      }
+    },
+    "else": {
+      "type": "if",
+      "condition": {
+        "type": "chance",
+        "probability": 0.125
+      },
+      "then": {
+        "type": "qualia:set_quale_from_number",
+        "quale": "faetouched:textile_grade",
+        "carrier": "entity",
+        "number": {
+          "type": "clamp",
+          "min": 1,
+          "max": 3,
+          "value": {
+            "type": "sum",
+            "terms": [
+              {
+                "type": "qualia:quale",
+                "quale": "faetouched:textile_grade",
+                "carrier": "entity"
+              },
+              -1
+            ]
+          }
+        }
+      }
+    }
+  }
+}

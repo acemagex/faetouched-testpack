@@ -1,0 +1,12 @@
+{
+  "disable": true,
+  "filters": [
+    "betterend:infusion_pedestal",
+    "betterend:end_stone_smelter",
+    "betterend:thallasium_anvil",
+    "betterend:terminite_anvil",
+    "betterend:aeternium_anvil",
+    "betternether:cincinnasite_anvil",
+    "betternether:cincinnasite_forge"
+  ]
+}

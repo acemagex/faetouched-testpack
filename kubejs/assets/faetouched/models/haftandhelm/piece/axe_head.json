@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "faetouched:item/haft_on/axe_head"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "haftandhelm:state/edge": 2
+      },
+      "model": "faetouched:item/haft_on/axe_head_dull"
+    }
+  ]
+}

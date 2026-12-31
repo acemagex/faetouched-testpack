@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "faetouched:item/haft_plate"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "haftandhelm:state/rust": 2
+      },
+      "model": "faetouched:item/haft_on/plate_rusted"
+    }
+  ]
+}

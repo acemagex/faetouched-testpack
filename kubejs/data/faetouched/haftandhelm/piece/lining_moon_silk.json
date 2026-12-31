@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "items": [
+    "faetouched:haft_moon_silk",
+    "faetouched:moon_silk"
+  ],
+  "place": "lining",
+  "shape": "lining",
+  "parts": {
+    "lining": "faetouched:lining"
+  },
+  "against": {
+    "#neoforge:is_magic": 0.3
+  },
+  "out_with": "minecraft:stick",
+  "sound": "minecraft:block.wool.place"
+}

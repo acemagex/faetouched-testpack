@@ -1,0 +1,64 @@
+{
+  "textures": {
+    "lid": "minecraft:block/spruce_planks",
+    "particle": "minecraft:block/spruce_planks"
+  },
+  "elements": [
+    {
+      "from": [
+        2.75,
+        14,
+        14
+      ],
+      "to": [
+        13.25,
+        20,
+        15
+      ],
+      "faces": {
+        "down": {
+          "texture": "#lid"
+        },
+        "up": {
+          "texture": "#lid"
+        },
+        "north": {
+          "texture": "#lid",
+          "uv": [
+            2.75,
+            5,
+            13.25,
+            11
+          ]
+        },
+        "south": {
+          "texture": "#lid",
+          "uv": [
+            2.75,
+            5,
+            13.25,
+            11
+          ]
+        },
+        "west": {
+          "texture": "#lid",
+          "uv": [
+            7,
+            5,
+            8,
+            11
+          ]
+        },
+        "east": {
+          "texture": "#lid",
+          "uv": [
+            7,
+            5,
+            8,
+            11
+          ]
+        }
+      }
+    }
+  ]
+}

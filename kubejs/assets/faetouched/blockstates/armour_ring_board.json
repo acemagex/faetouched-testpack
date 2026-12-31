@@ -1,0 +1,38 @@
+{
+  "variants": {
+    "facing=north,upright=false": {
+      "model": "faetouched:block/armour_ring_board"
+    },
+    "facing=north,upright=true": {
+      "model": "faetouched:block/armour_ring_board",
+      "x": 90
+    },
+    "facing=east,upright=false": {
+      "model": "faetouched:block/armour_ring_board",
+      "y": 90
+    },
+    "facing=east,upright=true": {
+      "model": "faetouched:block/armour_ring_board",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south,upright=false": {
+      "model": "faetouched:block/armour_ring_board",
+      "y": 180
+    },
+    "facing=south,upright=true": {
+      "model": "faetouched:block/armour_ring_board",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,upright=false": {
+      "model": "faetouched:block/armour_ring_board",
+      "y": 270
+    },
+    "facing=west,upright=true": {
+      "model": "faetouched:block/armour_ring_board",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "note": "What the placeholder Sheerie's clips and paces are. Its clips' ticks count the 2 they are blended in for: assets/faetouched/animations/entity/sheerie.animation.json. A player walks 0.216 blocks a tick and sprints 0.28: it leads faster than either.",
+  "paces": { "still": 0, "float": 0.06, "lead": 0.32 },
+  "boxes": {},
+  "way": { "fly": { "over": 1.6 } },
+  "clips": {
+    "bob": { "ticks": 30, "marks": {} },
+    "wink": { "ticks": 40, "marks": {} }
+  }
+}

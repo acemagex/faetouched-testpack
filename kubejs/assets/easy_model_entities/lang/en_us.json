@@ -1,0 +1,10 @@
+{
+  "block.easy_model_entities.animated_block": "Animated Block",
+  "block.easy_model_entities.animated_randomly_block": "Animated Randomly Block",
+  "block.easy_model_entities.static_block": "Static Block",
+  "block.easy_model_entities.ticking_block": "Ticking Block",
+  "entity.easy_model_entities.amphibious_entity": "Amphibious Entity",
+  "entity.easy_model_entities.aquatic_entity": "Aquatic Entity",
+  "entity.easy_model_entities.ground_entity": "Ground Entity",
+  "entity.easy_model_entities.static_entity": "Static Entity"
+}

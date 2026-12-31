@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "name": "Damp",
+  "states": [
+    {
+      "id": "dry",
+      "name": "dry",
+      "from": 0
+    },
+    {
+      "id": "damp",
+      "name": "damp",
+      "from": 20
+    },
+    {
+      "id": "soaked",
+      "name": "soaked",
+      "from": 60,
+      "fault": true,
+      "symptoms": {
+        "attributes": {
+          "minecraft:generic.movement_speed": -0.005
+        }
+      }
+    }
+  ],
+  "most": 80
+}

@@ -1,0 +1,87 @@
+[Reach]
+	#How far away the player can place and break blocks.
+	# Default: 200
+	# Range: 0 ~ 1000
+	reachCreative = 200
+	#Maximum reach in survival without upgrades
+	#Consume Power Level upgrades to permanently increase this.
+	# Default: 8
+	# Range: 0 ~ 1000
+	reachLevel0 = 0
+	# Default: 16
+	# Range: 0 ~ 1000
+	reachLevel1 = 8
+	# Default: 32
+	# Range: 0 ~ 1000
+	reachLevel2 = 16
+	# Default: 48
+	# Range: 0 ~ 1000
+	reachLevel3 = 32
+
+[MaxBlocksPlacedAtOnce]
+	#How many blocks can be placed in one click.
+	# Default: 100000
+	# Range: 0 ~ 1000000
+	maxBlocksPlacedAtOnceCreative = 10000
+	#In survival without upgrades
+	#Consume Power Level upgrades to permanently increase this.
+	#Set to 0 to disable Effortless Building Expanded until the player has increased their Building Power Level.
+	# Default: 256
+	# Range: 0 ~ 100000
+	maxBlocksPlacedAtOnceLevel0 = 128
+	# Default: 512
+	# Range: 0 ~ 100000
+	maxBlocksPlacedAtOnceLevel1 = 256
+	# Default: 1024
+	# Range: 0 ~ 100000
+	maxBlocksPlacedAtOnceLevel2 = 512
+	# Default: 2048
+	# Range: 0 ~ 100000
+	maxBlocksPlacedAtOnceLevel3 = 2048
+
+[MaxBlocksPerAxis]
+	#How many blocks can be placed at once per axis when using build modes (e.g. walls).
+	#Also affects the array modifier.
+	# Default: 100000
+	# Range: 0 ~ 1000000
+	maxBlocksPerAxisCreative = 100000
+	#In survival without upgrades
+	#Consume Power Level upgrades to permanently increase this.
+	# Default: 16
+	# Range: 0 ~ 1000
+	maxBlocksPerAxisLevel0 = 8
+	# Default: 32
+	# Range: 0 ~ 1000
+	maxBlocksPerAxisLevel1 = 16
+	# Default: 48
+	# Range: 0 ~ 1000
+	maxBlocksPerAxisLevel2 = 24
+	# Default: 64
+	# Range: 0 ~ 1000
+	maxBlocksPerAxisLevel3 = 32
+
+[MaxMirrorRadius]
+	#The maximum (radial) mirror radius.
+	# Default: 200
+	# Range: 0 ~ 1000
+	maxMirrorRadiusCreative = 200
+	#Maximum reach in survival without upgrades
+	#Consume Reach Upgrades to permanently increase this.
+	# Default: 32
+	# Range: 0 ~ 1000
+	maxMirrorRadiusLevel0 = 16
+	# Default: 64
+	# Range: 0 ~ 1000
+	maxMirrorRadiusLevel1 = 32
+	# Default: 96
+	# Range: 0 ~ 1000
+	maxMirrorRadiusLevel2 = 48
+	# Default: 128
+	# Range: 0 ~ 1000
+	maxMirrorRadiusLevel3 = 64
+
+[Version]
+	#Internal: the config format version. Do not change.
+	# Default: 0
+	# Range: 0 ~ 1000
+	configVersion = 7

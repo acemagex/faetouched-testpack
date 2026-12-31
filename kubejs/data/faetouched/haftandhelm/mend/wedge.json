@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "name": "Wedging it tight",
+  "where": "bench",
+  "parts": [
+    "faetouched:pickaxe_head",
+    "faetouched:axe_head",
+    "faetouched:wedge",
+    "faetouched:hilt"
+  ],
+  "with": "minecraft:stick",
+  "to": "tight",
+  "takes": 4,
+  "uses": 1,
+  "sound": "minecraft:block.wood.hit"
+}

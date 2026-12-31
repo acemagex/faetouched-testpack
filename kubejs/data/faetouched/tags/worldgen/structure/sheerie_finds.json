@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:swamp_hut",
+    "minecraft:ruined_portal",
+    "minecraft:ruined_portal_swamp",
+    { "id": "biomeswevegone:bog_trial", "required": false }
+  ]
+}

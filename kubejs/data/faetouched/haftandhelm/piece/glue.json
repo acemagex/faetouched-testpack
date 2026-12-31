@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "items": "minecraft:slime_ball",
+  "place": "joint",
+  "shape": "glue",
+  "parts": {
+    "head": "faetouched:glue"
+  },
+  "sound": "minecraft:block.slime_block.place"
+}

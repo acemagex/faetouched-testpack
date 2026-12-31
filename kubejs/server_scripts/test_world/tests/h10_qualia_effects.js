@@ -1,4 +1,4 @@
-// Qualia 0.5.0: what a quale does, in a running game (B-102; suite/qualia/docs/effects.md, testing.md). What needs no game
+// Qualia 0.5.0: what a quale does, in a running game (B-102; suite/qualia/docs/effects-attributes.md, testing.md). What needs no game
 // (the effect file's reader and its refusals, the reconciler's plan, the health share, the mob-effect steps, ids by slot)
 // is Qualia's JUnit tests'; every fact about a real entity is here, one per row. Attributes are read with vanilla's
 // /attribute ... get, Qualia's holdings with /qualia effects, both through Brigadier, as H3 and H8 read numbers. The

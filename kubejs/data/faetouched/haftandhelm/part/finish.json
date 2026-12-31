@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "name": "Finish",
+  "states": [
+    {
+      "id": "clean",
+      "name": "clean",
+      "from": 0
+    },
+    {
+      "id": "grimy",
+      "name": "grimy",
+      "from": 50,
+      "symptoms": {
+        "mining_speed": 0.9
+      }
+    }
+  ],
+  "most": 80
+}

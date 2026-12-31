@@ -1,0 +1,121 @@
+{
+  "format": 1,
+  "steps": [
+    {
+      "id": "mark",
+      "type": "stint:mark"
+    },
+    {
+      "id": "spikes",
+      "type": "stint:set_props",
+      "input": {
+        "item": "faetouched:spike",
+        "count": {
+          "type": "clamp",
+          "value": {
+            "type": "round",
+            "value": {
+              "type": "product",
+              "factors": [
+                {
+                  "type": "target_number",
+                  "name": "size"
+                },
+                0.1
+              ]
+            }
+          },
+          "min": 3,
+          "max": 4
+        },
+        "returns": "on_complete"
+      },
+      "settings": {
+        "prop": {
+          "model": "faetouched:heddle_prop/spike"
+        },
+        "grid": 3,
+        "min_spacing": 1.5,
+        "max_gap": 12,
+        "draw": "each",
+        "take_back": false,
+        "min_count": 3,
+        "placement": "lenient",
+        "score": "accuracy",
+        "layout": "sphere",
+        "sounding": {}
+      }
+    },
+    {
+      "id": "chisel",
+      "type": "stint:chisel",
+      "ended_by": "hammer",
+      "settings": {
+        "path": {
+          "type": "stint:web",
+          "along": "spikes",
+          "wrap": 9
+        },
+        "reach": 1,
+        "tool": {
+          "mines": "faetouched:deepslate_tin_ore"
+        },
+        "sound": "minecraft:block.deepslate.hit",
+        "spread": {
+          "chunk": 0.125,
+          "ticks": 2,
+          "sound": "minecraft:block.lantern.hit",
+          "particles": 2
+        },
+        "look": {
+          "cut_colour": 1711276032,
+          "cut_grain": 0.3
+        }
+      }
+    },
+    {
+      "id": "hammer",
+      "type": "stint:hammer",
+      "settings": {
+        "props": "spikes",
+        "tool": {
+          "mines": "faetouched:deepslate_tin_ore"
+        },
+        "depth": 0.28125,
+        "wedge": {}
+      }
+    }
+  ],
+  "yield": [
+    {
+      "score": {
+        "spikes": 1,
+        "chisel": 1,
+        "hammer": 1
+      },
+      "run": {
+        "type": "qualia:set_quale_from_score",
+        "quale": "faetouched:cut",
+        "carrier": "item"
+      }
+    },
+    {
+      "run": {
+        "type": "qualia:set_quale_from_number",
+        "quale": "faetouched:richness",
+        "carrier": "item",
+        "number": {
+          "type": "target_number",
+          "name": "richness"
+        }
+      }
+    }
+  ],
+  "finish": {
+    "along": "chisel",
+    "light_ticks": 100,
+    "pop_ticks": 40,
+    "pop_sound": "minecraft:item.mace.smash_ground",
+    "effect": "faetouched:vein_split"
+  }
+}

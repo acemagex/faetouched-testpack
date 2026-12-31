@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "order": 60,
+  "gas": "faetouched:condensate",
+  "when": [
+    "ultrawarm"
+  ],
+  "consume": "all",
+  "result": {
+    "gas": "faetouched:steam",
+    "ratio": 2
+  }
+}

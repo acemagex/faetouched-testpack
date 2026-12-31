@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "order": 360,
+  "gas": "faetouched:firedamp",
+  "when": [
+    "storm"
+  ],
+  "chance": 0.02,
+  "consume": "all",
+  "result": {
+    "gas": "faetouched:carbon_dioxide",
+    "ratio": 0.5
+  },
+  "burst": {
+    "power_per_layer": 0.15,
+    "max_power": 1.2,
+    "fire": false,
+    "breaks_blocks": false
+  },
+  "rig": {
+    "expect": "the firedamp should flash now and then (2% a check) and leave carbon dioxide; under a glass roof, or in dry weather, it should not"
+  }
+}

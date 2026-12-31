@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 11,
+  "difficulty": 9,
+  "plot": 10,
+  "water": 50,
+  "growth": 45,
+  "hardiness": 3,
+  "fertility": 100,
+  "mana": 15,
+  "wilt": 30,
+  "model": "starglass"
+}

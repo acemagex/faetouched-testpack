@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "target": "faetouched:weave_moon_silk",
+  "carry": [
+    {
+      "quale": "faetouched:textile_grade",
+      "from": [
+        "faetouched:moon_silk_thread"
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "faetouched:moon_silk"
+      ]
+    },
+    {
+      "quale": "faetouched:textile_quality",
+      "from": [
+        "faetouched:moon_silk_thread"
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "faetouched:moon_silk"
+      ]
+    },
+    {
+      "quale": "faetouched:textile_grain",
+      "from": [
+        "faetouched:moon_silk_thread"
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "faetouched:moon_silk"
+      ]
+    }
+  ]
+}

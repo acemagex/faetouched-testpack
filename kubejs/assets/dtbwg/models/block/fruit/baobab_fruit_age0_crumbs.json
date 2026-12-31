@@ -1,0 +1,6 @@
+{
+  "parent": "dtbwg:block/fruit/baobab_fruit_age0",
+  "textures": {
+    "particle": "dtbwg:block/baobab_fruit"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "order": 10,
+  "gas": "faetouched:steam",
+  "with": [
+    {
+      "block": "#minecraft:ice"
+    }
+  ],
+  "min_layers": 2,
+  "consume": "all",
+  "result": {
+    "gas": "faetouched:condensate",
+    "ratio": 0.5
+  },
+  "skip_ultrawarm": true,
+  "rig": {
+    "block": "minecraft:ice",
+    "cells": 2
+  }
+}

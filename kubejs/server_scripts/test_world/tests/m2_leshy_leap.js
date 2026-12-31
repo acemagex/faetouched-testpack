@@ -28,6 +28,8 @@ TEST_WORLD_TESTS['M2'] = {
     if (!Platform.isLoaded('entityjs')) { t.done('skipped', 'EntityJS is not installed'); return }
     var level = t.level, server = t.server, dispatcher = server.getCommands().getDispatcher()
     var source = server.createCommandSourceStack().withSuppressedOutput(), mob = null, data = {}
+    var onlooker = leshyOnlooker(t, 'm2_onlooker', 3424.5, 156, 34.5)
+    if (onlooker == null) { t.done('skipped', 'nobody is near: the server runs without -Dcantrip.standin=true, and no player is within 64 blocks'); return }
 
     function run(command) { return Number(dispatcher.execute('execute in minecraft:overworld ' + command, source)) }
     function check(name, fn, describe) {
@@ -38,6 +40,7 @@ TEST_WORLD_TESTS['M2'] = {
     }
     function fill(box, block) { t.cmd('fill ' + box + ' ' + block) }
     function finish() {
+      onlooker.leave()
       leshyNear(level, t.pos(3424, 151, 16).getCenter()).forEach(function (m) { m.discard() })
       for (var y = 140; y <= 160; y += 10) fill('3392 ' + y + ' 0 3455 ' + (y + 9) + ' 31', 'minecraft:air')
       t.cmd('forceload remove ' + TW_M2_AREA)
@@ -137,7 +140,7 @@ TEST_WORLD_TESTS['M2'] = {
       place(3397.5)
       watch(700, function (n) { if (n == 5) run('positioned 3425.5 155 16.5 rotated 0 90 run leshy jump') }, function (n) { return n > 10 && !mob.persistentData.contains('leshy_spot') && flight() == null }, function (over, n) {
         check('will not', function () {
-          data.willNot = { ticks: n, says: leapt() }
+          data.willNot = { ticks: n, says: leapt(), x: Number(mob.getX()), z: Number(mob.getZ()), spot: String(mob.persistentData.getString('leshy_spot')), state: String(global.leshyMind() == null ? '' : global.leshyMind().state(mob)) }
           return over && /nowhere|narrow|dead end/.test(leapt()) && Number(mob.getY()) > 150.9 ? true : 'over ' + over + ': ' + leapt() + ', at y ' + mob.getY()
         }, 'an island three blocks wide: it stays on its own side and says why')
         broken()
@@ -185,15 +188,17 @@ TEST_WORLD_TESTS['M2'] = {
       lay(cases[0])
       place(3405.5)
       var seen = {}, health = 0
-      watch(80, function (n) {
-        // its goals are let be: none of them touches its pace while it strolls or stands
+      watch(88, function (n) {
+        // a lane that leads nowhere: its tree stands aside, and none of the scripts' goals touches its pace
+        if (n == 1) mob.persistentData.putString('leshy_lane', 'none')
+        n -= 8
         if (n == 3) { seen.stands = high(); health = Number(mob.getHealth()); leshySetPace(mob, 'sprint') }
         if (n == 5) { seen.sprint = high(); fill('3392 155 6 3415 155 26', 'minecraft:stone') } // four blocks of room
         if (n == 6) leshySetPace(mob, 'walk')
         if (n == 25) { seen.under = high(); fill('3392 155 6 3415 155 26', 'minecraft:air') }
         if (n == 28) { seen.after = high(); seen.spared = Number(mob.getHealth()) >= health; fill('3392 154 6 3415 156 26', 'minecraft:stone') }
         if (n == 60) { seen.buried = Number(mob.getHealth()) < health; fill('3392 154 6 3415 156 26', 'minecraft:air') }
-      }, function (n) { return n >= 62 }, function () {
+      }, function (n) { return n >= 70 }, function () {
         data.box = seen
         check('box', function () {
           var got = [seen.stands, seen.sprint, seen.under, seen.after].map(function (h) { return h.toFixed(2) }).join()
@@ -207,11 +212,11 @@ TEST_WORLD_TESTS['M2'] = {
       var from = { x: 3409.5, y: 151, z: 16.5, yaw: -90, moving: true, past: [] }, goal = { x: 3445.5, y: 151, z: 16.5 }, got = null
       lay(cases[0])
       var began = Date.now()
-      for (var i = 0; i < 20; i++) got = leshyLeap(leshyWorld(mob), from, goal)
+      for (var i = 0; i < 20; i++) got = leshyAtOnce(leshyLeap(leshyWorld(mob), from, goal))
       var yes = (Date.now() - began) / 20
       fill('3422 150 6 3455 150 26', 'minecraft:air')
       began = Date.now()
-      for (var k = 0; k < 20; k++) got = leshyLeap(leshyWorld(mob), from, goal)
+      for (var k = 0; k < 20; k++) got = leshyAtOnce(leshyLeap(leshyWorld(mob), from, goal))
       var no = (Date.now() - began) / 20
       data.cost = { found: yes, refused: no }
       check('cost', function () { return yes < 15 && no < 15 ? true : yes + ' and ' + no + ' ms' }, 'one look takes under 15 ms, found (' + yes.toFixed(1) + ') or refused (' + no.toFixed(1) + '); it looks every 5 ticks')

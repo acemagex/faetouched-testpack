@@ -1,4 +1,4 @@
-// The tin vein blocks, the spike and the two quales (B-146; knowledge/apis/suite-stint.md, "The tiered vein"), in the
+// The tin vein blocks, the spike and the two quales (B-146; knowledge/technical/suite-bridges/suite-stint.md), in the
 // overworld, chunk (90, 0), x 1440 to 1455, forceloaded for the run. Every row that says a vein does something has a
 // control on the loose tin ore that answers the other way.
 

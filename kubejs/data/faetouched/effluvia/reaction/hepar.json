@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "order": 220,
+  "gas": "faetouched:hydrogen",
+  "with": [
+    {
+      "gas": "faetouched:reek"
+    }
+  ],
+  "chance": 0.25,
+  "consume": "all",
+  "consume_other": 1,
+  "result": {
+    "gas": "faetouched:bog_miasma",
+    "layers": "same"
+  }
+}

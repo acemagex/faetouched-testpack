@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_doublet",
+  "parts": {
+    "cloth": "faetouched:cloth",
+    "lining": "faetouched:lining",
+    "cords": "faetouched:cords",
+    "damp": "faetouched:damp"
+  }
+}

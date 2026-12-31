@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "name": "Edge",
+  "states": [
+    {
+      "id": "keen",
+      "name": "keen",
+      "from": 0
+    },
+    {
+      "id": "worn",
+      "name": "worn",
+      "from": 60
+    },
+    {
+      "id": "dull",
+      "name": "dull",
+      "from": 160,
+      "fault": true,
+      "symptoms": {
+        "mining_speed": 0.6,
+        "damage": 0.7
+      }
+    }
+  ],
+  "most": 240,
+  "can_lose": 0.3
+}

@@ -1,0 +1,20 @@
+{
+  "format": 2,
+  "says": "Factories (knowledge/gameplay/factories.md). Placeholder goods and numbers. fillers: the tiers from the plainest to the best; a factory counts as the plainest filler in it, so a better tier helps only as a full set. Each factory has its own numbers. bone_works: raw_per_charge raw goods become a charge, the millstone grinds it, and the outlet turns it into the product, as many as yield names for the factory's tier (a single millstone gives 3.75 bone meal a bone on average). Times are ticks (the millstone's at 16 RPM; it is faster the faster it turns). ghosts: the building mode of a sneaking click; every missing block shows at the opacity alpha, under a tint: a colour, laid over the block at the strength tint_alpha. All of them brighten and dim together once in pulse_ticks, losing the share pulse at the dimmest. The mode ends reach blocks from the controller, and what is still missing fades over fade_ticks while the sound plays. Everything here needs /reload, a new filler tier too.",
+  "fillers": [
+    { "name": "plain", "blocks": ["minecraft:bricks"] },
+    { "name": "brass", "blocks": ["create:brass_block"] }
+  ],
+  "ghosts": { "reach": 16, "alpha": 0.85, "tint": "#4699FF", "tint_alpha": 0.7, "pulse": 0.25, "pulse_ticks": 50, "fade_ticks": 16, "sound": "minecraft:block.amethyst_block.chime" },
+  "bone_works": {
+    "raw": "minecraft:bone",
+    "charge": "faetouched:bone_charge",
+    "ground": "faetouched:ground_bone_charge",
+    "product": "minecraft:bone_meal",
+    "raw_per_charge": 4,
+    "yield": { "plain": 30, "brass": 36 },
+    "pack_ticks": 20,
+    "grind_ticks": 100,
+    "unpack_ticks": 20
+  }
+}

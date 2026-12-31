@@ -103,6 +103,10 @@ function bsShared() { return global.biomeShots }
 // state stays in the copy that ticks. A reopened world loads once; this suits both.
 var BS_NO_REQUEST = 'none'
 bsShared().put('request', BS_NO_REQUEST)   // one left by an earlier world
+// The same for a run cut off by leaving the world or by /reload: no run is on when this script loads, and the client half
+// would go on hiding the HUD and freeing the mouse, in the next world too.
+bsShared().put('phase', 'idle')
+bsShared().put('active', 'no')
 
 function bsPost(request) { bsShared().put('request', JSON.stringify(request)) }
 

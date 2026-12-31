@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "tier": 3,
+  "introduces": [
+    "medium_rocks"
+  ],
+  "timer": 780,
+  "rounds": 1,
+  "pests": {
+    "faetouched:nibbler": 1
+  },
+  "pest_interval": 40,
+  "pest_cap": 6,
+  "defence_multiplier": 3
+}

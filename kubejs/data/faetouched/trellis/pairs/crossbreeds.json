@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "pairs": [
+    {
+      "parents": [
+        "faetouched:dewcap",
+        "faetouched:glimmerbean"
+      ],
+      "child": "faetouched:moonbell"
+    },
+    {
+      "parents": [
+        "faetouched:thimbleroot",
+        "faetouched:hushmoss"
+      ],
+      "child": "faetouched:fernwhistle"
+    },
+    {
+      "parents": [
+        "faetouched:glimmerbean",
+        "faetouched:brindlewort"
+      ],
+      "child": "faetouched:sunthistle"
+    },
+    {
+      "parents": [
+        "faetouched:hushmoss",
+        "faetouched:emberpod"
+      ],
+      "child": "faetouched:ashblossom"
+    },
+    {
+      "parents": [
+        "faetouched:moonbell",
+        "faetouched:fernwhistle"
+      ],
+      "child": "faetouched:starglass"
+    },
+    {
+      "parents": [
+        "faetouched:sunthistle",
+        "faetouched:ashblossom"
+      ],
+      "child": "faetouched:wyrdrose"
+    },
+    {
+      "parents": [
+        "faetouched:wyrdrose",
+        "faetouched:starglass"
+      ],
+      "child": "faetouched:faerune"
+    },
+    {
+      "parents": [
+        "faetouched:sunthistle",
+        "faetouched:fernwhistle"
+      ],
+      "child": "faetouched:suncurl"
+    },
+    {
+      "parents": [
+        "faetouched:saltreed",
+        "faetouched:dewcap"
+      ],
+      "child": "faetouched:brinebell"
+    },
+    {
+      "parents": [
+        "faetouched:ghostcap",
+        "faetouched:hushmoss"
+      ],
+      "child": "faetouched:palewick"
+    },
+    {
+      "parents": [
+        "faetouched:bramblethorn",
+        "faetouched:brindlewort"
+      ],
+      "child": "faetouched:thornlace"
+    },
+    {
+      "parents": [
+        "faetouched:owlclover",
+        "faetouched:glimmerbean"
+      ],
+      "child": "faetouched:duskclover"
+    },
+    {
+      "parents": [
+        "faetouched:wyrdrose",
+        "faetouched:duskclover"
+      ],
+      "child": "faetouched:nightbriar"
+    },
+    {
+      "parents": [
+        "faetouched:nightbriar",
+        "faetouched:wyrdrose"
+      ],
+      "child": "faetouched:gloamcrown"
+    },
+    {
+      "parents": [
+        "faetouched:faerune",
+        "faetouched:starglass"
+      ],
+      "child": "faetouched:aurorabell"
+    }
+  ]
+}

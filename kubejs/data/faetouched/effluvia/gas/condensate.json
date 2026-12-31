@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "cloud": "faetouched:condensate_cloud",
+  "fluid": "faetouched:condensate",
+  "density": 5000,
+  "interval": 1,
+  "settles": {
+    "into": "minecraft:water",
+    "after": 20
+  }
+}

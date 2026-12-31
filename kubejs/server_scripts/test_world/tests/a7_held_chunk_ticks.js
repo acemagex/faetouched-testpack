@@ -1,4 +1,4 @@
-// Spike A7 (knowledge/proposals/systems-suite-spike.md; prototypes/suite-spike/README.md): does a chunk held by
+// Spike A7 (knowledge/archive/proposals/systems-suite-spike.md; prototypes/suite-spike/README.md): does a chunk held by
 // Create: Power Loader's chunk loader get random ticks with nobody near? And does the gas engine keep moving steam
 // there?
 //
@@ -34,7 +34,7 @@ var TW_A7_SPEED = 1000             // crop growth while it runs (the checklist's
 var TW_A7_CEILING = 20 * 60        // the most ticks of growth before the test ends anyway
 var TW_A7_MIN_SAMPLES = 10         // one-second samples needed before the test may end early
 var TW_A7_Y = 64                   // the wheat's height
-var TW_A7_STEAM_Y = 313            // /gas places its gas 3 blocks above the position: the steam starts at Y 316
+var TW_A7_STEAM_Y = 313            // /effluvia put places its gas 3 blocks above the position: the steam starts at Y 316
 var TW_A7_TOP = 319                // the overworld's highest block, where steam loses its layers
 var TW_A7_NEAR = 256               // a player this close to a patch spoils the run
 
@@ -149,7 +149,7 @@ TEST_WORLD_TESTS['A7'] = {
       t.after(100, function () {
         var steamStart = 0
         try {
-          t.cmd('execute positioned ' + steamAt.x + ' ' + TW_A7_STEAM_Y + ' ' + steamAt.z + ' run gas 16')
+          t.cmd('execute positioned ' + steamAt.x + ' ' + TW_A7_STEAM_Y + ' ' + steamAt.z + ' run effluvia put faetouched:steam 16')
           steamStart = countSteam()
         } catch (err) { t.log('steam not released: ' + err) }
         t.log('steam blocks just after release: ' + steamStart)
@@ -214,7 +214,7 @@ function twA7Judge(t, r) {
   else if (!grew) t.row('random ticks in the held chunk', 'inconclusive', 'the loader patch grew to mean ' + lm.toFixed(1) + ', the control to ' + cm.toFixed(1) + ': neither the pass nor the fail mark')
   else t.row('random ticks in the held chunk', 'inconclusive', 'the control grew too (mean ' + cm.toFixed(1) + ') although its chunk was unloaded: something else ticked it')
 
-  if (r.steamStart == 0) t.row('steam keeps moving in the held chunk', 'skipped', 'no steam was placed (the /gas command is missing or failed)')
+  if (r.steamStart == 0) t.row('steam keeps moving in the held chunk', 'skipped', 'no steam was placed (the /effluvia command is missing or failed)')
   else if (r.steamEnd == 0) t.row('steam keeps moving in the held chunk', 'pass', r.steamStart + ' steam blocks at release, none left in the chunk at the end')
   else if (grew) t.row('steam keeps moving in the held chunk', 'fail', 'the wheat grew but ' + r.steamEnd + ' steam blocks are still there: by the engine\'s code this should not happen; the session reads the game\'s log')
   else t.row('steam keeps moving in the held chunk', 'fail', r.steamEnd + ' steam blocks still there: the gas stood still')

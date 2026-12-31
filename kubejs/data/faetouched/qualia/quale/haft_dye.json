@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "shape": {
+    "type": "labels",
+    "labels": [
+      "red",
+      "blue",
+      "green"
+    ]
+  },
+  "carriers": [
+    "item"
+  ],
+  "name": {
+    "text": "Dye"
+  }
+}

@@ -1,13 +1,13 @@
 name = "Faetouched (test)"
 author = "acemagex"
-version = "2026-12-20-2718d44"
+version = "2026-12-31-d317e2fc8"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "1408ad1de71c21bb7c6470d0e6a67b02c5df75b205410619382bea695f6549ce"
+hash = "564f459287680c139ef968fc85ac1bb7f8d805aad18d87e7e2c5bfb56085456e"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.265"
+neoforge = "21.1.268"

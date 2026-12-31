@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 8,
+  "difficulty": 8,
+  "plot": 10,
+  "water": 45,
+  "growth": 38,
+  "hardiness": 5,
+  "fertility": 85,
+  "mana": 12,
+  "wilt": 30,
+  "model": "thornlace"
+}

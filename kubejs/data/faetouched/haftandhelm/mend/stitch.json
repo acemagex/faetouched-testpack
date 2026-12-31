@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "name": "Stitching",
+  "where": "hand",
+  "parts": "faetouched:cloth",
+  "with": "minecraft:string",
+  "to": "whole",
+  "takes": 60,
+  "uses": 1,
+  "mark": {
+    "id": "stitches",
+    "name": "stitched"
+  },
+  "sound": "minecraft:block.wool.place"
+}

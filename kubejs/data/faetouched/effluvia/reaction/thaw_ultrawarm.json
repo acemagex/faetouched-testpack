@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "order": 230,
+  "gas": "faetouched:rime",
+  "when": [
+    "ultrawarm"
+  ],
+  "consume": "all",
+  "result": {
+    "gas": "faetouched:steam",
+    "layers": "same"
+  }
+}

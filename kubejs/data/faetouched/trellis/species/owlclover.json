@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 8,
+  "difficulty": 7,
+  "plot": 8,
+  "water": 45,
+  "growth": 40,
+  "hardiness": 4,
+  "fertility": 80,
+  "mana": 8,
+  "wilt": 30,
+  "model": "owlclover"
+}

@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 7,
+  "difficulty": 8,
+  "plot": 8,
+  "water": 55,
+  "growth": 38,
+  "hardiness": 4,
+  "fertility": 80,
+  "mana": 11,
+  "wilt": 30,
+  "model": "palewick"
+}

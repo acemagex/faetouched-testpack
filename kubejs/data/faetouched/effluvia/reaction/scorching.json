@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "order": 400,
+  "gas": "faetouched:steam",
+  "with": [
+    {
+      "block": "#minecraft:fire"
+    },
+    {
+      "block": "#minecraft:campfires",
+      "state": {
+        "lit": true
+      }
+    },
+    {
+      "block": "#minecraft:candles",
+      "state": {
+        "lit": true
+      }
+    },
+    {
+      "fluid": "#minecraft:lava"
+    }
+  ],
+  "chance": 0.25,
+  "consume": "all",
+  "result": {
+    "gas": "faetouched:scalding_steam",
+    "layers": "same"
+  },
+  "rig": {
+    "block": "minecraft:fire",
+    "floor": "minecraft:netherrack"
+  }
+}

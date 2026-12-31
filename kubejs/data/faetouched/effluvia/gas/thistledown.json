@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "cloud": "faetouched:thistledown_cloud",
+  "fluid": "faetouched:thistledown",
+  "density": -600,
+  "interval": 3,
+  "ceiling": "top",
+  "ceilings": {
+    "minecraft:the_nether": 245
+  }
+}

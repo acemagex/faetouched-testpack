@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "order": 30,
+  "gas": "faetouched:chlorine",
+  "with": [
+    {
+      "fluid": "#minecraft:water"
+    }
+  ],
+  "chance": 0.2,
+  "consume": 1,
+  "rig": {
+    "fluid": "minecraft:water"
+  }
+}

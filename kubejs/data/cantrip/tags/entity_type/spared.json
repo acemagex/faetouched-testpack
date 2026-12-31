@@ -295,10 +295,6 @@
     {
       "id": "easy_npc:zombified_piglin_raw",
       "required": false
-    },
-    {
-      "id": "keeper_wisps:wisp",
-      "required": false
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "grade": "hard",
+  "movement": "burrowing",
+  "speed": 1,
+  "health": 3,
+  "strength": 2,
+  "pattern": "plain",
+  "model": "grubling"
+}

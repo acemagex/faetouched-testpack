@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "cloud": "faetouched:scalding_steam_cloud",
+  "fluid": "faetouched:scalding_steam",
+  "density": -1200,
+  "interval": 1,
+  "ceiling": "top",
+  "ceilings": {
+    "minecraft:the_nether": 245
+  },
+  "effects": [
+    {
+      "damage": "minecraft:hot_floor",
+      "amount": 1,
+      "every": 10
+    }
+  ]
+}

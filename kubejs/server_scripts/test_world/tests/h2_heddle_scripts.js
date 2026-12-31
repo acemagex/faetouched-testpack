@@ -8,7 +8,7 @@
 //   wrong kind        a quantity that returns a string is 0, and a condition that returns a number says no (1)
 //   mod namespace     the script's registrations of heddle:all and minecraft:h2_refused are refused by the namespace
 //                     rule: heddle:all still answers as Heddle's own (2) and minecraft:h2_refused reads as unknown (1)
-//   medium engine     which engine answers (0 none; 1 a script engine: the pack's gas engine, once it answers)
+//   medium engine     which engine answers (0 none; 1 a script's; 2 a mod's, such as Effluvia, the pack's gas engine)
 //   medium emit       250 mB of faetouched:steam emitted in open air: 250 accepted either way (vented with no engine)
 //   medium read       the cell after it: nothing with no engine (0); the gas engine's steam (250) when it answers
 //   medium simulate   a simulated emit of 250 mB answers 250, and the cell after it is empty (nothing placed)
@@ -64,16 +64,17 @@ TEST_WORLD_TESTS['H2'] = {
     row('wrong kind: condition', 'heddle eval condition {"type":"faetouched:h2_number"}', function (n) { return n == 1 }, 'a condition returning a number says no')
     row('mod namespace: heddle', 'heddle eval condition {"type":"all","conditions":[]}', function (n) { return n == 2 }, 'heddle:all is still Heddle\'s own')
     row('mod namespace: minecraft', 'heddle eval condition {"type":"minecraft:h2_refused"}', function (n) { return n == 1 }, 'a script type under minecraft: is refused and reads as unknown')
-    var engine = row('medium engine', 'heddle medium engine', function (n) { return n == 0 || n == 1 }, 'none or a script engine answers (0 none, 1 script)')
-    // Open air above the world's spawn chunk, which stays loaded.
+    var engine = row('medium engine', 'heddle medium engine', function (n) { return n == 0 || n == 1 || n == 2 }, 'none, a script\'s or a mod\'s engine answers (0 none, 1 script, 2 Java)')
+    // Open air above the world's spawn chunk. It stays loaded in the test tier only: the full pack's Ksyxis
+    // removes the spawn chunks, so there this needs a player near the spawn.
     var at = 'execute in minecraft:overworld positioned 0 150 0 run '
     row('medium emit', at + 'heddle medium emit faetouched:steam 250', function (n) { return n == 250 }, 'all 250 mB accepted (vented with no engine, placed by the gas engine)')
-    row('medium read', at + 'heddle medium read', function (n) { return engine == 1 ? n == 250 : n == 0 }, engine == 1 ? 'the gas engine reads the steam back' : 'with no engine nothing is read')
+    row('medium read', at + 'heddle medium read', function (n) { return engine > 0 ? n == 250 : n == 0 }, engine > 0 ? 'the gas engine reads the steam back' : 'with no engine nothing is read')
     // A simulated emit at another open-air cell answers what it would take and places nothing there.
     var at2 = 'execute in minecraft:overworld positioned 0 170 0 run '
     row('medium simulate', at2 + 'heddle medium emit faetouched:steam 250 simulate', function (n) { return n == 250 }, 'a simulated emit answers 250')
     row('medium simulate places nothing', at2 + 'heddle medium read', function (n) { return n == 0 }, 'the cell after a simulated emit is empty')
-    row('medium simulating', at + 'heddle medium simulating', function (n) { return engine == 1 ? n == 1 : n == 0 }, engine == 1 ? 'the gas engine steps the spawn chunk (it ticks)' : 'with no engine nothing simulates')
+    row('medium simulating', at + 'heddle medium simulating', function (n) { return engine > 0 ? n == 1 : n == 0 }, engine > 0 ? 'the gas engine steps the spawn chunk (it ticks)' : 'with no engine nothing simulates')
     // The control: a cell in a chunk nobody loads (shouldTickBlocksAt loads nothing) is never simulating.
     row('medium not simulating far away', 'execute in minecraft:overworld positioned 1000000 150 1000000 run heddle medium simulating', function (n) { return n == 0 }, 'a cell in an unloaded chunk is not simulating')
     t.fromRows('Heddle\'s script binding and medium through its commands')

@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "steps": [
+    {
+      "id": "carve",
+      "type": "stint:carve",
+      "on_fail": "fail_stint",
+      "needs": {
+        "type": "heddle:item_is",
+        "item": "faetouched:cantrip_carving_tool",
+        "reason": "message.faetouched.staff_making.tool"
+      },
+      "settings": {
+        "resolution": 16,
+        "guide": {
+          "workpiece": true
+        }
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "faetouched:cantrip_staff",
+      "name": "staff"
+    }
+  ],
+  "yield": [
+    {
+      "run": {
+        "type": "cantrip:make_staff",
+        "frame": "faetouched:f1",
+        "log": "placed_from",
+        "subject": "staff"
+      }
+    }
+  ],
+  "remains": {
+    "items": [
+      {
+        "id": "cantrip:broken_staff",
+        "count": 1
+      }
+    ],
+    "consume": true
+  }
+}

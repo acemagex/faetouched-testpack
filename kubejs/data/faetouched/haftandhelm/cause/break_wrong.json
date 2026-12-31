@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "on": "break_block",
+  "when": {
+    "type": "not",
+    "condition": {
+      "type": "haftandhelm:right_tool"
+    }
+  },
+  "wear": {
+    "edge": 1,
+    "haft": 0.5
+  }
+}

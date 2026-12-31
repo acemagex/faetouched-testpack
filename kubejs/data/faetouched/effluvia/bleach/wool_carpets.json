@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "order": 20,
+  "from": "#minecraft:wool_carpets",
+  "to": "minecraft:white_carpet",
+  "except": [
+    "biomeswevegone:cattail_thatch_carpet"
+  ]
+}

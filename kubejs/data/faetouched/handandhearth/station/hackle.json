@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "pools": {
+    "pulls": {
+      "holds": 1
+    }
+  },
+  "handles": {
+    "stalks": {
+      "fills": "pulls",
+      "gives": 1,
+      "every": 12
+    }
+  }
+}

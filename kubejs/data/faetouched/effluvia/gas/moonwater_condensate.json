@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "cloud": "faetouched:moonwater_condensate_cloud",
+  "fluid": "faetouched:moonwater_condensate",
+  "density": 5500,
+  "interval": 1,
+  "settles": {
+    "into": "faetouched:moonwater",
+    "after": 20
+  }
+}

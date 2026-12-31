@@ -1,4 +1,4 @@
-// Faetouched Fixes, mixin_signature_repair (B-233; knowledge/playbooks/faetouched-fixes.md): can a script read a
+// Faetouched Fixes, mixin_signature_repair (B-233; fixes/docs/runtime-and-ui.md): can a script read a
 // NeoForge holder field of one of the pack's own mods?
 // Sparkweave 0.510.0's mixin on DeferredHolder makes Mixin 0.8.7 rewrite the class's generic signature as <R> alone,
 // with Supplier<T> still naming T. Rhino reflects on a holder's class when a script first touches one: on Java 25

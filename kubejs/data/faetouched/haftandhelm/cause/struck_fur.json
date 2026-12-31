@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "on": "struck",
+  "tools": "faetouched:doublet",
+  "when": {
+    "type": "item_is",
+    "item": "minecraft:rabbit_hide",
+    "subject": "lining"
+  },
+  "wear": {
+    "lining": 0.5
+  }
+}

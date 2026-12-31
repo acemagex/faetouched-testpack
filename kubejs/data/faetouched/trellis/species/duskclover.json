@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 9,
+  "difficulty": 8,
+  "plot": 10,
+  "water": 50,
+  "growth": 40,
+  "hardiness": 4,
+  "fertility": 85,
+  "mana": 12,
+  "wilt": 30,
+  "model": "duskclover"
+}

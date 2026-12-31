@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "order": 330,
+  "gas": "faetouched:condensate",
+  "with": [
+    {
+      "gas": "faetouched:rime"
+    }
+  ],
+  "min_layers": 8,
+  "consume": 8,
+  "consume_other": 1,
+  "result": {
+    "block": "minecraft:ice",
+    "at": "self"
+  },
+  "rig": {
+    "gas": "faetouched:rime",
+    "expect": "the full cell freezes into ice; 6 layers of condensate and 7 of rime stay"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 3,
+  "difficulty": 5,
+  "plot": 8,
+  "water": 40,
+  "growth": 35,
+  "hardiness": 3,
+  "fertility": 80,
+  "mana": 7,
+  "wilt": 30,
+  "model": "emberpod"
+}

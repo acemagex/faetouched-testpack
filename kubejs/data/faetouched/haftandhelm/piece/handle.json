@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_handle",
+  "place": "haft",
+  "shape": "short",
+  "parts": {
+    "haft": "faetouched:haft"
+  }
+}

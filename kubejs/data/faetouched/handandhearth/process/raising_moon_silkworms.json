@@ -1,0 +1,116 @@
+{
+  "format": 1,
+  "at": [
+    "faetouched:leaf_lined_frame"
+  ],
+  "takes": "faetouched:moon_moth_egg",
+  "stages": [
+    {
+      "name": "egg",
+      "doses": [
+        {
+          "name": "age",
+          "gains": 1,
+          "right": {
+            "min": 6000
+          }
+        }
+      ],
+      "goes": {
+        "right": "worm"
+      }
+    },
+    {
+      "name": "worm",
+      "doses": [
+        {
+          "name": "fed",
+          "gains": 0.001,
+          "eats": "leaves",
+          "right": {
+            "min": 12
+          }
+        }
+      ],
+      "goes": {
+        "right": "cocoon"
+      },
+      "look": {
+        "model": "faetouched:heddle_prop/moon_silkworm"
+      },
+      "lift": {
+        "too_little": "refused"
+      }
+    },
+    {
+      "name": "cocoon",
+      "machines": false,
+      "doses": [
+        {
+          "name": "steamed",
+          "gains": [
+            {
+              "add": 1,
+              "when": {
+                "steam": "any"
+              }
+            }
+          ],
+          "right": {
+            "min": 100
+          }
+        }
+      ],
+      "goes": {
+        "right": "loose"
+      },
+      "lift": {
+        "too_little": {
+          "item": "faetouched:moon_cocoon",
+          "run": {
+            "type": "qualia:set_quale_from_number",
+            "quale": "faetouched:textile_grade",
+            "carrier": "item",
+            "number": {
+              "type": "qualia:quale",
+              "quale": "faetouched:textile_grade",
+              "carrier": "item"
+            }
+          }
+        },
+        "right": {
+          "item": "faetouched:moon_cocoon",
+          "run": {
+            "type": "qualia:set_quale_from_number",
+            "quale": "faetouched:textile_grade",
+            "carrier": "item",
+            "number": {
+              "type": "qualia:quale",
+              "quale": "faetouched:textile_grade",
+              "carrier": "item"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "loose",
+      "drops": true,
+      "lift": {
+        "right": {
+          "item": "faetouched:moon_cocoon",
+          "run": {
+            "type": "qualia:set_quale_from_number",
+            "quale": "faetouched:textile_grade",
+            "carrier": "item",
+            "number": {
+              "type": "qualia:quale",
+              "quale": "faetouched:textile_grade",
+              "carrier": "item"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

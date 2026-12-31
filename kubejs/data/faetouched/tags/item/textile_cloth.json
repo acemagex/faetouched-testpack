@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "faetouched:linen",
+      "required": false
+    },
+    {
+      "id": "faetouched:wool_cloth",
+      "required": false
+    },
+    {
+      "id": "faetouched:thistledown_silk",
+      "required": false
+    },
+    {
+      "id": "faetouched:moon_silk",
+      "required": false
+    }
+  ]
+}

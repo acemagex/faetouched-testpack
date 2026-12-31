@@ -84,8 +84,8 @@ TEST_WORLD_TESTS['C2'] = {
       var known = Items.CASTER.get(me.player).known()
       var missing = ['faetouched:cantrip_raw_j1', 'faetouched:cantrip_raw_j5', 'faetouched:cantrip_spellbook', 'faetouched:cantrip_o1', 'faetouched:cantrip_o3', 'faetouched:cantrip_r1', 'faetouched:cantrip_r4'].filter(function (x) { return bag(x) < 0 })
       var staves = spells(station().getItem(0)) + ' and ' + spells(station().getItem(1))
-      t.row('the station', staves == 's1,s2,s3,s4 and s1,s2,s3,s5' && missing.length == 0 && known.size() == 7 && !known.contains(twRl('faetouched:s6')) ? 'pass' : 'fail',
-        'staves ' + staves + '; not given: ' + (missing.join(', ') || 'nothing') + '; cuts known ' + known.size() + ' (wanted 7, all but S6)')
+      t.row('the station', staves == 's1,s2,s3,s4 and s1,s2,s3,s5' && missing.length == 0 && known.size() == 8 && !known.contains(twRl('faetouched:s6')) ? 'pass' : 'fail',
+        'staves ' + staves + '; not given: ' + (missing.join(', ') || 'nothing') + '; cuts known ' + known.size() + ' (wanted 8, all but S6)')
     })
     step(5, 'cut and set', function () {
       Java.loadClass('com.lowdragmc.lowdraglib2.gui.factory.BlockUIMenuType').openUI(me.player, pos)

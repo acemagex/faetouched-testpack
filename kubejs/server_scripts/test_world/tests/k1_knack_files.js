@@ -63,7 +63,7 @@ TEST_WORLD_TESTS['K1'] = {
         var ids = Knack.knacks()
         var found = 0
         for (var i = 0; i < ids.size(); i++) if (ours.indexOf(String(ids.get(i))) >= 0) found++
-        var why = set.refused().get(ResourceLocation.parse('faetouched:k_broken'))
+        var why = set.refused().get('tool type faetouched:k_broken')
         var refused = why != null && String(why).indexOf('two active slots') >= 0 ? true : String(why)
         var shovel = set.toolType(ResourceLocation.parse('faetouched:k_shovel')).isPresent()
         return found == 5 && shovel && refused === true ? true : found + ' test knacks, k_shovel ' + shovel + ', k_broken refused for ' + refused

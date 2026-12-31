@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "order": 120,
+  "gas": "faetouched:argent",
+  "with": [
+    {
+      "block": "#minecraft:ice"
+    }
+  ],
+  "min_layers": 8,
+  "consume": 8,
+  "result": {
+    "gas": "faetouched:quicksilver_condensate",
+    "layers": "same"
+  },
+  "rig": {
+    "block": "minecraft:ice"
+  }
+}

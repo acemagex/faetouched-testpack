@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "on": "struck",
+  "tools": "faetouched:doublet",
+  "when": {
+    "type": "haftandhelm:part_state",
+    "part": "lining",
+    "at_least": "packed"
+  },
+  "wear": {
+    "cloth": 0.5,
+    "plate": 1,
+    "mail": 1
+  }
+}

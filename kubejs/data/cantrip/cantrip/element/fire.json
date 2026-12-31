@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "damage_type": "cantrip:fire",
+  "colour": "#E8743A",
+  "default_resistance": 0,
+  "look": {
+    "cast": {
+      "sound": "minecraft:entity.ghast.shoot",
+      "effect": "faetouched:cantrip_spark"
+    },
+    "hit": {
+      "sound": {
+        "id": "minecraft:entity.generic.extinguish_fire",
+        "volume": 0.4,
+        "pitch": 1.6
+      },
+      "effect": "faetouched:cantrip_burn"
+    },
+    "break": {
+      "sound": "minecraft:item.shield.break",
+      "effect": "faetouched:cantrip_shatter"
+    }
+  }
+}

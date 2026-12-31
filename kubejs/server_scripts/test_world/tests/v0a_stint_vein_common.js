@@ -27,6 +27,9 @@ function veinEnv(t) {
   // 0.8.0: the hammer's (B-182)
   var HammerPicks = Java.loadClass('dev.acemagex.stint.step.HammerPicks')
   e.picks.register(HammerPicks.SCENE, new HammerPicks())
+  // 0.18.0: the sounding step's (issue 51)
+  var SoundPicks = Java.loadClass('dev.acemagex.stint.step.SoundPicks')
+  e.picks.register(SoundPicks.SCENE, new SoundPicks())
   e.picks.fix()
   e.SPIKES_SCENE = SetPropsPicks.SCENE
   e.RECALL_SCENE = RecallPicks.SCENE

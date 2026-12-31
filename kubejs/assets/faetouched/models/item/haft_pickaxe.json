@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": { "id": "haftandhelm:pieces", "optional": true },
+  "draws": ["haft", "wrap", "head", "joint"],
+  "textures": {
+    "layer0": "minecraft:item/iron_pickaxe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "haftandhelm:state/edge": 2
+      },
+      "model": "faetouched:item/haft_pickaxe_dull"
+    },
+    {
+      "predicate": {
+        "haftandhelm:mark/seam": 1
+      },
+      "model": "faetouched:item/haft_pickaxe_seam"
+    },
+    {
+      "predicate": {
+        "haftandhelm:state/edge": 2,
+        "haftandhelm:mark/seam": 1
+      },
+      "model": "faetouched:item/haft_pickaxe_dull_seam"
+    },
+    {
+      "predicate": {
+        "haftandhelm:state/head": 2
+      },
+      "model": "faetouched:item/haft_no_head"
+    }
+  ]
+}

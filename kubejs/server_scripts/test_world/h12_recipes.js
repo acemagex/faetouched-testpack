@@ -95,7 +95,7 @@ if (H12_GATE_ON) {
   // sets the tank to 1000 mB of plain water, and a second bucket click to water at H12 purity 85 (each click switches;
   // the bucket is kept); an empty hand takes the output; any item but raw iron is refused. The first click of each
   // player says the screen is missing on purpose; each click says the machine's state in chat. Cancelling: only
-  // e.event.setCanceled(true) works in an MBD2 handler (faetouched_gases.js, onOpenUI).
+  // e.event.setCanceled(true) works in an MBD2 handler (faetouched_gas_vent.js, onOpenUI).
   var H12_MACHINE_TOLD = {}
   if (typeof MBDMachineEvents === 'undefined') {
     console.error('[suite-test] H12: MBDMachineEvents is missing (is Multiblocked2 loaded?): the test machine opens its empty screen')

@@ -1,13 +1,13 @@
 name = "InControl"
-filename = "incontrol-1.21-10.4.0.jar"
+filename = "incontrol-1.21-10.5.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/KpICtuVx/versions/NcEvnjMs/incontrol-1.21-10.4.0.jar"
+url = "https://cdn.modrinth.com/data/KpICtuVx/versions/fobJgvIJ/incontrol-1.21-10.5.0.jar"
 hash-format = "sha512"
-hash = "7d73a4d645c514aa806dd766de1cd24cdfce5fcf77cb7f3537e4f84ef47b65a8c011867d65c2b8dcd6a9d75c652badfc50b45208745eaf027af5fccabe7c790a"
+hash = "9291bedbde29de10582772921db10fb7125b86791a124c4a5ae928510ba0b3987610d472c2f6961e354d7a21e822a6eb112691fd9fa82ea2a78b44c7a548eabc"
 
 [update]
 [update.modrinth]
 mod-id = "KpICtuVx"
-version = "NcEvnjMs"
+version = "fobJgvIJ"

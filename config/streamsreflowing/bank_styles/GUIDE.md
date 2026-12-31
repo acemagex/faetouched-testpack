@@ -161,9 +161,9 @@ plant on dry land, exactly as before.
 | Field | Type | Default | Function |
 |---|---|---|---|
 | `biomes` | list of ids | none | Use this style in these exact biomes. |
-| `tags` | list of tags | none | Use this style in a biome that has ALL of these tags. |
+| `tags` | list of tags or [bracketed groups] | none | Use this style in a biome that has ANY of these tags. A bracketed group counts only when the biome has ALL of its tags. |
 | `exclude_biomes` | list of ids | none | Never use this style in these exact biomes. |
-| `exclude_tags` | list of tags | none | Never use this style in a biome that has ANY of these tags. |
+| `exclude_tags` | list of tags or [bracketed groups] | none | Never use this style in a biome that has ANY of these tags (or ALL the tags of a bracketed group). |
 | `star` | true or false | false | This style beats every unstarred style at its level (see 3.8). |
 | `wander_across` | blocks | 0 | How far every ring edge steps in and out across the bank. See "Edges that wander". |
 | `wander_along` | blocks | 3 | How many blocks along the bank one step takes. |
@@ -175,8 +175,10 @@ plant on dry land, exactly as before.
 | `rings` | list of ring objects | none | More rings outward. Each needs `reach`. |
 | `_about` (or any field that starts with `_`) | anything | none | A note for people. The mod ignores it. |
 
-Write tags without `#`. Write `"minecraft:is_forest"`, not `"#minecraft:is_forest"`. A tag
-with `#` stops the file from loading.
+A tag may be written with or without `#`. Every entry of a `tags` list is an alternative: the
+style fits a biome with any one of them. Write a group in brackets when a biome must have all of
+its tags: `"tags": [["minecraft:is_forest", "c:is_cold"], "c:is_swamp"]` is a cold forest, or a
+swamp. Before 3.0 a plain list needed all of its tags; write such a style with brackets now.
 
 ### 3.5 A ring as an object
 
@@ -283,12 +285,15 @@ See section 4 for the feature files.
 
 For each column of a stream, the mod uses one style only.
 
-1. An exact biome match (`biomes`) wins over all tag matches. Both win over a style with no
-   `biomes` and no `tags`.
-2. At each of those levels, a **starred** style (`"star": true`) wins over every unstarred
+1. Where the style comes from, first. A config-folder style wins over any datapack or mod's
+   style. A datapack or mod's style wins over the mod's own built-in styles. This holds
+   whatever the styles name: another pack's tag style beats a built-in style that names the
+   biome. (A pack file that replaces one of the mod's styles by its name counts as the pack's.)
+2. Then, among the styles from that one place, an exact biome match (`biomes`) wins over all
+   tag matches. Both win over a style with no `biomes` and no `tags`. Among tag styles, the
+   style whose matching entry is the larger bracketed group wins.
+3. At each of those levels, a **starred** style (`"star": true`) wins over every unstarred
    style, whatever their tags.
-3. Then a config-folder style wins over a datapack style. Among tag styles, the style with
-   the most matching tags wins. A tag style matches only if the biome has EVERY tag in the list.
 4. `exclude_biomes` and `exclude_tags` are a block list. The mod does not use a style for a
    biome on its exclude list. The mod then uses the next style.
 
@@ -384,9 +389,10 @@ each technique. Each file explains itself in its `_about` field. To try one, cop
 Some things to know:
 
 - An example for a biome that already has a style of its own replaces that style. A copied
-  example is a config file, and a config file wins over the mod's own style at the same level.
-- A tag example paints only the biomes that no style names by name. The mod's own styles name
-  many vanilla biomes by name. To take one over, add it to `biomes`.
+  example is a config file, and a config file wins over the mod's own styles and any
+  datapack's, whatever they name.
+- A tag example in the config folder also takes over the biomes the mod's own styles name by
+  name: where a style comes from is decided before how specific it is.
 - The examples use vanilla blocks and biomes, so they load on every Minecraft version the mod
   supports.
 
@@ -455,7 +461,7 @@ The mod's own pieces you can list in a definition: `streamsreflowing:fallen_log_
 `fallen_log_stub_a` and `_b`, the `_pale` driftwood version of each of those four,
 `fallen_tree_small`, `fallen_tree_acacia`, and `fallen_tree_jungle_a` and `_b`.
 
-**Reeds and bushes on overworld banks on their own, but not in frozen biomes:**
+**Sugar cane and berry bushes on overworld banks on their own, but not in frozen biomes:**
 ```json
 {
   "features": ["minecraft:patch_sugar_cane", "minecraft:patch_berry_bush"],
@@ -465,6 +471,38 @@ The mod's own pieces you can list in a definition: `streamsreflowing:fallen_log_
 }
 ```
 
+### 4.5 Built-in scenery
+
+The mod ships scenery definitions in its jar, at
+`data/streamsreflowing/streamsreflowing/bank_feature/`. The built-in hydraulic bank styles name
+them on their rings, so rocks, logs, lily pads and flowers appear along the streams by
+style and by ring. A ring of your own style names one as `streamsreflowing:<name>`:
+
+| Definition | What it places |
+|---|---|
+| `rocks_stone`, `rocks_stone_small`, `rocks_stone_large` | Stone, andesite and tuff rocks: all, the small ones, the large ones. |
+| `rocks_mossy`, `rocks_sandstone`, `rocks_granite`, `rocks_end_stone` | Rocks of those families. |
+| `stepping_stones` | Stones standing out of fast, shallow water. |
+| `slabs_stone`, `slabs_cobblestone`, `slabs_sandstone`, `slabs_granite` | Small rock details: one, two or three bottom slabs, dry on the ground or waterlogged on the bed. |
+| `palms` | Desert oasis palms: jungle log trunks, jungle leaf fronds and cocoa pods as coconuts. Four single palms and two pairs. A palm goes down whole or not at all, never into the water. |
+| `oasis_plants` | Oasis fill: grass tufts, dry grass, cactus (with a cactus flower on 1.21.5 and later), small jungle and acacia leaf bushes, ferns. Before 1.21.5 the dry grass is a dead bush. |
+| `logs`, `driftwood` | Fallen logs (detailed and plain) and driftwood. |
+| `sugar_cane` | Sugar cane at the water's edge. They move to the dry ground beside the water. |
+| `lily_pads` | Lily pads on still, open water. |
+| `seagrass`, `seagrass_tall` | Seagrass on the bed. Tall seagrass needs two blocks of water. |
+| `small_dripleaf` | Small dripleaf in the shallows. |
+| `bushes`, `moss`, `flowers`, `ferns`, `sweet_berries`, `dead_bushes`, `bamboo` | Plants on dry ground. |
+
+On a hydraulic style, the ring at a site is the ring at the site's height, the same one that
+paints the blocks there. Sites are on the dry bank, on the bed under the water, and on the open
+water (the `waterline` ring). A ring entry can have a `when` with the rule syntax, plus
+`below_fall` (1 in a plunge pool, 0.5 just below it) and `depth` (blocks of water over the
+site). A ring whose blocks are all `minecraft:air` paints nothing and changes no other ring: it
+only carries scenery. See the hydraulic styles' README for the details.
+
+To turn a definition off or change it for every style, put a file with the same name in a
+datapack at `data/streamsreflowing/streamsreflowing/bank_feature/`.
+
 ---
 
 ## 5. Config toggles
@@ -472,7 +510,7 @@ The mod's own pieces you can list in a definition: `streamsreflowing:fallen_log_
 These options are in the main config file:
 
 - NeoForge and Forge: `config/streamsreflowing-common.toml`
-- Fabric: `config/streamsreflowing.properties`
+- Fabric: `config/reflowing.properties`
 
 | Option | Values | Default | Function |
 |---|---|---|---|

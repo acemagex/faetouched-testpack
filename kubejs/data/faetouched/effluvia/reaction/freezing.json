@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "order": 320,
+  "gas": "faetouched:rime",
+  "with": [
+    {
+      "fluid": "#minecraft:water",
+      "source": true
+    }
+  ],
+  "chance": 0.25,
+  "consume": 2,
+  "result": {
+    "block": "minecraft:ice",
+    "at": "partner"
+  },
+  "rig": {
+    "fluid": "minecraft:water",
+    "expect": "the water should freeze into ice; 6 layers of rime stay"
+  }
+}

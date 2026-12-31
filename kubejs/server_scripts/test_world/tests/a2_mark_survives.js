@@ -1,4 +1,4 @@
-// Spike A2 (knowledge/proposals/systems-suite-spike.md; prototypes/suite-spike/README.md; B-119 rerun with real
+// Spike A2 (knowledge/archive/proposals/systems-suite-spike.md; prototypes/suite-spike/README.md; B-119 rerun with real
 // qualia): does a real quale value (faetouched:a_purity, in the qualia:values data component) survive being moved and
 // stored?
 //   real movement: a column of chest, hopper, two Create chutes (gravity), an item vault, a hopper and a chest;

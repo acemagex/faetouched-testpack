@@ -20,5 +20,10 @@
     "piece": "cantrip:summon",
     "entity": "faetouched:cantrip_minion",
     "element": "cantrip:physical"
+  },
+  "look": {
+    "hit": {
+      "effect": "faetouched:cantrip_arrive"
+    }
   }
 }

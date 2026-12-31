@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "says": "Wards (knowledge/world/creatures/wards.md). The radius and the four groups are the author's (2026-12-30); the groups go again when the vanilla monsters do. A token's kinds are creatures by ID, or a tag of them with # before it. A new token is an item, so it needs a restart; the radius and the kinds of a token that is there already need /reload.",
+  "radius": 64,
+  "tokens": {
+    "undead": {
+      "name": "Undead",
+      "kinds": [
+        "#minecraft:undead"
+      ]
+    },
+    "spiders": {
+      "name": "Spiders",
+      "kinds": [
+        "minecraft:spider",
+        "minecraft:cave_spider"
+      ]
+    },
+    "creepers": {
+      "name": "Creepers",
+      "kinds": [
+        "minecraft:creeper"
+      ]
+    },
+    "endermen": {
+      "name": "Endermen",
+      "kinds": [
+        "minecraft:enderman"
+      ]
+    }
+  }
+}

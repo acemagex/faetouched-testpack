@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "items": "minecraft:rabbit_hide",
+  "place": "lining",
+  "shape": "lining",
+  "parts": {
+    "lining": "faetouched:lining"
+  },
+  "against": {
+    "#minecraft:is_projectile": 0.1,
+    "minecraft:freeze": 0.75
+  },
+  "out_with": "minecraft:stick",
+  "sound": "minecraft:block.wool.place"
+}

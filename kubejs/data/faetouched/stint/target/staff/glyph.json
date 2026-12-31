@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "kind": "heddle:block",
+  "blocks": "faetouched:cantrip_tracing_table",
+  "floor": "none",
+  "sequence": "faetouched:staff/glyph",
+  "session": {
+    "idle_ticks": 600
+  }
+}

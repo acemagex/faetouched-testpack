@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "name": "Wiping it down",
+  "where": "hand",
+  "parts": "faetouched:finish",
+  "with": "faetouched:haft_rag",
+  "to": "clean",
+  "at_least": "grimy",
+  "takes": 24,
+  "sound": "minecraft:item.brush.brushing.generic"
+}

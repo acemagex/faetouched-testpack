@@ -310,14 +310,14 @@
 			"clip": "animation.leshy.gore",
 			"over": "animation.leshy.sprint",
 			"starts": 8,
-			"seconds": 1.1,
-			"ticks": 22,
+			"seconds": 1.7,
+			"ticks": 34,
 			"marks": {
-				"hook": 4,
-				"hook_end": 8
+				"hook": 16,
+				"hook_end": 20
 			},
-			"pulledPx": 0.47,
-			"trunkShare": 0.3
+			"pulledPx": 0.5,
+			"trunkShare": 0.1
 		},
 		"grab": {
 			"source": "leshy_v2_grab.glb",

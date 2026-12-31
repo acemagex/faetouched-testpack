@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "steps": [
+    {
+      "id": "mark",
+      "type": "stint:mark"
+    }
+  ],
+  "yield": [
+    {
+      "run": {
+        "type": "qualia:set_quale_from_number",
+        "quale": "faetouched:richness",
+        "carrier": "item",
+        "number": {
+          "type": "target_number",
+          "name": "richness"
+        }
+      }
+    }
+  ]
+}

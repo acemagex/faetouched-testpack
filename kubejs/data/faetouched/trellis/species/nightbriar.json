@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 11,
+  "difficulty": 11,
+  "plot": 12,
+  "water": 45,
+  "growth": 48,
+  "hardiness": 5,
+  "fertility": 110,
+  "mana": 18,
+  "wilt": 30,
+  "model": "nightbriar"
+}

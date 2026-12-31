@@ -261,8 +261,8 @@ TEST_WORLD_TESTS['H16'] = {
         var input = service.start(fake, BEAT, a, spec(4)).get()
         var start = input.startedAt()
         var h = hit(input, 0, stone)
-        t.after(9, guarded(finish, function () {             // beat 0 has fallen
-          service.receiveMistimed(fake, new Mistimed(service.wireOf(input), [2], [3.0]))
+        t.after(17, guarded(finish, function () {            // beats 0 and 1 have fallen: 2 may be reported, 3 not yet
+          service.receiveMistimed(fake, new Mistimed(service.wireOf(input), [2, 3], [3.0, 3.0]), later(0))
           var saved = acts.timedOf(a).isPresent()
           var n = 0
           t.poll(1, guarded(finish, function () {
