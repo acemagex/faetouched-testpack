@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_doublet_cloth",
+  "place": "garment",
+  "shape": "doublet",
+  "parts": {
+    "cloth": "faetouched:cloth"
+  },
+  "sound": "minecraft:block.wool.place"
+}

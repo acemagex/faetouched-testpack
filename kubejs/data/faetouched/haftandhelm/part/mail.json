@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "name": "Mail",
+  "states": [
+    {
+      "id": "whole",
+      "name": "whole",
+      "from": 0
+    },
+    {
+      "id": "gaps",
+      "name": "links gone",
+      "from": 60,
+      "fault": true,
+      "symptoms": {
+        "gap": {
+          "chance": 0.1,
+          "sound": "minecraft:block.chain.break"
+        }
+      }
+    },
+    {
+      "id": "open",
+      "name": "torn open",
+      "from": 120,
+      "fault": true,
+      "symptoms": {
+        "gap": {
+          "chance": 0.35,
+          "sound": "minecraft:block.chain.break"
+        }
+      }
+    }
+  ],
+  "most": 150
+}

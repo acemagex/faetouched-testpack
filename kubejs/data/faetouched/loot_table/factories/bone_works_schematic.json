@@ -1,0 +1,27 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "create:schematic",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "create:schematic_file": "bone_works.nbt",
+                "create:schematic_owner": "faetouched",
+                "create:schematic_deployed": false,
+                "create:schematic_bounds": [3, 4, 3],
+                "create:schematic_anchor": [0, 0, 0],
+                "create:schematic_rotation": "none",
+                "create:schematic_mirror": "none"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

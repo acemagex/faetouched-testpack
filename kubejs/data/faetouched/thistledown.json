@@ -1,0 +1,13 @@
+{
+  "fan": "create:encased_fan",
+  "nozzle": "create:nozzle",
+  "reach": 20,
+  "light": 9,
+  "grows_wet": 0.2,
+  "grows_dry": 0.1,
+  "silvers": 0.2,
+  "every": 20,
+  "gas": "faetouched:thistledown",
+  "mb": 250,
+  "silver_grade": "fine"
+}

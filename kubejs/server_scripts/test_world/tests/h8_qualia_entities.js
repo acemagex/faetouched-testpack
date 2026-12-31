@@ -76,7 +76,8 @@ TEST_WORLD_TESTS['H8'] = {
     var V = 'faetouched:h8_vigour', C = 'faetouched:h8_coat', T = 'faetouched:h8_toughness', P = 'faetouched:h3_purity'
     var FORMAT_ONE = 'format' + ':1'   // the saved form's format number as the entity's data prints it
     var made = []
-    // beside the world spawn, whose chunks stay loaded (an area search finds no entity in an unloaded chunk)
+    // beside the world spawn (an area search finds no entity in an unloaded chunk). Its chunks stay loaded in the
+    // test tier only: the full pack's Ksyxis removes the spawn chunks, so there this needs a player near the spawn.
     var SP = level.getSharedSpawnPos(), X = SP.getX(), Z = SP.getZ()
     function run(command) { return Number(dispatcher.execute(command, source)) }
     function row(name, command, ok, describe) {

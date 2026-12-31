@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 7,
+  "difficulty": 6,
+  "plot": 8,
+  "water": 45,
+  "growth": 35,
+  "hardiness": 4,
+  "fertility": 75,
+  "mana": 7,
+  "wilt": 30,
+  "model": "bramblethorn"
+}

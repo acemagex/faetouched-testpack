@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_sword_hilt",
+  "place": "hilt",
+  "shape": "sword",
+  "parts": {
+    "hilt": "faetouched:hilt"
+  },
+  "out_with": "minecraft:flint"
+}

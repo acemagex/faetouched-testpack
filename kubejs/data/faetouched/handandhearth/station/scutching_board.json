@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "pools": {
+    "blows": {
+      "holds": 1
+    }
+  },
+  "handles": {
+    "blade": {
+      "fills": "blows",
+      "gives": 1,
+      "every": 12
+    }
+  }
+}

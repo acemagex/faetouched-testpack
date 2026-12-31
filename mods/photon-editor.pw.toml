@@ -1,13 +1,13 @@
 name = "Photon"
-filename = "photon-neoforge-1.21.1-2.2.13-all.jar"
+filename = "photon-neoforge-1.21.1-2.2.14-all.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/gzevkJbM/versions/nnAJpwl4/photon-neoforge-1.21.1-2.2.13-all.jar"
+url = "https://cdn.modrinth.com/data/gzevkJbM/versions/4gBP3JjV/photon-neoforge-1.21.1-2.2.14-all.jar"
 hash-format = "sha512"
-hash = "a044742c7af8584edb20f2c43bfda750ccdf6461d425233c869382ac475701a813abb64bae6d2e76771a287bdbd7f9bdad9475b015f980c8b4b0bb172111680a"
+hash = "b56e572424226cac3373fb3d5d0e0b375368e6e859cf7cd0f2bd0a90cb44d03b9ffea91bc4aa78c2b2640fbb7edf881a46c92d2ee666a15d81901fa95b7e4172"
 
 [update]
 [update.modrinth]
 mod-id = "gzevkJbM"
-version = "nnAJpwl4"
+version = "4gBP3JjV"

@@ -1,4 +1,4 @@
-// Structure Dev (B-044; knowledge/playbooks/structure-dev.md): /structuredev save <structure> writes every
+// Structure Dev (B-044; knowledge/guides/structure-dev/index.md): /structuredev save <structure> writes every
 // save-mode structure block named faetouched:<structure>/... within 16 chunks of the player to disk.
 // A structure block powered by redstone saves only to memory (vanilla passes writeToDisk = false), so the
 // layout's boxes are saved here with StructureBlockEntity.saveStructure(true), as the block's own Save button

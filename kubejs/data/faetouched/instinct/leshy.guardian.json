@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "says": "A Leshy in the middle of a large forest. Switched off until the author has played one set by command. All numbers are placeholders.",
+  "creature": "faetouched:leshy",
+  "appears": false,
+  "dimension": "minecraft:overworld",
+  "biomes": [
+    "#minecraft:is_forest"
+  ],
+  "biome_share": 0.8,
+  "square": 1024,
+  "tries": 128,
+  "from_spawn": 1000,
+  "lived_in": 6000,
+  "not_with": [
+    "#minecraft:village"
+  ],
+  "reach": 3.5,
+  "ground": 0.6,
+  "perches": 50,
+  "treetops": 10000,
+  "holes": 100,
+  "pits": 50
+}

@@ -20,7 +20,7 @@
 // latest.log. Chat says what is happening (see "Chat" below) and ends with a link to the file. Statuses: pass, fail,
 // inconclusive, needs your judgment, skipped, error.
 //
-// The author's two rules for every test (2026-12-01; knowledge/proposals/systems-suite-spike.md, "How the checks are
+// The author's two rules for every test (2026-12-01; knowledge/archive/proposals/systems-suite-spike.md, "How the checks are
 // run from here"), the first enforced here:
 //   1. A check is a test: its setup is placed by script with its items loaded, and its result is read by script. The
 //      author is asked only for what a person alone can judge, through t.judgment(question, data), which shows the data.
@@ -626,9 +626,11 @@ ServerEvents.tick(function (e) {
     var due = TW_RUN.tasks.filter(function (k) { return k.at <= now })
     if (due.length) {
       var run = TW_RUN
-      run.tasks = run.tasks.filter(function (k) { return k.at > now })
+      // A task leaves the list only as it runs. An error thrown while Rhino converts an argument passes every catch and ends this
+      // handler: the tasks after it then come a tick later, where they were lost before (C2 waited for ever after a fault in C3).
       due.forEach(function (k) {
         if (TW_RUN !== run) return
+        run.tasks.splice(run.tasks.indexOf(k), 1)
         if (k.entry != null && k.entry.status != 'running') return
         try { k.fn() } catch (err) { if (k.entry != null) twFinish(server, run, k.entry, 'error', String(err)) }
       })

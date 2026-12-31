@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_wedge",
+  "place": "joint",
+  "shape": "wedge",
+  "parts": {
+    "head": "faetouched:wedge"
+  },
+  "out_with": "minecraft:flint"
+}

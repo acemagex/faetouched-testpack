@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "order": 20,
+  "gas": "faetouched:hydrogen",
+  "with": [
+    {
+      "block": "#minecraft:fire"
+    },
+    {
+      "block": "#minecraft:campfires",
+      "state": {
+        "lit": true
+      }
+    },
+    {
+      "block": "#minecraft:candles",
+      "state": {
+        "lit": true
+      }
+    },
+    {
+      "fluid": "#minecraft:lava"
+    }
+  ],
+  "consume": "all",
+  "burst": {
+    "power_per_layer": 1,
+    "max_power": 8,
+    "fire": true,
+    "breaks_blocks": true
+  },
+  "rig": {
+    "block": "minecraft:fire",
+    "floor": "minecraft:netherrack"
+  }
+}

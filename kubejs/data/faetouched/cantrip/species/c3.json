@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "entities": [
+    "faetouched:cantrip_e1"
+  ],
+  "kind": "faetouched:k1",
+  "behaviours": [
+    {
+      "behaviour": "cantrip:blink_away",
+      "cooldown": 60,
+      "range": 5,
+      "least": 3
+    }
+  ]
+}

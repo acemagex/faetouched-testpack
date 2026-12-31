@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "on": "worn",
+  "tools": [
+    "faetouched:doublet",
+    "faetouched:cap"
+  ],
+  "when": {
+    "type": "not",
+    "condition": {
+      "type": "haftandhelm:wet"
+    }
+  },
+  "wear": {
+    "damp": -0.5
+  }
+}

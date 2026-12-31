@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_sea_silk",
+  "place": "lining",
+  "shape": "lining",
+  "parts": {
+    "lining": "faetouched:lining"
+  },
+  "out_with": "minecraft:stick",
+  "sound": "minecraft:block.wool.place"
+}

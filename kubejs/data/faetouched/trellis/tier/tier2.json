@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "tier": 2,
+  "introduces": [
+    "small_rocks",
+    "rings"
+  ],
+  "timer": 660,
+  "rounds": 1,
+  "defence_multiplier": 3
+}

@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "name": "Regrinding",
+  "where": "bench",
+  "parts": "faetouched:edge",
+  "with": "faetouched:haft_whetstone",
+  "to": "keen",
+  "takes": 5,
+  "dulls": 3,
+  "grinds": 0.05,
+  "sound": "minecraft:block.grindstone.use"
+}

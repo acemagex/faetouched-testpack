@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "readings": {
+    "steam": {
+      "is": {
+        "type": "if",
+        "then": 1,
+        "condition": {
+          "type": "predicate",
+          "predicate": {
+            "condition": "minecraft:location_check",
+            "offsetY": -2,
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "faetouched:steam_cloud",
+                  "faetouched:scalding_steam_cloud"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "away": 0
+    }
+  },
+  "pools": {
+    "leaves": {
+      "holds": 192,
+      "fills": [
+        {
+          "item": "#faetouched:moon_moth_leaves",
+          "gives": 12
+        }
+      ]
+    }
+  }
+}

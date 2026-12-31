@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "on": "hit",
+  "wear": {
+    "edge": 1,
+    "head": 0.6,
+    "haft": 0.5,
+    "hilt": 0.6,
+    "finish": 1
+  }
+}

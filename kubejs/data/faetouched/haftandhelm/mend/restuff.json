@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "name": "Stuffing",
+  "where": "bench",
+  "parts": "faetouched:lining",
+  "with": "#minecraft:wool",
+  "to": "lofty",
+  "takes": 3,
+  "uses": 1,
+  "sound": "minecraft:block.wool.place"
+}

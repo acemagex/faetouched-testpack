@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "order": 210,
+  "gas": "faetouched:argent",
+  "with": [
+    {
+      "gas": "faetouched:chlorine"
+    }
+  ],
+  "chance": 0.25,
+  "consume": 1,
+  "consume_other": 1,
+  "burst": {
+    "particle": "minecraft:white_ash",
+    "count": 8
+  }
+}

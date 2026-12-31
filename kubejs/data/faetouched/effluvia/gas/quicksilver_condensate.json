@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "cloud": "faetouched:quicksilver_condensate_cloud",
+  "fluid": "faetouched:quicksilver_condensate",
+  "density": 10000,
+  "interval": 1,
+  "settles": {
+    "into": "faetouched:quicksilver",
+    "after": 20
+  }
+}

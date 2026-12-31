@@ -3,6 +3,38 @@
     {
       "id": "faetouched:cantrip_workstation",
       "required": false
+    },
+    {
+      "id": "faetouched:cantrip_staff_stand",
+      "required": false
+    },
+    {
+      "id": "faetouched:cantrip_cutting_block",
+      "required": false
+    },
+    {
+      "id": "faetouched:cantrip_attuning_stone",
+      "required": false
+    },
+    {
+      "id": "faetouched:cantrip_reading_stand",
+      "required": false
+    },
+    {
+      "id": "faetouched:haft_mending_bench",
+      "required": false
+    },
+    {
+      "id": "faetouched:armour_ring_board",
+      "required": false
+    },
+    {
+      "id": "faetouched:cantrip_tracing_table",
+      "required": false
+    },
+    {
+      "id": "faetouched:cantrip_study",
+      "required": false
     }
   ]
 }

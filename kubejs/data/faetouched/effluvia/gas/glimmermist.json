@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "cloud": "faetouched:glimmermist_cloud",
+  "fluid": "faetouched:glimmermist",
+  "density": -300,
+  "interval": 4,
+  "ceiling": "top",
+  "ceilings": {
+    "minecraft:the_nether": 245
+  },
+  "effects": [
+    {
+      "effect": "minecraft:glowing",
+      "seconds": 10,
+      "amplifier": 0
+    }
+  ]
+}

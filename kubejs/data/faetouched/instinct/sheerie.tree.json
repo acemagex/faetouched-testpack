@@ -1,0 +1,203 @@
+{
+  "format": 1,
+  "creature": "faetouched:sheerie",
+  "says": "A small light over the bog by night. Now and then one leads a traveller: to a chest or a ruin that is there already, or into deep mud, and nothing tells which until its light goes out. It harms nobody. Every number is a placeholder.",
+  "body": "sheerie.body.json",
+  "area": { "radius": "area_radius", "under": "area_under" },
+  "start": "asleep",
+
+  "numbers": {
+    "area_radius": { "value": 48, "says": "blocks round where it was put down that it never leaves: its bog" },
+    "area_under": { "value": 15, "says": "blocks its area goes below the surface" },
+    "wakes_at": { "value": 5, "says": "light at which it comes out: the darkest night under the open sky reads 4" },
+    "sleeps_at": { "value": 8, "says": "light at which it goes, while it only drifts: a lamp keeps it away" },
+    "day_at": { "value": 12, "says": "light at which it goes though it leads somebody" },
+    "curious_share": { "value": 0.33, "says": "the share of nights on which one takes notice of travellers at all" },
+    "see_range": { "value": 16, "says": "blocks at which it takes notice of a traveller" },
+    "keep_range": { "value": 32, "says": "blocks at which it forgets one it has noticed" },
+    "too_near": { "value": 2.5, "says": "blocks at which it winks out for one who walks up to it; one who crouches may come right up" },
+    "calm_range": { "value": 5.2, "says": "blocks within which it hangs still for one who creeps up crouching" },
+    "find_near": { "value": 16, "says": "blocks off that both ends lie at the least" },
+    "find_within": { "value": 48, "says": "and at the most" },
+    "ahead": { "value": 6, "says": "blocks it goes ahead of them at the most" },
+    "lost_at": { "value": 12, "says": "blocks off at which it stops for one who has fallen behind" },
+    "come_up": { "value": 5.2, "says": "blocks to which they must come up before it goes on" },
+    "patience": { "value": 300, "says": "ticks it waits for them" },
+    "slyness": { "value": 1, "says": "how likely it leads into the mud, against 1 for kindly; each traveller it has led well adds 1 to the kindly side" },
+    "mud_after": { "value": 600, "says": "ticks after which the one that belongs to a destination leads without mud near by, and then kindly" },
+    "gone_for": { "value": 200, "says": "ticks it stays dark after it has gone out" },
+    "wary_for": { "value": 1200, "says": "ticks it stays dark after a blow" }
+  },
+
+  "facts": {
+    "traveller": { "type": "player_near", "stands": "see_range", "crouches": "see_range", "behind": "see_range", "keeps_within": "keep_range" },
+    "gap": { "type": "distance", "to": "traveller" },
+    "walker": { "type": "player_near", "stands": "too_near", "crouches": 0 },
+    "creeper": { "type": "player_near", "stands": 0, "crouches": "calm_range", "behind": "calm_range" },
+    "light": { "type": "light" },
+    "treasure": { "type": "find", "within": "find_within", "near": "find_near", "structures": "faetouched:sheerie_finds" },
+    "bog": { "type": "spot", "where": { "type": "predicate", "predicate": "faetouched:deep_mud" }, "within": "find_within", "near": "find_near" },
+    "left_to_go": { "type": "distance", "to": "lead_to" },
+    "going": { "type": "going" },
+    "speed": { "type": "own_speed" },
+    "since_hurt": { "type": "since_hurt" },
+    "home": { "type": "home" },
+    "told_belongs": { "type": "told", "word": "belongs" },
+    "told_kind": { "type": "told", "word": "kind" },
+    "told_sly": { "type": "told", "word": "sly" }
+  },
+
+  "memory": {
+    "curious": { "is": "yesno", "says": "whether it takes notice of travellers tonight" },
+    "lead_to": { "is": "place", "says": "where it is leading them" },
+    "kindly": { "is": "yesno", "says": "whether it means well this time" },
+    "led_well": { "is": "number", "says": "how many it has led to something good" }
+  },
+
+  "anytime": [{ "to": "wary", "when": "since_hurt < 5" }],
+
+  "states": {
+    "asleep": {
+      "says": "Gone by day: dark, and nothing touches it.",
+      "set": { "curious": "random(0, 1) < curious_share" },
+      "while": { "untouchable": true, "glow": 0, "pace": "still" },
+      "stays": true,
+      "go": [{ "to": "drift", "when": "light <= wakes_at" }]
+    },
+    "drift": {
+      "says": "Drifts over its bit of the bog and shines. One that takes notice tonight looks for its two places at once: a traveller would be gone before it had found them. The one that belongs to a destination takes notice every night, and in the end does without mud.",
+      "while": { "pace": "float", "glow": 7 },
+      "do": [{ "type": "wander", "within": 12, "round": "home" }],
+      "stays": true,
+      "go": [
+        { "to": "asleep", "when": "light >= sleeps_at" },
+        { "to": "wink", "when": "has(walker) and time_here >= 20" },
+        { "to": "beckon", "when": "(curious or told_kind or told_sly or told_belongs) and has(treasure) and (has(bog) or told_belongs and time_here >= mud_after) and has(traveller) and gap < see_range and time_here >= 40" },
+        { "to": "still", "when": "has(creeper) and time_here >= 20" }
+      ]
+    },
+    "still": {
+      "says": "Somebody creeps up crouching: it hangs where it is, and can be caught in a jar. Once they stand up near it, it winks out.",
+      "while": { "pace": "still", "glow": 7 },
+      "stays": true,
+      "go": [
+        { "to": "asleep", "when": "light >= sleeps_at" },
+        { "to": "wink", "when": "has(walker)" },
+        { "to": "drift", "when": "not has(creeper)" }
+      ]
+    },
+    "beckon": {
+      "says": "Bobs and brightens to be noticed, and makes up its mind. Only with both a good end and a bad one near by, or whoever knows the land would know the end; but the one that belongs to a destination always leads, and kindly where there is no mud.",
+      "while": { "pace": "still", "glow": 15 },
+      "needs": "has(treasure) and (has(bog) or told_belongs)",
+      "rest": 2400,
+      "start": [
+        { "to": "beckon.kind", "when": "told_kind or not has(bog)" },
+        { "to": "beckon.sly", "when": "told_sly" },
+        { "pick": "odds", "of": [
+          { "to": "beckon.kind", "odds": "1 + led_well" },
+          { "to": "beckon.sly", "odds": "max(slyness, 0.01)" }
+        ] }
+      ],
+      "most": 60,
+      "otherwise": "drift"
+    },
+    "beckon.kind": {
+      "says": "It means well.",
+      "set": { "lead_to": "treasure", "kindly": "true" },
+      "do": [{ "type": "play", "clip": "bob" }, { "type": "face", "to": "traveller" }],
+      "then": "lead"
+    },
+    "beckon.sly": {
+      "says": "It does not. Everything else is as when it means well.",
+      "set": { "lead_to": "bog", "kindly": "false" },
+      "do": [{ "type": "play", "clip": "bob" }, { "type": "face", "to": "traveller" }],
+      "then": "lead"
+    },
+    "lead": {
+      "says": "Leads them on. Where no way leads quite there, as near as it can come is the end.",
+      "while": { "pace": "lead" },
+      "start": "lead.on",
+      "go": [
+        { "to": "asleep", "when": "light >= day_at" },
+        { "to": "there", "when": "kindly and (left_to_go < 4 or going == 'no_way' and left_to_go < 12)" },
+        { "to": "wink", "when": "left_to_go < 4 or going == 'no_way' and time_here >= 20" },
+        { "to": "wink", "when": "has(walker)" },
+        { "to": "drift", "when": "not has(traveller)" }
+      ]
+    },
+    "lead.on": {
+      "says": "Floats a little ahead of them.",
+      "while": { "glow": 12 },
+      "do": [{ "type": "float_ahead", "of": "traveller", "toward": "lead_to", "by": "ahead" }],
+      "stays": true,
+      "go": [
+        { "to": "lead.wait", "when": "gap > lost_at or has(creeper)" },
+        { "to": "lead.wait", "when": "speed < 0.02 and time_here >= 40 and gap > come_up + 0.4" }
+      ]
+    },
+    "lead.wait": {
+      "says": "Waits, flickering, for one who stands still, has fallen behind or creeps up crouching. In the end it gives up.",
+      "do": [{ "type": "face", "to": "traveller" }],
+      "start": "lead.wait.dim",
+      "most": "patience",
+      "otherwise": "drift",
+      "go": [{ "to": "lead.on", "when": "gap < come_up and not has(creeper)" }]
+    },
+    "lead.wait.dim": {
+      "says": "The dark half of its flicker.",
+      "while": { "glow": 5 },
+      "go": [{ "to": "lead.wait.bright", "when": "time_here >= 8" }]
+    },
+    "lead.wait.bright": {
+      "says": "The bright half of its flicker.",
+      "while": { "glow": 12 },
+      "go": [{ "to": "lead.wait.dim", "when": "time_here >= 8" }]
+    },
+    "there": {
+      "says": "Brightens and bobs over what it has led them to, and goes out.",
+      "set": { "led_well": "led_well + 1" },
+      "while": { "pace": "still", "glow": 15 },
+      "do": [{ "type": "play", "clip": "bob" }],
+      "most": 60,
+      "then": "wink",
+      "otherwise": "wink"
+    },
+    "wink": {
+      "says": "Winks out.",
+      "while": { "untouchable": true, "glow": 0, "pace": "still" },
+      "do": [{ "type": "play", "clip": "wink" }],
+      "most": 60,
+      "then": "gone",
+      "otherwise": "gone"
+    },
+    "gone": {
+      "says": "Dark, and drifting home to be somewhere else.",
+      "while": { "untouchable": true, "glow": 0, "pace": "float" },
+      "do": [{ "type": "wander", "within": 12, "round": "home" }],
+      "stays": true,
+      "go": [
+        { "to": "asleep", "when": "light >= sleeps_at" },
+        { "to": "drift", "when": "time_here >= gone_for" }
+      ]
+    },
+    "wary": {
+      "says": "Was hurt: it goes out, and takes no notice of anybody for the rest of the night. Its kindness begins again from nothing.",
+      "set": { "curious": "false", "led_well": "0" },
+      "while": { "untouchable": true, "glow": 0, "pace": "still" },
+      "start": "wary.out"
+    },
+    "wary.out": {
+      "says": "Winks out.",
+      "do": [{ "type": "play", "clip": "wink" }],
+      "most": 60,
+      "then": "wary.gone",
+      "otherwise": "wary.gone"
+    },
+    "wary.gone": {
+      "says": "Stays dark.",
+      "stays": true,
+      "go": [{ "to": "drift", "when": "time_here >= wary_for" }]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "name": "Closing links",
+  "where": "bench",
+  "parts": "faetouched:mail",
+  "with": "minecraft:iron_nugget",
+  "to": "whole",
+  "takes": 4,
+  "uses": 2,
+  "sound": "minecraft:block.chain.place"
+}

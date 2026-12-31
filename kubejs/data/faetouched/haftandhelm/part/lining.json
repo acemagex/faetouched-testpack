@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "name": "Lining",
+  "states": [
+    {
+      "id": "lofty",
+      "name": "lofty",
+      "from": 0
+    },
+    {
+      "id": "pressed",
+      "name": "pressed",
+      "from": 40
+    },
+    {
+      "id": "packed",
+      "name": "packed",
+      "from": 90,
+      "fault": true,
+      "symptoms": {
+        "protection": 0.8
+      }
+    }
+  ],
+  "most": 120
+}

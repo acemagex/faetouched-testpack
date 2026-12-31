@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:fall",
+    "minecraft:fly_into_wall",
+    "minecraft:falling_block",
+    "minecraft:falling_anvil",
+    "minecraft:mob_attack"
+  ]
+}

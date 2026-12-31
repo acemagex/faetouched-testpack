@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "particles": [
+    {
+      "particle": {
+        "type": "minecraft:flame"
+      },
+      "count": 2,
+      "spread": 0.05,
+      "speed": 0.01
+    },
+    {
+      "particle": {
+        "type": "minecraft:dust",
+        "color": [
+          1,
+          1,
+          1
+        ],
+        "scale": 0.8
+      },
+      "count": 2,
+      "spread": 0.08,
+      "speed": 0,
+      "tint": true
+    }
+  ],
+  "repeat": 1
+}

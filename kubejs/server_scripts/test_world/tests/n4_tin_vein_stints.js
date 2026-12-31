@@ -1,16 +1,17 @@
 // The pack's tin veins worked end to end (B-150, B-156; tier 2 in the veins' new order since B-182, its web chiselled and
-// its blocks popping one by one since B-206, on Stint 0.11.0: knowledge/apis/suite-stint.md, "The veins' new order"). The
+// its blocks popping one by one since B-206, on Stint 0.11.0: suite/stint/docs/data-formats-veins-order.md). The
 // files under test are the pack's own (data/faetouched/stint/); the vein is placed by the pack's own feature. A stand-in
 // plays the client's part through the servers' own paths, with module V's helpers (v0a_stint_vein_common.js). Needs
 // -Dstint.test=true and -Dheddle.test=true; without them every row says skipped.
 //   N4 files   both targets and both sequences load; a sequence whose drive names no step is refused (the control)
-//   N5 tier 1  tin vein: marked; a click during the showing is refused (the control); every flash before the last but one
-//              answered rightly, that one wrongly, which ends the attempt at once (one shot); harvested: the raw tin, the memory quale at the share right, no Cut, Richness
-//   N6 tier 2  deepslate tin vein: the memory on its own blocks first, every flash answered; without spikes the next
-//              step does not begin (a control); with two it does not pass (the minimum of three, a control); every spike
-//              but the last on an ideal place, the last beside a taken one; a bare hand cuts and strikes nothing (controls);
-//              the whole web chiselled with a pickaxe; each spike home at its third strike; then the light, and the blocks
-//              going one by one, the split at each spike as its block goes: Cut from the spikes and the chisel together, the memory quale from the answers, the vein harvested, the spikes returned
+//   N5 tier 1  tin vein: one right-click marks and harvests it (nothing stands in for the memory step yet): the raw tin,
+//              its Richness, no Cut, and no Recall
+//   N6 tier 2  deepslate tin vein: without spikes the first step does not begin (a control); with two it does not pass
+//              (the minimum of three, a control); every spike but the last on an ideal place, the last beside a taken one;
+//              a bare hand cuts and strikes nothing (controls); the whole web chiselled with a pickaxe; each spike home at
+//              its third strike; then the light, and the blocks going one by one, the split at each spike as its block
+//              goes: Cut from the spikes and the chisel together, no Recall, the vein harvested, the spikes returned
+// The memory step left the live veins on 2026-12-23 (the author's call); veins begun before then: N9.
 var TEST_WORLD_TESTS = typeof TEST_WORLD_TESTS == 'undefined' ? {} : TEST_WORLD_TESTS
 var TEST_WORLD_RESTORES = typeof TEST_WORLD_RESTORES == 'undefined' ? {} : TEST_WORLD_RESTORES
 TEST_WORLD_RESTORES['tw_n5_forced'] = ['execute in minecraft:overworld run forceload remove 2608 0 2623 15']
@@ -43,23 +44,32 @@ TEST_WORLD_TESTS['N4'] = {
     }, 'faetouched:vein/tin and faetouched:vein/deepslate_tin load as ore targets')
     e.check('nothing of ours refused', function () {
       var text = String(data.refused())
-      var ours = ['faetouched:vein/tin', 'faetouched:vein/deepslate_tin', 'faetouched:vein/tier1', 'faetouched:vein/tier2', 'faetouched:vein/tier2_traced', 'faetouched:vein/tier2_chiselled']
+      var ours = ['faetouched:vein/tin', 'faetouched:vein/deepslate_tin', 'faetouched:vein/tier1', 'faetouched:vein/tier2', 'faetouched:vein/tier2_traced', 'faetouched:vein/tier2_chiselled', 'faetouched:vein/tier1_plain', 'faetouched:vein/tier2_plain', 'faetouched:vein/deep_by_ear', 'faetouched:vein/deepslate_tin_by_ear']
       return ours.every(function (id) { return text.indexOf(id) < 0 }) ? true : text
     }, 'neither vein target nor vein sequence is refused')
-    e.check('the new order', function () {
-      var f = data.target(e.id('faetouched:vein/deepslate_tin'))
-      var s = data.sequence(e.id('faetouched:vein/tier2_chiselled'))
-      var traced = data.sequence(e.id('faetouched:vein/tier2_traced'))
-      var old = data.sequence(e.id('faetouched:vein/tier2'))
-      if (!f.isPresent() || !s.isPresent() || !traced.isPresent() || !old.isPresent()) return 'target ' + f.isPresent() + ', new ' + s.isPresent() + ', traced ' + traced.isPresent() + ', old ' + old.isPresent()
-      function steps(q) {
+    e.check('the order', function () {
+      function target(name) { var f = data.target(e.id('faetouched:vein/' + name)); return f.isPresent() ? String(f.get().sequence()) : 'missing' }
+      function steps(name) {
+        var q = data.sequence(e.id('faetouched:vein/' + name))
+        if (!q.isPresent()) return 'missing'
+        var ids = []
+        q.get().steps().forEach(function (d) { ids.push(String(d.id())) })
+        return ids.join(' ') + (q.get().finish().isPresent() ? ' +finish' : '')
+      }
+      var got = ['tin ' + target('tin'), 'deepslate ' + target('deepslate_tin'), steps('tier1_plain'), steps('tier2_plain')].join('; ')
+      return got == 'tin faetouched:vein/tier1_plain; deepslate faetouched:vein/tier2_plain; mark; mark spikes chisel hammer +finish' ? true : got
+    }, 'the stone vein plays its mark alone; the deepslate vein mark, spikes, chisel, hammer, then its finish: no memory step in either')
+    e.check('older files', function () {
+      function steps(name) {
+        var q = data.sequence(e.id('faetouched:vein/' + name))
+        if (!q.isPresent()) return name + ' missing'
         var ids = []
         q.get().steps().forEach(function (d) { ids.push(String(d.id())) })
         return ids.join(' ')
       }
-      return String(f.get().sequence()) == 'faetouched:vein/tier2_chiselled' && steps(s) == 'mark memory spikes chisel hammer' && s.get().finish().isPresent()
-        && steps(traced) == 'mark memory spikes trace hammer' ? true : f.get().sequence() + ': ' + steps(s) + '; traced ' + steps(traced)
-    }, 'the deepslate vein plays mark, memory, spikes, chisel, hammer, then its finish; both older tier 2 files still load with the steps they had, for veins already in play on them')
+      var got = [steps('tier1'), steps('tier2'), steps('tier2_traced'), steps('tier2_chiselled')].join('; ')
+      return got == 'mark memory; mark spikes memory drive; mark memory spikes trace hammer; mark memory spikes chisel hammer' ? true : got
+    }, 'the four files with the memory step still load with the steps they had, for veins already begun on them')
     e.check('control: broken sequence refused', function () {
       var text = String(data.refused())
       return text.indexOf('faetouched:t_broken_vein') >= 0 && text.indexOf('which is not a stint:set_props step before it') >= 0 ? true : 'refused list: ' + text
@@ -83,8 +93,9 @@ function tinVeinPlaced(t, e, x0, filler, feature, block) {
   return found
 }
 
-// What the harvest of either tier must have left in the stand-in's inventory.
-function tinYieldChecks(t, e, fake, size, richness, cut, memory) {
+// What the harvest of either tier must have left in the stand-in's inventory. A richness of null is one the row could not
+// read off the record (a vein that ends on its mark): then only that a whole number from 0 to 100 came through.
+function tinYieldChecks(t, e, fake, size, richness, cut) {
   var Built = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
   var rawTin = Built.ITEM.get(e.id('faetouched:raw_tin'))
   var stacks = []
@@ -101,15 +112,15 @@ function tinYieldChecks(t, e, fake, size, richness, cut, memory) {
     if (cut == null) return !stored ? true : 'cut stored as ' + got
     return stored && got == cut ? true : 'cut level ' + got + ' (stored ' + stored + '), expected ' + cut
   }, cut == null ? 'no spikes, so no Cut is written to the raw tin' : 'the raw tin is Cut at level ' + cut + ' of rough, fair, clean: the spikes\' accuracy')
-  e.check('memory', function () {
+  e.check('no recall', function () {
     if (stacks.length == 0) return 'no raw tin'
-    var got = Number(Qualia.read(stacks[0], 'faetouched:vein_memory'))
-    return Qualia.isStored(stacks[0], 'faetouched:vein_memory') && got == memory ? true : 'memory ' + got + ', expected ' + memory
-  }, 'the raw tin carries the share of the sequence answered rightly, ' + memory + ' percent')
+    return !Qualia.isStored(stacks[0], 'faetouched:vein_memory') ? true : 'recall ' + Qualia.read(stacks[0], 'faetouched:vein_memory')
+  }, 'nothing is written for the memory step, which is gone')
   e.check('richness', function () {
     if (stacks.length == 0) return 'no raw tin'
     var got = Number(Qualia.read(stacks[0], 'faetouched:richness'))
     var written = richness == 0 || Qualia.isStored(stacks[0], 'faetouched:richness')
+    if (richness == null) return got >= 0 && got <= 100 && got == Math.floor(got) && (written || got == 0) ? true : 'richness ' + got + ' (stored ' + written + ')'
     return written && Math.abs(got - richness) < 0.001 ? true : 'richness ' + got + ' (stored ' + written + '), the vein drew ' + richness
   }, 'the raw tin carries the Richness the vein drew')
 }
@@ -145,8 +156,8 @@ function tinAnswer(e, fake, rv, key, members, missAt) {
 }
 
 TEST_WORLD_TESTS['N5'] = {
-  id: 'N5', title: 'Tin vein stints: a tin vein marked, its memory answered and harvested', from: 'the pack\'s veins on the memory step (B-156)',
-  timeout: 90 * 20, expect: 40,
+  id: 'N5', title: 'Tin vein stints: a tin vein marked and harvested', from: 'the memory step leaves the veins (the author, 2026-12-23)',
+  timeout: 60 * 20, expect: 10,
   cleanup: function (t) { if (t.data.cleanup) t.data.cleanup() },
   run: function (t) {
     var e = veinEnv(t)
@@ -163,40 +174,17 @@ TEST_WORLD_TESTS['N5'] = {
       var vein = tinVeinPlaced(t, e, 2608, 'stone', 'vein_tin', 'tin_vein')
       if (vein.length == 0) { t.row('placed', 'fail', 'no tin vein was built'); t.fromRows('tin vein tier 1'); return true }
       var top = vein[0]
-      function rec() { return e.record(top.getX(), top.getY(), top.getZ()) }
       tinStandBy(a, top)
       e.markBlock(a, top.getX(), top.getY(), top.getZ())
-      if (!rec().isPresent()) { t.row('marked', 'fail', 'no record'); t.fromRows('tin vein tier 1'); return true }
-      var key = e.key(rec().get())
-      var members = rec().get().target().members()
-      var size = Number(members.size())
-      var richness = Number(rec().get().numbers().get('richness'))
-      var want = tinFlashes(richness)
-      t.log('tier 1: ' + vein.length + ' blocks placed, the marked blob ' + size + ', richness ' + richness + ', flashes ' + e.VeinTest.flashes(key, 'memory'))
-      e.check('marked', function () {
-        return e.state(rec().get(), 'memory') == 'PENDING' && e.VeinTest.flashes(key, 'memory') == want ? true
-          : 'memory ' + e.state(rec().get(), 'memory') + ', flashes ' + e.VeinTest.flashes(key, 'memory') + ', expected ' + want
-      }, 'the mark begins the memory, with 3 to 7 flashes by the Richness drawn')
-      e.check('control: watch first', function () {
-        var first = e.VeinTest.flash(key, 'memory', 0)
-        tinStandBy(a, first.pos())
-        if (!e.clickAt(a, rec().get(), e.RECALL_SCENE, first, false)) return 'the click was off the vein, so nothing was tried'
-        return e.VeinTest.answers(key, 'memory') == '0/0' ? true : 'answers ' + e.VeinTest.answers(key, 'memory')
-      }, 'a click during the showing is refused: no answer taken')
-      t.poll(1, function () {
-        if (Number(e.VeinTest.now()) < Number(e.VeinTest.showEnd(key, 'memory'))) return false
-        e.check('answered', function () {
-          var why = tinAnswer(e, a, rec().get(), key, members, want - 2)
-          return why == null ? true : why
-        }, 'every flash before the last but one answered rightly, that one on another block')
-        t.after(5, function () {
-          e.check('ended', function () {
-            return !rec().isPresent() ? true : 'memory ' + e.state(rec().get(), 'memory') + ', answers ' + e.VeinTest.answers(key, 'memory')
-          }, 'the wrong click ends the attempt with a flash still unanswered, the stint completes and the vein is harvested')
-          tinYieldChecks(t, e, a, size, richness, null, Math.floor((want - 2) * 100 / want))
-          t.fromRows('tin vein tier 1')
-        })
-        return true
+      t.after(5, function () {
+        e.check('one click', function () {
+          var left = 0
+          for (var i = 0; i < vein.length; i++) if (!e.level.getBlockState(vein[i]).isAir()) left++
+          return !e.record(top.getX(), top.getY(), top.getZ()).isPresent() && left == 0 ? true
+            : left + ' of ' + vein.length + ' blocks left, record ' + e.record(top.getX(), top.getY(), top.getZ()).isPresent()
+        }, 'the mark is the whole stint: the vein is harvested and leaves no record')
+        tinYieldChecks(t, e, a, vein.length, null, null)
+        t.fromRows('tin vein tier 1')
       })
       return true
     })
@@ -204,7 +192,7 @@ TEST_WORLD_TESTS['N5'] = {
 }
 
 TEST_WORLD_TESTS['N6'] = {
-  id: 'N6', title: 'Tin vein stints: a deepslate tin vein remembered, spiked, its web chiselled, hammered and popped block by block', from: 'the veins\' new order (B-182, B-206)',
+  id: 'N6', title: 'Tin vein stints: a deepslate tin vein spiked, its web chiselled, hammered and popped block by block', from: 'the veins\' new order (B-182, B-206)',
   timeout: 150 * 20, expect: 60,
   cleanup: function (t) { if (t.data.cleanup) t.data.cleanup() },
   run: function (t) {
@@ -233,23 +221,12 @@ TEST_WORLD_TESTS['N6'] = {
       var size = Number(rec().get().target().members().size())
       var richness = Number(rec().get().numbers().get('richness'))
       var spikes = Math.max(3, Math.min(4, Math.round(size * 0.1)))
-      var want = tinFlashes(richness)
       t.log('tier 2: ' + vein.length + ' blocks placed, the marked blob ' + size + ', richness ' + richness + ', spikes ' + spikes)
-      e.check('memory first', function () {
-        return e.state(rec().get(), 'memory') == 'PENDING' && e.VeinTest.flashes(key, 'memory') == want && !e.VeinTest.state(key, 'memory').contains('web') ? true
-          : 'memory ' + e.state(rec().get(), 'memory') + ', flashes ' + e.VeinTest.flashes(key, 'memory') + ', expected ' + want
-      }, 'the mark begins the memory on the vein\'s own blocks, with 3 to 7 flashes by the Richness drawn')
-      t.poll(1, function () {
-      if (Number(e.VeinTest.now()) < Number(e.VeinTest.showEnd(key, 'memory'))) return false
-      e.check('answered', function () {
-        var why = tinAnswer(e, a, rec().get(), key, rec().get().target().members(), -1)
-        return why != null ? why : e.state(rec().get(), 'memory') == 'PASSED' ? true : 'memory ' + e.state(rec().get(), 'memory') + ' after ' + e.VeinTest.answers(key, 'memory')
-      }, 'every flash answered on its block, and the memory passes')
       tinStandBy(a, top)
       e.check('control: no spikes, no begin', function () {
         var r = rec().get()
         return e.state(r, 'spikes') == 'PENDING' && e.VeinTest.state(key, 'spikes') == null ? true : 'spikes ' + e.state(r, 'spikes')
-      }, 'without spikes in the inventory the spikes step does not begin')
+      }, 'the mark leads straight to the spikes, which do not begin without spikes in the inventory')
       e.give(a, spike, 2)
       tinStandBy(a, top)
       e.markBlock(a, top.getX(), top.getY(), top.getZ())
@@ -335,7 +312,7 @@ TEST_WORLD_TESTS['N6'] = {
           }, 'the third strike drives each spike home')
           // the spikes take 8 ticks to sink, then the light its own time, read from the pack's file (the author tunes it),
           // then the pop its 40: just before the light's end nothing has gone
-          var light = Number(JsonIO.read('kubejs/data/faetouched/stint/sequence/vein/tier2_chiselled.json').finish.light_ticks)
+          var light = Number(JsonIO.read('kubejs/data/faetouched/stint/sequence/vein/tier2_plain.json').finish.light_ticks)
           t.after(Math.max(1, light - 10), function () {
           e.check('lit first', function () {
             return rec().isPresent() && e.count(a, Built.ITEM.get(e.id('faetouched:raw_tin'))) == 0 ? true : 'record ' + rec().isPresent() + ', raw tin ' + e.count(a, Built.ITEM.get(e.id('faetouched:raw_tin')))
@@ -355,7 +332,7 @@ TEST_WORLD_TESTS['N6'] = {
               return n == spikes ? true : n + ' of ' + spikes + ' spikes in the inventory'
             }, 'the completed stint gives the spikes back')
             // the spikes' (spikes - 1) / spikes, 0.67 or 0.75, and the chisel's 1: their mean is 'fair', level 2
-            tinYieldChecks(t, e, a, size, richness, 2, 100)
+            tinYieldChecks(t, e, a, size, richness, 2)
             t.fromRows('tin vein tier 2')
           })
           })
@@ -365,8 +342,6 @@ TEST_WORLD_TESTS['N6'] = {
           })
         })
         return true
-      })
-      return true
       })
       return true
     })

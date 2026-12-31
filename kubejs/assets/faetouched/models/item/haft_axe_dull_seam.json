@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": { "id": "haftandhelm:layers", "optional": true },
+  "textures": {
+    "layer0": "minecraft:item/iron_axe",
+    "layer1": "faetouched:item/haft_axe_dull",
+    "layer2": "faetouched:item/haft_seam"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "readings": {
+    "glimmermist": {
+      "is": {
+        "type": "if",
+        "then": 1,
+        "condition": {
+          "type": "predicate",
+          "predicate": {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "faetouched:glimmermist_cloud"
+              }
+            }
+          }
+        }
+      }
+    },
+    "open_sky": {
+      "is": {
+        "type": "if",
+        "then": 1,
+        "condition": {
+          "type": "predicate",
+          "predicate": {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "can_see_sky": true
+            }
+          }
+        }
+      }
+    },
+    "daylight": {
+      "is": {
+        "type": "if",
+        "then": 1,
+        "condition": {
+          "type": "predicate",
+          "predicate": {
+            "condition": "minecraft:time_check",
+            "period": 24000,
+            "value": {
+              "min": 0,
+              "max": 12000
+            }
+          }
+        }
+      }
+    }
+  }
+}

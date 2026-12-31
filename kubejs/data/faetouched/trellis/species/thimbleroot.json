@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 1,
+  "difficulty": 2,
+  "plot": 6,
+  "water": 65,
+  "growth": 25,
+  "hardiness": 3,
+  "fertility": 50,
+  "mana": 3,
+  "wilt": 45,
+  "model": "thimbleroot"
+}

@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "cloud": "faetouched:steam_cloud",
+  "fluid": "faetouched:steam",
+  "density": -1000,
+  "interval": 2,
+  "ceiling": "top",
+  "ceilings": {
+    "minecraft:the_nether": 245
+  }
+}

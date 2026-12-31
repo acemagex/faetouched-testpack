@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "items": "#minecraft:wool",
+  "place": "lining",
+  "shape": "lining",
+  "parts": {
+    "lining": "faetouched:lining"
+  },
+  "against": {
+    "#faetouched:blunt": 0.15,
+    "minecraft:freeze": 0.5
+  },
+  "out_with": "minecraft:stick",
+  "sound": "minecraft:block.wool.place"
+}

@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "order": 130,
+  "gas": "faetouched:argent",
+  "with": [
+    {
+      "gas": "faetouched:rime"
+    }
+  ],
+  "min_layers": 8,
+  "consume": 8,
+  "consume_other": 2,
+  "result": {
+    "gas": "faetouched:quicksilver_condensate",
+    "layers": "same"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_pickaxe",
+  "parts": {
+    "edge": "faetouched:edge",
+    "head": "faetouched:pickaxe_head",
+    "haft": "faetouched:haft",
+    "finish": "faetouched:finish"
+  },
+  "abilities": [
+    "pickaxe_dig"
+  ]
+}

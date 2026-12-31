@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/crop",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "crop": "faetouched:block/withered_thistle",
+    "particle": "faetouched:block/withered_thistle"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "entities": [
+    "faetouched:cantrip_e4"
+  ],
+  "kind": "faetouched:k1",
+  "behaviours": [
+    {
+      "behaviour": "cantrip:turn_aside",
+      "elements": [
+        "cantrip:fire"
+      ],
+      "angle": 90
+    }
+  ],
+  "types": [
+    "faetouched:y4"
+  ]
+}

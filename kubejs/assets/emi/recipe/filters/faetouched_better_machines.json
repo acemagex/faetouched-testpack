@@ -1,0 +1,6 @@
+{
+  "filters": [
+    { "category": "bclib:alloying" },
+    { "category": "betternether:forge" }
+  ]
+}

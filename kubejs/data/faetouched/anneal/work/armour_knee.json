@@ -1,0 +1,109 @@
+{
+  "format": 1,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "faetouched:armour_knee_flat"
+    }
+  ],
+  "metal": "faetouched:sheet_iron",
+  "blank": "faetouched:armour_knee_flat",
+  "look": "faetouched:armour_knee_flat",
+  "result": {
+    "item": "faetouched:armour_knee"
+  },
+  "blows": 12,
+  "chill": 3,
+  "burn": {
+    "limit": 100,
+    "warn": 40,
+    "leaves": [
+      {
+        "item": "minecraft:iron_nugget",
+        "count": 3
+      }
+    ]
+  },
+  "crack": {
+    "limit": 4,
+    "warn": 3,
+    "leaves": [
+      {
+        "item": "minecraft:iron_nugget",
+        "count": 6
+      }
+    ]
+  },
+  "forging": {
+    "heats": 1,
+    "per_heat": 0.1,
+    "per_crack": 0.15,
+    "burnt": 0.4
+  },
+  "plate": {
+    "form": {
+      "width": 0.5,
+      "length": 0.56,
+      "round": 1,
+      "bow": [
+        0.12,
+        0.14
+      ]
+    },
+    "marks": [
+      {
+        "at": [
+          0,
+          0
+        ],
+        "hits": 3
+      },
+      {
+        "at": [
+          0,
+          0.17
+        ],
+        "hits": 2
+      },
+      {
+        "at": [
+          -0.162,
+          0.053
+        ],
+        "hits": 2
+      },
+      {
+        "at": [
+          -0.1,
+          -0.138
+        ],
+        "hits": 2
+      },
+      {
+        "at": [
+          0.1,
+          -0.138
+        ],
+        "hits": 2
+      },
+      {
+        "at": [
+          0.162,
+          0.053
+        ],
+        "hits": 1
+      }
+    ],
+    "reach": 0.07,
+    "stake": {
+      "height": 0.1875,
+      "model": "faetouched:heddle_prop/armour_stake_ball"
+    },
+    "textures": {
+      "metal": "faetouched:block/armour_sheet_metal",
+      "ring": "faetouched:block/armour_hit_ring",
+      "dent": "faetouched:block/armour_dent",
+      "arrow": "faetouched:block/armour_turn_arrow"
+    }
+  }
+}

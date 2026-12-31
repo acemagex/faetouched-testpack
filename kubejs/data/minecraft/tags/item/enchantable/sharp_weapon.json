@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "faetouched:haft_axe",
+      "required": false
+    },
+    {
+      "id": "faetouched:haft_sword",
+      "required": false
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-// Ore veins, tin (B-146; knowledge/apis/suite-stint.md, "The tiered vein" and "5. The pack's tin veins").
+// Ore veins, tin (B-146; knowledge/technical/suite-bridges/suite-stint.md; the design: knowledge/archive/apis/suite-stint-legacy.md, "The tiered vein").
 // Tags and the spike's recipe: server_scripts/faetouched_veins.js. Loot, worldgen and quales: kubejs/data/faetouched/.
 // A vein block is a block of its own that nothing but a stint harvests: destroy speed -1 and the highest blast
 // resistance (unbreakable()), a full solid cube, no item form. A creative player still breaks one by hand, as with

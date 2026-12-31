@@ -1,0 +1,464 @@
+{
+  "format": 1,
+  "creature": "faetouched:leshy",
+  "says": "Territorial: hunts any player it senses, at a walk, a jog and on all fours. As it begins to hunt it howls for its hounds. It climbs and leaps what it cannot walk, and gores out of its sprint. Whom it has caught it lifts, carries to a wall and throws at it.",
+  "body": "leshy.body.json",
+  "area": { "radius": "area_radius", "under": "area_under" },
+  "comes_back": "fresh",
+  "start": "calm",
+
+  "numbers": {
+    "sense_range": { "value": 30, "says": "blocks at which it senses a player on their feet (the author)" },
+    "sneak_range": { "value": 10, "says": "the same for a crouching player (the author)" },
+    "sneak_behind": { "value": 5, "says": "the same for one crouching behind it (the author)" },
+    "area_radius": { "value": 48, "says": "blocks round its home that it guards and never leaves (the author)" },
+    "home_within": { "value": 32, "says": "blocks from its home at which it has come back, if it was led out of its area" },
+    "area_under": { "value": 15, "says": "blocks its area goes below the surface (the author: 10 to 20)" },
+    "heal_after": { "value": 100, "says": "ticks its area must be empty before it heals" },
+    "heal_speed": { "value": 0.005, "says": "share of its health it gets back a tick: full in ten seconds" },
+    "give_up_range": { "value": 45, "says": "blocks off at which it lets a player go" },
+    "leave_be_for": { "value": 400, "says": "ticks it leaves a player alone whom it cannot reach" },
+    "stare_for": { "value": 100, "says": "ticks it stares at a player whom it cannot reach before it looks about, or leaves them be" },
+    "sprint_beyond": { "value": 8, "says": "blocks off at which it goes down on all fours" },
+    "reach": { "value": 3.5, "says": "blocks off at which it has caught them" },
+    "grab_reach": { "value": 4, "says": "blocks from its middle that its hand reaches as it shuts: who steps back in time is missed" },
+    "grab_after_gore": { "value": 4, "says": "blocks off at which it grabs whom it has just gored, once it has turned back" },
+    "grab_rest": { "value": 60, "says": "ticks from one grab to the next" },
+    "break_free": { "value": 15, "says": "half hearts whoever is in its hand must deal it to be dropped (the author)" },
+    "wall_height": { "value": 3, "says": "blocks a wall must be high to be thrown at (the author)" },
+    "wall_within": { "value": 13, "says": "blocks round it that it looks for one: no farther than it walks in carry_for, and throw_from (placeholder)" },
+    "throw_from": { "value": 6, "says": "blocks before the wall at which it stops and throws (placeholder)" },
+    "carry_for": { "value": 160, "says": "ticks it carries them at the most: then it throws at the wall from where it is" },
+    "throw_speed": { "value": 1.8, "says": "blocks a tick they fly at first (placeholder)" },
+    "wall_damage": { "value": 6, "says": "half hearts the wall takes from them, beside what the fall does; armour lessens neither (placeholder)" },
+    "breathe": { "value": 20, "says": "ticks it stands after a grab, thrown or missed: the opening for a player" },
+    "gore_range": { "value": 5, "says": "blocks off at which its blow begins, out of its sprint (the author)" },
+    "gore_notice": { "value": 12, "says": "ticks its head goes down before that. The antlers hook 6 ticks into the blow: 18 in all, about 0.9 seconds (the author)" },
+    "gore_room": { "value": 1.4, "says": "blocks off at the least as its blow begins: nearer, it would have run past them before its antlers hook (placeholder)" },
+    "gore_reach": { "value": 4.5, "says": "blocks from its middle that its antlers reach (placeholder)" },
+    "gore_wide": { "value": 2.8, "says": "blocks to either side that they reach (placeholder)" },
+    "gore_damage": { "value": 8, "says": "what a gore does before armour (placeholder)" },
+    "gore_rest": { "value": 60, "says": "ticks from one gore to the next" },
+    "gore_ask": { "value": 15, "says": "ticks before its head goes down at which it asks its hounds for the room, so that they clear its way: fewer than the begin_within of its group, or the turn goes back unused (placeholder)" },
+    "gore_push": { "value": 1.1, "says": "how hard it throws them along its way (placeholder)" },
+    "hold_pace": { "value": 16, "says": "ticks it keeps a pace on its way to a caller" },
+    "howl_brings": { "value": 3, "says": "hounds that come to one howl (placeholder)" },
+    "howl_most": { "value": 4, "says": "hounds it has at the most once they have come, those that strayed counted (placeholder)" },
+    "howl_left": { "value": 1, "says": "it howls only when it has no more hounds than this left (placeholder)" },
+    "howl_calm": { "value": 200, "says": "ticks without hunting anybody after which a hunt is over: the hounds it howled for run off, whether it lives or not, and it howls anew for the next. A gore, a grab or a stagger is still hunting; no fewer than breathe (placeholder)" },
+    "howl_rest": { "value": 600, "says": "ticks from one howl to the next at the least: half a minute. No fewer than howl_calm and howl_gone together, so that the last hounds are gone when the next come (placeholder)" },
+    "howl_ahead": { "value": 24, "says": "ticks from the howl to the first hound: a little over a second to be warned in (placeholder)" },
+    "howl_apart": { "value": 8, "says": "ticks from one hound to the next (placeholder)" },
+    "howl_near": { "value": 10, "says": "blocks from it at the least at which they come up (placeholder)" },
+    "howl_within": { "value": 20, "says": "and at the most (placeholder)" },
+    "howl_far": { "value": 36, "says": "blocks from it at the most at which they come up, out of everybody's sight, once no place nearer will do: they run in from there. Below twice the together of its group, or they would not be its own (placeholder)" },
+    "howl_rise": { "value": 20, "says": "ticks in which one comes up out of the ground, where nothing far or near hides it: until it is out it neither bites nor follows (placeholder)" },
+    "howl_clear": { "value": 12, "says": "blocks from any player at the least at which they come up: over a second and a half at a hound's run (placeholder)" },
+    "howl_off": { "value": 24, "says": "blocks from every player at which a hound that runs off is gone, once none sees it (placeholder)" },
+    "howl_gone": { "value": 400, "says": "ticks it runs at the most: then it is gone wherever it is (placeholder)" }
+  },
+
+  "facts": {
+    "told_calm": { "type": "told", "word": "calm" },
+    "told_shown": { "type": "told", "word": "shown" },
+    "told_alone": { "type": "told", "word": "alone" },
+    "since_hunt": { "type": "since_hunted" },
+    "helpers": { "type": "helpers" },
+    "caller": { "type": "caller" },
+    "call_gap": { "type": "distance", "to": "caller" },
+    "call_off": { "type": "facing_off", "to": "caller" },
+    "prey": { "type": "player_near", "stands": "sense_range", "crouches": "sneak_range", "behind": "sneak_behind", "keeps_within": "give_up_range" },
+    "gap": { "type": "distance", "to": "prey" },
+    "closing": { "type": "closing", "to": "prey" },
+    "rise": { "type": "rise", "to": "prey" },
+    "off": { "type": "facing_off", "to": "prey" },
+    "home": { "type": "home" },
+    "home_gap": { "type": "distance", "to": "home" },
+    "airborne": { "type": "airborne" },
+    "fell": { "type": "fell" },
+    "depth": { "type": "depth" },
+    "hurt_ago": { "type": "since_hurt" },
+    "health": { "type": "health_share" },
+    "empty_for": { "type": "area_empty" },
+    "going": { "type": "going" },
+    "ahead": { "type": "ahead" },
+    "crossing": { "type": "crossing" },
+    "landed": { "type": "landed" },
+    "stage": { "type": "stage" },
+    "since_gore": { "type": "since_state", "state": "gore" },
+    "turn": { "type": "my_turn", "attack": "gore" },
+    "grab_turn": { "type": "my_turn", "attack": "grab" },
+    "since_grab": { "type": "since_state", "state": "grab" },
+    "held": { "type": "in_hand" },
+    "held_hurt": { "type": "hurt_by", "who": "held" },
+    "wall": { "type": "wall_near", "height": "wall_height", "within": "wall_within" },
+    "throw_off": { "type": "facing_off", "to": "throw_at" },
+    "broken": { "type": "rule", "condition": { "type": "cantrip:broken" } }
+  },
+
+  "memory": {
+    "spared": { "is": "creature", "says": "the player it could not reach and leaves alone" },
+    "linger": { "is": "number", "says": "ticks it stands before it strolls on" },
+    "spared_at": { "is": "number", "says": "how far off that player was as it turned its back" },
+    "throw_at": { "is": "place", "says": "the foot of the wall it throws them at" },
+    "searched": { "is": "yesno", "says": "whether it has looked about for a way to this player" }
+  },
+
+  "anytime": [
+    { "to": "shown", "when": "told_shown" },
+    { "to": "staggered", "when": "broken and stage != 'air' and airborne < 8" },
+    { "to": "fall", "when": "airborne >= 8 and depth == 0" },
+    { "to": "calm", "when": "told_calm" }
+  ],
+
+  "states": {
+    "calm": {
+      "says": "Has nobody to hunt.",
+      "set": { "searched": "false", "spared": "nobody" },
+      "while": { "pace": "walk", "box": "upright", "ways": ["walk"] },
+      "start": "calm.stand",
+      "stays": true,
+      "go": [
+        { "to": "howl", "when": "has(prey) and not told_calm and not told_alone and since_hunt >= howl_calm and helpers <= howl_left" },
+        { "to": "hunt", "when": "has(prey) and not told_calm" },
+        { "to": "called", "when": "has(caller) and call_gap > 8 and not told_calm" },
+        { "to": "calm.home", "when": "has(home) and home_gap > area_radius" },
+        { "to": "calm.mend", "when": "empty_for >= heal_after and health < 1 and not (has(home) and home_gap > area_radius)" }
+      ]
+    },
+    "calm.stand": {
+      "says": "Stands a while.",
+      "set": { "linger": "random(60, 200)" },
+      "while": { "pace": "still" },
+      "go": [{ "to": "calm.stroll", "when": "time_here > linger" }]
+    },
+    "calm.stroll": {
+      "says": "Strolls on.",
+      "do": [{ "type": "wander", "within": 16 }],
+      "go": [{ "to": "calm.stand", "when": "time_here >= 300" }]
+    },
+    "calm.home": {
+      "says": "Was led out of its area: goes home.",
+      "rest": 200,
+      "while": { "pace": "jog", "box": "hunched" },
+      "stays": true,
+      "do": [{ "type": "go_to", "to": "home", "within": 4 }],
+      "go": [{ "to": "calm.stand", "when": "home_gap < home_within or going == 'no_way' or going == 'arrived'" }]
+    },
+    "calm.mend": {
+      "says": "Nobody is left in its area: stands still and heals fast.",
+      "while": { "pace": "still", "heals": "heal_speed" },
+      "go": [{ "to": "calm.stand", "when": "empty_for < heal_after or health >= 1" }]
+    },
+
+    "called": {
+      "says": "Comes to whoever called it by command: sprints from far, jogs nearer, walks the last of it, and turns at a walk.",
+      "rest": 40,
+      "while": { "box": "upright", "ways": ["walk", "leap", "climb"] },
+      "do": [{ "type": "go_to", "to": "caller", "within": 4 }],
+      "start": "called.walk",
+      "go": [
+        { "to": "called.leap", "when": "crossing == 'leap'" },
+        { "to": "called.climb", "when": "crossing == 'climb'" },
+        { "to": "calm", "when": "not has(caller) or going == 'arrived' or going == 'no_way'" },
+        { "to": "howl", "when": "has(prey) and not told_alone and since_hunt >= howl_calm and helpers <= howl_left" },
+        { "to": "hunt", "when": "has(prey)" }
+      ]
+    },
+    "called.walk": {
+      "says": "Walks to them.",
+      "while": { "pace": "walk" },
+      "stays": true,
+      "go": [{ "to": "called.jog", "when": "call_gap > 12 and call_off < 90 and time_here >= hold_pace" }]
+    },
+    "called.jog": {
+      "says": "Jogs to them.",
+      "while": { "pace": "jog", "box": "hunched" },
+      "stays": true,
+      "go": [
+        { "to": "called.walk", "when": "call_off > 100 and ahead == 'open' or call_gap < 8 and time_here >= hold_pace" },
+        { "to": "called.sprint", "when": "call_gap > 24 and call_off < 90 and ahead == 'open' and time_here >= hold_pace" }
+      ]
+    },
+    "called.sprint": {
+      "says": "Runs to them on all fours.",
+      "while": { "pace": "sprint", "box": "all_fours" },
+      "stays": true,
+      "go": [
+        { "to": "called.walk", "when": "call_off > 100" },
+        { "to": "called.jog", "when": "ahead != 'open' or call_gap < 16 and time_here >= hold_pace" }
+      ]
+    },
+
+    "called.leap": {
+      "rest": 20,
+      "says": "Leaps over what it cannot walk, and breaks off for nothing.",
+      "commits": true,
+      "ignores": ["shown", "fall", "calm"],
+      "while": { "pace": "walk" },
+      "do": [{ "type": "cross" }],
+      "then": [{ "to": "called.sprint", "when": "landed == 'hands'" }, { "to": "called.walk" }],
+      "otherwise": "calm"
+    },
+    "called.climb": {
+      "rest": 20,
+      "says": "Climbs a ledge two or three blocks up with its hands, and breaks off for nothing.",
+      "commits": true,
+      "ignores": ["shown", "fall", "calm"],
+      "while": { "pace": "walk" },
+      "do": [{ "type": "cross" }],
+      "then": "called.walk",
+      "otherwise": "calm"
+    },
+
+    "howl": {
+      "says": "Has found somebody to hunt: crouches, rises to its full height and howls, and its hounds come, one after another: up round about out of sight, else from farther off, else out of the ground.",
+      "rest": "howl_rest",
+      "while": { "pace": "still", "box": "upright", "hunts": "prey" },
+      "do": [
+        { "type": "face", "to": "prey" },
+        { "type": "play", "clip": "land_feet", "call": "hunt" },
+        {
+          "type": "summon", "kind": "faetouched:hound", "many": "howl_brings", "most": "howl_most", "after": "howl_ahead", "every": "howl_apart",
+          "near": "howl_near", "within": "howl_within", "clear_of": "howl_clear", "farther": "howl_far", "rises": "howl_rise",
+          "leave_after": "howl_calm", "leave_beyond": "howl_off", "leave_most": "howl_gone"
+        }
+      ],
+      "then": [{ "to": "hunt", "when": "has(prey)" }, { "to": "calm" }]
+    },
+
+    "hunt": {
+      "says": "Goes for the player it senses.",
+      "while": { "box": "upright", "ways": ["walk", "leap", "climb"], "hunts": "prey" },
+      "do": [{ "type": "go_to", "to": "prey", "within": 2 }],
+      "start": [{ "to": "hunt.notice", "when": "off >= 45" }, { "to": "hunt.walk" }],
+      "go": [
+        { "to": "hunt.leap", "when": "crossing == 'leap'" },
+        { "to": "hunt.climb", "when": "crossing == 'climb'" },
+        { "to": "calm", "when": "not has(prey)" },
+        { "to": "hunt.baffled", "when": "going == 'no_way' or going == 'arrived' and (rise >= 2 or gap > reach)" }
+      ],
+      "otherwise": "calm"
+    },
+    "hunt.notice": {
+      "says": "Turns to them: the warning.",
+      "while": { "pace": "still" },
+      "do": [{ "type": "face", "to": "prey" }],
+      "most": 45,
+      "go": [{ "to": "hunt.walk", "when": "off < 45" }],
+      "otherwise": "hunt.walk"
+    },
+    "hunt.walk": {
+      "says": "Walks.",
+      "while": { "pace": "walk" },
+      "stays": true,
+      "go": [
+        { "to": "hunt.caught", "when": "gap <= reach and rise < 2" },
+        { "to": "hunt.jog", "when": "off < 90 and time_here > 8" }
+      ]
+    },
+    "hunt.jog": {
+      "says": "Jogs.",
+      "while": { "pace": "jog", "box": "hunched" },
+      "stays": true,
+      "go": [
+        { "to": "hunt.caught", "when": "gap <= reach and rise < 2" },
+        { "to": "hunt.walk", "when": "off > 100 and ahead == 'open'" },
+        { "to": "hunt.sprint", "when": "gap > sprint_beyond and off < 90 and ahead == 'open' and time_here > 8" }
+      ]
+    },
+    "hunt.sprint": {
+      "says": "Runs on all fours, and does not slow as it comes near.",
+      "while": { "pace": "sprint", "box": "all_fours" },
+      "stays": true,
+      "go": [
+        { "to": "gore", "when": "closing > 0 and gap - closing * (gore_notice + gore_ask) <= gore_range and since_gore >= gore_rest and rise < 1.5 and rise > -1.5 and off < 10 and ahead == 'open' and gap - closing * gore_notice >= gore_room and turn and gap - closing * gore_notice <= gore_range" },
+        { "to": "hunt.caught", "when": "gap <= reach and rise < 2" },
+        { "to": "hunt.walk", "when": "off > 100" },
+        { "to": "hunt.jog", "when": "ahead != 'open'" }
+      ]
+    },
+    "hunt.leap": {
+      "rest": 20,
+      "says": "Leaps over what it cannot walk, and breaks off for nothing.",
+      "commits": true,
+      "ignores": ["shown", "fall", "calm"],
+      "while": { "pace": "walk" },
+      "do": [{ "type": "cross" }],
+      "then": [{ "to": "hunt.sprint", "when": "landed == 'hands'" }, { "to": "hunt.walk" }],
+      "otherwise": "calm"
+    },
+    "hunt.climb": {
+      "rest": 20,
+      "says": "Climbs a ledge two or three blocks up with its hands, and breaks off for nothing.",
+      "commits": true,
+      "ignores": ["shown", "fall", "calm"],
+      "while": { "pace": "walk" },
+      "do": [{ "type": "cross" }],
+      "then": "hunt.walk",
+      "otherwise": "calm"
+    },
+    "hunt.caught": {
+      "says": "Has caught them: rears up and stands over them, its face to theirs, until its hand is free to take them.",
+      "while": { "pace": "still" },
+      "do": [{ "type": "face", "to": "prey" }],
+      "stays": true,
+      "go": [
+        { "to": "grab", "when": "gap <= reach and rise < 2 and rise > -2 and off < 30 and since_grab >= grab_rest and grab_turn" },
+        { "to": "hunt.walk", "when": "time_here >= 20 and (gap > reach + 1 or rise >= 2)" }
+      ]
+    },
+    "hunt.baffled": {
+      "says": "Cannot get at them: stands below and stares.",
+      "while": { "pace": "still" },
+      "do": [{ "type": "face", "to": "prey" }],
+      "stays": true,
+      "go": [
+        { "to": "hunt.walk", "when": "time_here >= 20 and (going == 'under_way' or going == 'arrived' and rise < 2 and gap <= reach - 0.3)" },
+        { "to": "search", "when": "time_here >= stare_for and not searched" },
+        { "to": "leave_be", "when": "time_here >= stare_for" }
+      ]
+    },
+    "gore": {
+      "says": "Lowers its head as it charges, straight on, then hooks its antlers into them without slowing, and runs on past. It breaks off for a stagger or a fall.",
+      "commits": true,
+      "ignores": ["shown", "calm"],
+      "while": { "pace": "sprint", "box": "all_fours", "hunts": "prey" },
+      "do": [
+        { "type": "hold_turn", "attack": "gore" },
+        { "type": "play", "clip": "gore" },
+        {
+          "type": "hit", "who": "prey", "at": "hook", "until": "hook_end", "within": "gore_reach", "wide": "gore_wide", "damage": "gore_damage", "knockback": "gore_push",
+          "then": { "type": "cantrip:give_status", "status": "faetouched:gored" }
+        }
+      ],
+      "then": [{ "to": "turn", "when": "has(prey) and gap < 12" }, { "to": "hunt", "when": "has(prey)" }, { "to": "calm" }],
+      "otherwise": "calm"
+    },
+    "turn": {
+      "says": "Has run past them: stands and turns back.",
+      "while": { "pace": "still", "box": "upright", "hunts": "prey" },
+      "do": [{ "type": "face", "to": "prey" }],
+      "most": 45,
+      "go": [
+        { "to": "calm", "when": "not has(prey)" },
+        { "to": "grab", "when": "off < 30 and gap <= grab_after_gore and rise < 2 and rise > -2 and since_grab >= grab_rest and grab_turn" },
+        { "to": "hunt", "when": "off < 30" }
+      ],
+      "otherwise": "hunt"
+    },
+    "grab": {
+      "says": "Lifts them in one hand, carries them to the nearest wall and throws them at it. Whoever is in its hand frees themselves by hurting it enough.",
+      "set": { "throw_at": "wall" },
+      "while": { "pace": "still", "box": "upright", "ways": ["walk"], "hunts": "prey" },
+      "do": [{ "type": "hold_turn", "attack": "grab" }],
+      "start": "grab.reach",
+      "go": [{ "to": "recover", "when": "held_hurt >= break_free" }],
+      "otherwise": "recover"
+    },
+    "grab.reach": {
+      "says": "Reaches out, and lifts whoever is still there as its hand shuts.",
+      "ignores": ["shown", "calm"],
+      "while": { "grip": { "is": "prey", "from": "shut" } },
+      "do": [
+        { "type": "play", "clip": "grab" },
+        { "type": "reach_for", "who": "prey", "within": "grab_reach", "at": "shut" }
+      ],
+      "then": [{ "to": "grab.carry", "when": "has(throw_at)" }, { "to": "grab.throw" }],
+      "otherwise": "grab.miss"
+    },
+    "grab.miss": {
+      "says": "Closes its hand on nothing and lets the arm fall.",
+      "do": [{ "type": "play", "clip": "grab_miss" }],
+      "then": "recover"
+    },
+    "grab.carry": {
+      "says": "Holds them up and walks to the wall.",
+      "while": { "pace": "walk", "grip": "prey" },
+      "do": [{ "type": "go_to", "to": "throw_at", "within": "throw_from" }],
+      "stays": true,
+      "go": [{ "to": "grab.aim", "when": "going == 'arrived' or going == 'no_way' or time_here >= carry_for" }],
+      "otherwise": "recover"
+    },
+    "grab.aim": {
+      "says": "Stands and turns to the wall, still holding them.",
+      "while": { "grip": "prey" },
+      "do": [{ "type": "face", "to": "throw_at" }],
+      "stays": true,
+      "go": [{ "to": "grab.throw", "when": "throw_off < 15 or time_here >= 45" }],
+      "otherwise": "recover"
+    },
+    "grab.throw": {
+      "says": "Winds up and throws: at the wall, or the way it faces where there is none.",
+      "ignores": ["shown", "calm"],
+      "while": { "grip": { "is": "prey", "until": "let_go" } },
+      "do": [
+        { "type": "play", "clip": "throw" },
+        { "type": "throw", "toward": "throw_at", "at": "let_go", "speed": "throw_speed", "wall_damage": "wall_damage" }
+      ],
+      "then": "recover",
+      "otherwise": "recover"
+    },
+    "recover": {
+      "says": "Stands and breathes: the opening for a player.",
+      "while": { "pace": "still", "box": "upright" },
+      "stays": true,
+      "go": [
+        { "to": "hunt", "when": "time_here >= breathe and has(prey)" },
+        { "to": "calm", "when": "time_here >= breathe" }
+      ]
+    },
+    "staggered": {
+      "says": "Its guard is broken: it stands and can do nothing until that is over.",
+      "ignores": ["shown", "fall", "calm"],
+      "while": { "pace": "still", "box": "upright", "hunts": "prey" },
+      "most": 200,
+      "go": [{ "to": "calm", "when": "not broken" }],
+      "otherwise": "calm"
+    },
+    "search": {
+      "says": "Looks about for a way to them, once.",
+      "set": { "searched": "true" },
+      "while": { "pace": "walk", "box": "upright", "ways": ["walk"] },
+      "do": [{ "type": "stroll", "within": 8 }],
+      "go": [{ "to": "hunt", "when": "has(prey) and (hurt_ago < 20 or gap <= reach and rise < 2 and rise > -2)" }],
+      "then": [{ "to": "hunt", "when": "has(prey)" }, { "to": "calm" }]
+    },
+    "leave_be": {
+      "says": "Could not reach them: turns its back on them for a while, unless they hurt it or come close.",
+      "set": { "spared": "prey", "spared_at": "gap", "searched": "false" },
+      "while": { "pace": "walk", "box": "upright", "ways": ["walk"] },
+      "do": [{ "type": "wander", "within": 16 }],
+      "stays": true,
+      "go": [
+        { "to": "calm", "when": "not has(prey)" },
+        { "to": "hunt", "when": "prey != spared or hurt_ago < 20 or gap < 6 and gap < spared_at - 1 and rise < 2 and rise > -2 or time_here >= leave_be_for" }
+      ]
+    },
+
+    "fall": {
+      "says": "Has lost its footing and falls.",
+      "ignores": ["calm"],
+      "while": { "pace": "still", "box": "all_fours", "hunts": "prey" },
+      "most": 200,
+      "go": [
+        { "to": "land", "when": "airborne == 0 and fell >= 1.5" },
+        { "to": "calm", "when": "airborne == 0" }
+      ],
+      "otherwise": "calm"
+    },
+    "land": {
+      "says": "Comes down hard on its feet and gets up.",
+      "while": { "pace": "still", "box": "upright", "hunts": "prey" },
+      "do": [{ "type": "play", "clip": "land_feet" }],
+      "then": [{ "to": "hunt", "when": "has(prey)" }, { "to": "calm" }]
+    },
+    "shown": {
+      "says": "Does what /leshy walk, jog, sprint, jump, gore, grab or miss asks of it: the scripts' own goals move it.",
+      "ignores": ["fall", "calm"],
+      "while": { "own_goals": true },
+      "stays": true,
+      "go": [{ "to": "calm", "when": "not told_shown" }]
+    }
+  }
+}

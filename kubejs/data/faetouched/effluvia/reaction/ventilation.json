@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "order": 270,
+  "gas": "faetouched:firedamp",
+  "with": [
+    {
+      "gas": "faetouched:zephyr"
+    }
+  ],
+  "chance": 0.25,
+  "consume": 1,
+  "consume_other": 1
+}

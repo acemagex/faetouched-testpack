@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_cap",
+  "parts": {
+    "cloth": "faetouched:cloth",
+    "damp": "faetouched:damp"
+  }
+}

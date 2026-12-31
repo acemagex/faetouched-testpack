@@ -1,0 +1,46 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "faetouched:block/armour_ring_board",
+    "board": "faetouched:block/armour_ring_board"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        2,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#board",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#board"
+        },
+        "north": {
+          "texture": "#board",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#board",
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#board",
+          "cullface": "west"
+        },
+        "east": {
+          "texture": "#board",
+          "cullface": "east"
+        }
+      }
+    }
+  ]
+}

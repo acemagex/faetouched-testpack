@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "particles": [
+    {
+      "particle": {
+        "type": "minecraft:flame"
+      },
+      "count": 14,
+      "spread": 0.25,
+      "speed": 0.06
+    },
+    {
+      "particle": {
+        "type": "minecraft:lava"
+      },
+      "count": 3,
+      "spread": 0.1,
+      "speed": 0.05
+    }
+  ]
+}

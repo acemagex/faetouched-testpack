@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "order": 170,
+  "gas": "faetouched:firedamp",
+  "with": [
+    {
+      "block": "#minecraft:fire"
+    },
+    {
+      "block": "#minecraft:campfires",
+      "state": {
+        "lit": true
+      }
+    },
+    {
+      "block": "#minecraft:candles",
+      "state": {
+        "lit": true
+      }
+    },
+    {
+      "fluid": "#minecraft:lava"
+    }
+  ],
+  "consume": "all",
+  "result": {
+    "gas": "faetouched:carbon_dioxide",
+    "ratio": 0.5
+  },
+  "burst": {
+    "power_per_layer": 0.15,
+    "max_power": 1.2,
+    "fire": false,
+    "breaks_blocks": false
+  },
+  "rig": {
+    "block": "minecraft:fire",
+    "floor": "minecraft:netherrack"
+  }
+}

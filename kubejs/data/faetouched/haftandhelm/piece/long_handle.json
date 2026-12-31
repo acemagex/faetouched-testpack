@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_long_handle",
+  "place": "haft",
+  "shape": "long",
+  "parts": {
+    "haft": "faetouched:haft"
+  },
+  "attributes": {
+    "minecraft:player.block_interaction_range": 1,
+    "minecraft:generic.attack_speed": -0.2
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "faetouched:item/haft_on/long_handle"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "haftandhelm:mark/seam": 1
+      },
+      "model": "faetouched:item/haft_on/long_handle_seam"
+    }
+  ]
+}

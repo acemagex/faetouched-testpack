@@ -1,4 +1,4 @@
-// Spike B5 (knowledge/proposals/systems-suite-spike.md, "Tier B, cut by the three rules"; prototypes/suite-spike/tier-b.md):
+// Spike B5 (knowledge/archive/proposals/systems-suite-spike.md, "Tier B, cut by the three rules"; prototypes/suite-spike/tier-b.md):
 // what does a script callback cost for a few hundred sites? Pass: under half a millisecond a tick for 300 sites settling
 // once a second (15 callbacks a tick on average). The number is reported either way.
 // No blocks. A stand-in callback does what a site's callback would at least do: read the spike mark off a stack, compute,

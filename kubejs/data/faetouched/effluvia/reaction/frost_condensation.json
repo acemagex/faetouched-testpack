@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "order": 150,
+  "gas": "faetouched:steam",
+  "with": [
+    {
+      "gas": "faetouched:rime"
+    }
+  ],
+  "min_layers": 2,
+  "consume": "all",
+  "consume_other": 2,
+  "result": {
+    "gas": "faetouched:condensate",
+    "ratio": 0.5
+  },
+  "skip_ultrawarm": true
+}

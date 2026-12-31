@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "on": "worn",
+  "tools": [
+    "faetouched:doublet",
+    "faetouched:cap"
+  ],
+  "when": {
+    "type": "all",
+    "conditions": [
+      {
+        "type": "haftandhelm:wet"
+      },
+      {
+        "type": "not",
+        "condition": {
+          "type": "item_is",
+          "item": "#faetouched:haft_never_soaks",
+          "subject": "lining"
+        }
+      }
+    ]
+  },
+  "wear": {
+    "damp": 4
+  }
+}

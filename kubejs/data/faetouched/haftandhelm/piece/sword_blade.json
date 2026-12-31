@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_sword_blade",
+  "place": "blade",
+  "shape": "sword",
+  "parts": {
+    "edge": "faetouched:edge"
+  },
+  "sound": "minecraft:block.chain.place"
+}

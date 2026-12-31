@@ -1,0 +1,15 @@
+{
+  "farmersdelight.jei.decomposition.accelerators": "Sped up by adjacent activators (see below)",
+  "farmersdelight.jei.decomposition.fluid": "Sped up by adjacent water",
+  "farmersdelight.jei.decomposition.light": "Sped up by sunlight",
+  "farmersdelight.jei.info.ham": "The leg of a pig or a hoglin. Only a knife cuts one off whole.",
+  "farmersdelight.jei.info.knife": "A light, quick blade that does little harm. It cuts straw from grass, and always gets the extra drop from an animal.",
+  "farmersdelight.jei.info.straw": "A dry plant fibre for crafting. Cut grass and grassy crops with a knife to get it.",
+  "farmersdelight.jei.info.wild_beetroots": "Beetroots grow wild along beaches.",
+  "farmersdelight.jei.info.wild_cabbages": "Cabbages grow wild along beaches.",
+  "farmersdelight.jei.info.wild_carrots": "Carrots grow wild in mild lands, such as plains and forests.",
+  "farmersdelight.jei.info.wild_onions": "Onions grow wild in mild lands, such as plains and forests.",
+  "farmersdelight.jei.info.wild_potatoes": "Potatoes grow wild in cold lands, such as mountains and taigas.",
+  "farmersdelight.jei.info.wild_rice": "Rice grows wild in the ponds of wet lands, such as swamps and jungles.",
+  "farmersdelight.jei.info.wild_tomatoes": "Tomatoes grow wild in dry lands, such as savannas and deserts."
+}

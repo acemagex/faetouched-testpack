@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "steps": [
+    {
+      "id": "mark",
+      "type": "stint:mark"
+    },
+    {
+      "id": "sound",
+      "type": "stint:sound",
+      "settings": {
+        "sound": "minecraft:item.mace.smash_ground"
+      }
+    }
+  ],
+  "yield": [
+    {
+      "score": {
+        "sound": 1
+      },
+      "run": {
+        "type": "qualia:set_quale_from_score",
+        "quale": "faetouched:cut",
+        "carrier": "item"
+      }
+    },
+    {
+      "run": {
+        "type": "qualia:set_quale_from_number",
+        "quale": "faetouched:richness",
+        "carrier": "item",
+        "number": {
+          "type": "target_number",
+          "name": "richness"
+        }
+      }
+    }
+  ]
+}

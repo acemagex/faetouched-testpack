@@ -1,4 +1,4 @@
-// Spike B2 (knowledge/proposals/systems-suite-spike.md, "Tier B, cut by the three rules"; prototypes/suite-spike/tier-b.md):
+// Spike B2 (knowledge/archive/proposals/systems-suite-spike.md, "Tier B, cut by the three rules"; prototypes/suite-spike/tier-b.md):
 // can a Multiblocked2 script write data on a run's output, item and fluid, taken from that run's input? The one check of
 // tier B that can change the suite's architecture.
 // The smallest build: the test machine faetouched:spike_machine (one item input, one item output, one fluid output), its

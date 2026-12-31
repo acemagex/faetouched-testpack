@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "order": 380,
+  "gas": "faetouched:scalding_steam",
+  "with": [
+    {
+      "fluid": "#minecraft:water"
+    },
+    {
+      "block": "#minecraft:ice"
+    },
+    {
+      "gas": "faetouched:rime"
+    },
+    {
+      "gas": "faetouched:condensate"
+    }
+  ],
+  "consume": "all",
+  "result": {
+    "gas": "faetouched:steam",
+    "layers": "same"
+  },
+  "rig": {
+    "block": "minecraft:ice",
+    "expect": "the Ice melts into a Water source first (R39), and the Water cools the rest of the Scalding Steam into Steam"
+  }
+}

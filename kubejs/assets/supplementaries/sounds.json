@@ -1,0 +1,13 @@
+{
+  "entity.parrot.imitate.plunderer": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "supplementaries:entity.plunderer.ambient",
+        "type": "event",
+        "volume": 0.4,
+        "pitch": 1.8
+      }
+    ]
+  }
+}

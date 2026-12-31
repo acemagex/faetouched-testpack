@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "name": "Knocking the head back on",
+  "where": "hand",
+  "parts": [
+    "faetouched:pickaxe_head",
+    "faetouched:axe_head",
+    "faetouched:wedge"
+  ],
+  "to": "loose",
+  "at_least": "off",
+  "takes": 40,
+  "sound": "minecraft:block.wood.hit"
+}

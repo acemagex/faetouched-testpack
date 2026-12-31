@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "name": "Haft",
+  "states": [
+    {
+      "id": "sound",
+      "name": "sound",
+      "from": 0
+    },
+    {
+      "id": "cracked",
+      "name": "cracked",
+      "from": 200,
+      "fault": true,
+      "symptoms": {
+        "mining_speed": 0.8,
+        "damage": 0.9,
+        "sound": "minecraft:block.wood.break"
+      }
+    }
+  ],
+  "most": 240
+}

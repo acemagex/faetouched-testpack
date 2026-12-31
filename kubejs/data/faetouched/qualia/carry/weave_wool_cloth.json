@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "target": "faetouched:weave_wool_cloth",
+  "carry": [
+    {
+      "quale": "faetouched:textile_grade",
+      "from": [
+        "faetouched:wool_thread"
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "faetouched:wool_cloth"
+      ]
+    },
+    {
+      "quale": "faetouched:textile_quality",
+      "from": [
+        "faetouched:wool_thread"
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "faetouched:wool_cloth"
+      ]
+    },
+    {
+      "quale": "faetouched:textile_grain",
+      "from": [
+        "faetouched:wool_thread"
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "faetouched:wool_cloth"
+      ]
+    }
+  ]
+}

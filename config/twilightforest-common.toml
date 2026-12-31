@@ -13,7 +13,7 @@ bossesSpawnDropChests = true
 #Lower if experiencing low tick rate. Set to 0 to turn all cloud precipitation logic off.
 # Default: 32
 # Range: > 0
-cloudBlockPrecipitationDistance = 32
+cloudBlockPrecipitationDistance = 0
 #Determines how bosses should adjust to multiplayer fights. There are 4 possible values that can be put here:
 #NONE: doesnt do anything when multiple people participate in a bossfight. Bosses will act the same as they do in singleplayer or solo fights.
 #MORE_LOOT: adds additional drops to a boss' loot table based on how many players participated in the fight. These are fully controlled through the entity's loot table, using the `twilightforest:multiplayer_multiplier` loot function. Note that this function will only do things to entities that are included in the `twilightforest:multiplayer_inclusive_entities` tag.
@@ -41,7 +41,7 @@ multiplayerFightAdjuster = "NONE"
 	# Range: 0 ~ 4
 	portalCreationPermission = 0
 	#Disable Twilight Forest portal creation entirely. Provided for server operators looking to restrict action to the dimension.
-	disablePortalCreation = false
+	disablePortalCreation = true
 	#Determines if new portals should be pre-checked for safety. If false, portals will fail to form rather than redirect to a safe alternate destination.
 	#Note that disabling this also reduces the rate at which portal formation checks are performed.
 	checkPortalPlacement = true
@@ -105,22 +105,22 @@ multiplayerFightAdjuster = "NONE"
 	#Set to 0 to prevent the Timewood Core from functioning.
 	# Default: 16
 	# Range: 0 ~ 128
-	timeCoreRange = 16
+	timeCoreRange = 0
 	#Defines the radius at which the Transformation Core works. Can be a number anywhere between 1 and 128.
 	#Set to 0 to prevent the Transformation Core from functioning.
 	# Default: 16
 	# Range: 0 ~ 128
-	transformationCoreRange = 16
+	transformationCoreRange = 0
 	#Defines the radius at which the Minewood Core works. Can be a number anywhere between 1 and 128.
 	#Set to 0 to prevent the Minewood Core from functioning.
 	# Default: 16
 	# Range: 0 ~ 128
-	miningCoreRange = 16
+	miningCoreRange = 0
 	#Defines the radius at which the Sortingwood Core works. Can be a number anywhere between 1 and 128.
 	#Set to 0 to prevent the Sortingwood Core from functioning.
 	# Default: 16
 	# Range: 0 ~ 128
-	sortingCoreRange = 16
+	sortingCoreRange = 0
 
 #We recommend downloading the Shield Parry mod for parrying, but these controls remain for without.
 ["Shield Parrying"]

@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "particles": [
+    {
+      "particle": {
+        "type": "minecraft:dust",
+        "color": [
+          1,
+          1,
+          1
+        ],
+        "scale": 1.2
+      },
+      "count": 20,
+      "spread": 0.6,
+      "speed": 0,
+      "tint": true
+    },
+    {
+      "particle": {
+        "type": "minecraft:witch"
+      },
+      "count": 3,
+      "spread": 0.5,
+      "speed": 0.01
+    }
+  ],
+  "repeat": 4
+}

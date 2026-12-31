@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": {
+    "id": "haftandhelm:pieces",
+    "optional": true
+  },
+  "draws": [
+    "garment",
+    "outer",
+    "fastening"
+  ],
+  "textures": {
+    "layer0": "minecraft:item/leather_chestplate"
+  }
+}

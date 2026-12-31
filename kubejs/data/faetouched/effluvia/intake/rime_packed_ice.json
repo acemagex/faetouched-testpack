@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "gas": "faetouched:rime",
+  "block": "minecraft:packed_ice",
+  "every": 800,
+  "when": [
+    "snowy"
+  ]
+}

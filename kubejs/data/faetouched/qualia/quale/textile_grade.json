@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "shape": {
+    "type": "levels",
+    "steps": [
+      "poor",
+      "plain",
+      "fine"
+    ]
+  },
+  "default": "plain",
+  "carriers": [
+    "item",
+    "entity",
+    "fluid",
+    "gas"
+  ],
+  "combine": "weighted",
+  "bands": [
+    {
+      "to": "poor",
+      "band": "bad"
+    },
+    {
+      "from": "fine",
+      "band": "good"
+    }
+  ]
+}

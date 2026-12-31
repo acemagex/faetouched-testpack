@@ -1,4 +1,4 @@
-// Spike A6 (knowledge/proposals/systems-suite-spike.md; prototypes/suite-spike/README.md; B-119 rerun with real
+// Spike A6 (knowledge/archive/proposals/systems-suite-spike.md; prototypes/suite-spike/README.md; B-119 rerun with real
 // qualia): two fluids of one kind with different data.
 //   - Potion rows (kept as they were on 2026-12-01): Create holds every potion as create:potion with different potion
 //     contents; fills a fluid tank and a basin, and pumps both through a pipe toward one tank.

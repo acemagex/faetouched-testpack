@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 2,
+  "difficulty": 4,
+  "plot": 8,
+  "water": 50,
+  "growth": 30,
+  "hardiness": 2,
+  "fertility": 70,
+  "mana": 6,
+  "wilt": 45,
+  "model": "brindlewort"
+}

@@ -1,0 +1,4296 @@
+{
+ data: {
+  fx: {
+   fxData: {
+    fxObjects: [
+     {
+      data: {
+       length: 0,
+       moment: "linger",
+       most: 60,
+       name: "linger",
+       transform: {
+        _childrenId: [
+         "ab8f08ab-112a-4ee0-9d9b-e0b13d4849e2",
+         "bdbbc133-3a22-40a0-bc65-2600ed872fee",
+         "8366d26e-a510-4a7a-8860-c1b997b6df42",
+         "23e7b378-f6d5-4930-be2e-f436d2af018b"
+        ],
+        _parentId: "_NULL_",
+        id: "2ac0a528-deca-45f1-bd1f-8c043b0f8f7d",
+        localPosition: [
+         0.0f,
+         0.0f,
+         0.0f
+        ],
+        localRotation: [
+         0.0f,
+         0.0f,
+         0.0f,
+         1.0f
+        ],
+        localScale: [
+         1.0f,
+         1.0f,
+         1.0f
+        ]
+       },
+       version: 0
+      },
+      type: "spell_moment"
+     },
+     {
+      data: {
+       config: {
+        additionalGPUDataSetting: {
+         _enable: 0b
+        },
+        autoPrewarm: 0b,
+        autoRandomSeed: 1b,
+        colorBySpeed: {
+         _enable: 0b
+        },
+        colorOverLifetime: {
+         _enable: 1b,
+         color: {
+          data: {
+           fade: 0.0f,
+           glow: 1.0f,
+           of: "gem",
+           white: 0.0f
+          },
+          type: "spell_colour"
+         }
+        },
+        customEmitterVelocity: [
+         0.0f,
+         0.0f,
+         0.0f
+        ],
+        customSpace: "",
+        delayMode: "Emitter",
+        duration: 100,
+        emission: {
+         _enable: 1b,
+         bursts: {
+          payload: [],
+          uid: 0
+         },
+         distanceMode: "Density",
+         distanceRate: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         emissionMode: "Exacting",
+         emissionRate: {
+          data: {
+           number: 0.5f
+          },
+          type: "constant"
+         }
+        },
+        emitterVelocityMode: "Transform",
+        externalForces: {
+         _enable: 0b
+        },
+        forceOverLifetime: {
+         _enable: 0b,
+         customSpace: "",
+         force: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         mode: "Acceleration",
+         randomized: 0b,
+         simulationSpace: "Local"
+        },
+        gravityMode: "Unity",
+        gravityModifier: {
+         data: {
+          number: 0
+         },
+         type: "constant"
+        },
+        inheritVelocity: {
+         _enable: 0b
+        },
+        lifetimeByEmitterSpeed: {
+         _enable: 0b
+        },
+        lifetimeMode: "Once",
+        lightEmission: {
+         _enable: 0b
+        },
+        lights: {
+         _enable: 1b,
+         blockLight: {
+          data: {
+           number: 15
+          },
+          type: "constant"
+         },
+         skyLight: {
+          data: {
+           number: 15
+          },
+          type: "constant"
+         }
+        },
+        limitVelocity: {
+         _enable: 0b
+        },
+        looping: 1b,
+        maxParticles: 2000,
+        noise: {
+         _enable: 0b,
+         damping: 1b,
+         frequency: 0.5f,
+         legacy: 0b,
+         octaveMultiplier: 0.5f,
+         octaveScale: 2.0f,
+         octaves: 1,
+         position: [
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          }
+         ],
+         quality: "Noise3D",
+         remap: {
+          _enable: 0b
+         },
+         rotation: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         scrollSpeed: {
+          data: {
+           number: 0.0f
+          },
+          type: "constant"
+         },
+         size: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         strength: [
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          }
+         ]
+        },
+        parallelUpdate: 0b,
+        physics: {
+         _enable: 0b
+        },
+        playOnAwake: 1b,
+        prewarm: 0,
+        randomSeed: 0L,
+        renderer: {
+         cameraVelocityScale: 0.0f,
+         compositeMode: "INHERIT",
+         cull: {
+          _enable: 0b
+         },
+         customMask: {
+          _enable: 0b
+         },
+         facingDirection: {
+          customDirection: [
+           0.0f,
+           1.0f,
+           0.0f
+          ],
+          minSpeedThreshold: 0.01f,
+          mode: "DERIVE_FROM_VELOCITY"
+         },
+         facingMode: "DEFAULT",
+         freeformStretching: 0b,
+         layer: "Translucent",
+         legacyStretch: 0b,
+         lengthScale: 2.0f,
+         materials: {
+          payload: [
+           {
+            blendMode: {
+             blendFunc: "ADD",
+             dstAlphaFactor: "ZERO",
+             dstColorFactor: "ONE",
+             enableBlend: 1b,
+             srcAlphaFactor: "ONE",
+             srcColorFactor: "SRC_ALPHA"
+            },
+            cull: 1b,
+            depthMask: 0b,
+            depthTest: 1b,
+            material: {
+             data: {
+              discardThreshold: 0.1f,
+              hdr: {
+               color: [
+                0.0f,
+                0.0f,
+                0.0f,
+                1.0f
+               ]
+              },
+              hdrMode: "ADDITIVE",
+              litParticles: {
+               _enable: 0b
+              },
+              pixelArt: {
+               _enable: 0b
+              },
+              softParticles: {
+               _enable: 0b
+              },
+              texture: "faetouched:textures/particle/sheerie_glow.png"
+             },
+             type: "texture"
+            },
+            renderStateSource: "CUSTOM"
+           }
+          ],
+          uid: 1
+         },
+         maxParticleSize: 0.5f,
+         modelPivot: [
+          0.0f,
+          0.0f,
+          0.0f
+         ],
+         normalizeModelPivot: 0b,
+         orderInLayer: 0,
+         pivot: [
+          0.0f,
+          0.0f,
+          0.0f
+         ],
+         portal: {
+          _enable: 0b
+         },
+         renderMode: "Billboard",
+         rotateWithStretchDirection: 1b,
+         shade: 1b,
+         sortByDistance: 0b,
+         sortingFudge: 0.0f,
+         sortingLayer: 0,
+         tangent: 0b,
+         useBlockUV: 1b,
+         useGPUInstance: 0b,
+         velocityScale: 0.0f,
+         vertexSortingMode: "NONE"
+        },
+        ringBufferLoopRange: {
+         a: 0.0f,
+         b: 1.0f
+        },
+        ringBufferMode: "Disabled",
+        rotationBySpeed: {
+         _enable: 0b,
+         mode: "AngularVelocity",
+         pitch: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         roll: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         speedRange: {
+          a: 0.0f,
+          b: 1.0f
+         },
+         yaw: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         }
+        },
+        rotationOverLifetime: {
+         _enable: 0b,
+         customSpace: "",
+         mode: "AngularVelocity",
+         pitch: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         roll: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         space: "Local",
+         yaw: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         }
+        },
+        scalingMode: "Hierarchy",
+        shape: {
+         _enable: 1b,
+         alignToDirection: 0b,
+         groundSnap: {
+          _enable: 0b
+         },
+         position: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         randomDirectionAmount: 0.0f,
+         randomPositionAmount: 0.0f,
+         rotation: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         scale: [
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          }
+         ],
+         shape: {
+          data: {
+           arc: 360.0f,
+           radius: 0.01f,
+           radiusThickness: 1.0f,
+           shapeArc: {
+            arcMode: "Random",
+            arcSpeed: {
+             data: {
+              number: 1.0f
+             },
+             type: "constant"
+            },
+            arcSpread: 0.0f
+           }
+          },
+          type: "sphere"
+         },
+         sphericalDirectionAmount: 0.0f,
+         texture: {
+          _enable: 0b,
+          alphaAffectsParticles: 1b,
+          bilinear: 1b,
+          clipChannel: "Alpha",
+          clipThreshold: 0.0f,
+          colorAffectsParticles: 1b,
+          texture: "_NULL_",
+          uvChannel: 0
+         }
+        },
+        simulationSpace: "Local",
+        simulationSpeed: 1.0f,
+        sizeBySpeed: {
+         _enable: 0b
+        },
+        sizeOverLifetime: {
+         _enable: 1b,
+         size: [
+          {
+           data: {
+            curves: [
+             [
+              0.0f,
+              0.25f,
+              0.12f,
+              0.8f,
+              0.25f,
+              1.0f,
+              0.4f,
+              1.0f
+             ],
+             [
+              0.4f,
+              1.0f,
+              0.6f,
+              1.0f,
+              0.8f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            ],
+            lockControlPoint: 1b,
+            lower: 0.0f,
+            max: 1.0f,
+            min: 0.0f,
+            postWrap: "Clamp",
+            preWrap: "Clamp",
+            upper: 1.0f,
+            xAxis: "",
+            yAxis: ""
+           },
+           type: "curve"
+          },
+          {
+           data: {
+            curves: [
+             [
+              0.0f,
+              0.25f,
+              0.12f,
+              0.8f,
+              0.25f,
+              1.0f,
+              0.4f,
+              1.0f
+             ],
+             [
+              0.4f,
+              1.0f,
+              0.6f,
+              1.0f,
+              0.8f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            ],
+            lockControlPoint: 1b,
+            lower: 0.0f,
+            max: 1.0f,
+            min: 0.0f,
+            postWrap: "Clamp",
+            preWrap: "Clamp",
+            upper: 1.0f,
+            xAxis: "",
+            yAxis: ""
+           },
+           type: "curve"
+          },
+          {
+           data: {
+            curves: [
+             [
+              0.0f,
+              0.25f,
+              0.12f,
+              0.8f,
+              0.25f,
+              1.0f,
+              0.4f,
+              1.0f
+             ],
+             [
+              0.4f,
+              1.0f,
+              0.6f,
+              1.0f,
+              0.8f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            ],
+            lockControlPoint: 1b,
+            lower: 0.0f,
+            max: 1.0f,
+            min: 0.0f,
+            postWrap: "Clamp",
+            preWrap: "Clamp",
+            upper: 1.0f,
+            xAxis: "",
+            yAxis: ""
+           },
+           type: "curve"
+          }
+         ]
+        },
+        startColor: {
+         data: {
+          number: 872415231
+         },
+         type: "color"
+        },
+        startDelay: {
+         data: {
+          number: 0
+         },
+         type: "constant"
+        },
+        startLifetime: {
+         data: {
+          number: 12
+         },
+         type: "constant"
+        },
+        startRotation: [
+         {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         }
+        ],
+        startSize: [
+         {
+          data: {
+           a: 1.15f,
+           b: 1.35f
+          },
+          type: "random_constant"
+         },
+         {
+          data: {
+           a: 1.15f,
+           b: 1.35f
+          },
+          type: "random_constant"
+         },
+         {
+          data: {
+           a: 1.15f,
+           b: 1.35f
+          },
+          type: "random_constant"
+         }
+        ],
+        startSpeed: {
+         data: {
+          number: 0.0f
+         },
+         type: "constant"
+        },
+        stopAction: "None",
+        subEmitters: {
+         _enable: 0b
+        },
+        trails: {
+         _enable: 0b,
+         araConfig: {
+          additionalGPUDataSetting: {
+           _enable: 0b
+          },
+          alignment: "View",
+          colorOverLength: {
+           data: {
+            number: -1
+           },
+           type: "color"
+          },
+          colorOverSegmentTime: {
+           data: {
+            number: -1
+           },
+           type: "color"
+          },
+          colorOverTime: {
+           data: {
+            number: -1
+           },
+           type: "color"
+          },
+          cornerRoundness: 5,
+          customSpace: "",
+          duration: 100,
+          emit: 1b,
+          highQualityCorners: 0b,
+          initialColor: -1,
+          initialThickness: 1.0f,
+          initialVelocity: [
+           0.0f,
+           0.0f,
+           0.0f
+          ],
+          lengthFade: 0.0f,
+          looping: 1b,
+          maxLength: 0.0f,
+          minDistance: 0.05f,
+          physicsSetting: {
+           _enable: 0b
+          },
+          renderer: {
+           compositeMode: "INHERIT",
+           cull: {
+            _enable: 0b
+           },
+           customMask: {
+            _enable: 0b
+           },
+           layer: "Translucent",
+           materials: {
+            payload: [
+             {
+              blendMode: {
+               blendFunc: "ADD",
+               dstAlphaFactor: "ZERO",
+               dstColorFactor: "ONE_MINUS_SRC_ALPHA",
+               enableBlend: 1b,
+               srcAlphaFactor: "ONE",
+               srcColorFactor: "SRC_ALPHA"
+              },
+              cull: 1b,
+              depthMask: 0b,
+              depthTest: 1b,
+              material: {
+               data: {
+                discardThreshold: 0.1f,
+                hdr: {
+                 color: [
+                  0.0f,
+                  0.0f,
+                  0.0f,
+                  1.0f
+                 ]
+                },
+                hdrMode: "ADDITIVE",
+                litParticles: {
+                 _enable: 0b
+                },
+                pixelArt: {
+                 _enable: 0b
+                },
+                softParticles: {
+                 _enable: 0b
+                },
+                texture: "photon:textures/particle/circle.png"
+               },
+               type: "texture"
+              },
+              renderStateSource: "MATERIAL"
+             }
+            ],
+            uid: 1
+           },
+           orderInLayer: 0,
+           portal: {
+            _enable: 0b
+           },
+           sortByDistance: 0b,
+           sortingFudge: 0.0f,
+           sortingLayer: 0,
+           useGPUInstance: 0b,
+           vertexSortingMode: "NONE"
+          },
+          sampleRate: 60.0f,
+          samplingMode: "Tick",
+          section: {
+           _enable: 0b
+          },
+          smoothingDistance: 0.05f,
+          smoothness: 1,
+          sorting: "OlderOnTop",
+          space: "World",
+          squashTextureInTurns: 0b,
+          textureMode: "Stretch",
+          thickness: 0.5f,
+          thicknessOverLength: {
+           data: {
+            number: 1.0f
+           },
+           type: "constant"
+          },
+          thicknessOverSegmentTime: {
+           data: {
+            number: 1.0f
+           },
+           type: "constant"
+          },
+          thicknessOverTime: {
+           data: {
+            number: 1.0f
+           },
+           type: "constant"
+          },
+          tileAnchor: 1.0f,
+          time: 1.0f,
+          timeInterval: 0.05f,
+          uvFactor: 1.0f,
+          uvWidthFactor: 1.0f
+         },
+         attachRibbonsToTransform: 0b,
+         colorOverLifetime: {
+          data: {
+           gradientColor: {
+            a: [
+             0.0f,
+             1.0f,
+             1.0f,
+             1.0f
+            ],
+            rgb: [
+             0.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f
+            ]
+           }
+          },
+          type: "gradient"
+         },
+         config: {
+          additionalGPUDataSetting: {
+           _enable: 0b
+          },
+          colorOverTrail: {
+           data: {
+            gradientColor: {
+             a: [
+              0.0f,
+              1.0f,
+              1.0f,
+              1.0f
+             ],
+             rgb: [
+              0.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            }
+           },
+           type: "gradient"
+          },
+          duration: 100,
+          lengthFade: 0.0f,
+          lifetimeMode: "Window",
+          lights: {
+           _enable: 1b,
+           blockLight: {
+            data: {
+             number: 15
+            },
+            type: "constant"
+           },
+           skyLight: {
+            data: {
+             number: 15
+            },
+            type: "constant"
+           }
+          },
+          looping: 1b,
+          maxLength: 0.0f,
+          minVertexDistance: 0.05f,
+          renderer: {
+           compositeMode: "INHERIT",
+           cull: {
+            _enable: 0b
+           },
+           customMask: {
+            _enable: 0b
+           },
+           layer: "Translucent",
+           materials: {
+            payload: [
+             {
+              blendMode: {
+               blendFunc: "ADD",
+               dstAlphaFactor: "ZERO",
+               dstColorFactor: "ONE_MINUS_SRC_ALPHA",
+               enableBlend: 1b,
+               srcAlphaFactor: "ONE",
+               srcColorFactor: "SRC_ALPHA"
+              },
+              cull: 1b,
+              depthMask: 0b,
+              depthTest: 1b,
+              material: {
+               data: {
+                discardThreshold: 0.1f,
+                hdr: {
+                 color: [
+                  0.0f,
+                  0.0f,
+                  0.0f,
+                  1.0f
+                 ]
+                },
+                hdrMode: "ADDITIVE",
+                litParticles: {
+                 _enable: 0b
+                },
+                pixelArt: {
+                 _enable: 0b
+                },
+                softParticles: {
+                 _enable: 0b
+                },
+                texture: "photon:textures/particle/circle.png"
+               },
+               type: "texture"
+              },
+              renderStateSource: "MATERIAL"
+             }
+            ],
+            uid: 1
+           },
+           orderInLayer: 0,
+           portal: {
+            _enable: 0b
+           },
+           sortByDistance: 0b,
+           sortingFudge: 0.0f,
+           sortingLayer: 0,
+           useGPUInstance: 0b,
+           vertexSortingMode: "NONE"
+          },
+          sampleRate: 60.0f,
+          samplingMode: "Tick",
+          smoothInterpolation: 0b,
+          squashTextureInTurns: 0b,
+          startDelay: 0,
+          time: 20,
+          uvAnimation: {
+           _enable: 0b,
+           animation: "WholeSheet",
+           applyToUV0: 1b,
+           applyToUV1: 1b,
+           applyToUV2: 1b,
+           applyToUV3: 1b,
+           cycle: 1.0f,
+           fps: 20.0f,
+           frameOverTime: {
+            data: {
+             number: 0
+            },
+            type: "constant"
+           },
+           legacyChannels: 0b,
+           mode: "Grid",
+           rowIndex: 0,
+           rowMode: "Random",
+           speedRange: {
+            a: 0.0f,
+            b: 1.0f
+           },
+           startFrame: {
+            data: {
+             number: 0
+            },
+            type: "constant"
+           },
+           tiles: [I; 1, 1],
+           timeMode: "Lifetime"
+          },
+          uvMode: "Stretch",
+          widthOverTrail: {
+           data: {
+            number: 0.5f
+           },
+           type: "constant"
+          }
+         },
+         dieWithParticles: 0b,
+         inheritParticleColor: 1b,
+         lifetime: {
+          data: {
+           number: 1.0f
+          },
+          type: "constant"
+         },
+         lifetimeMode: "Window",
+         mode: "Particles",
+         ratio: 1.0f,
+         ribbonCount: 1,
+         sizeAffectsLifetime: 0b,
+         sizeAffectsWidth: 1b,
+         trailType: "TRAIL",
+         worldSpace: 0b
+        },
+        triggers: {
+         _enable: 0b
+        },
+        uvAnimation: {
+         _enable: 0b,
+         animation: "WholeSheet",
+         applyToUV0: 1b,
+         applyToUV1: 1b,
+         applyToUV2: 1b,
+         applyToUV3: 1b,
+         cycle: 1.0f,
+         fps: 20.0f,
+         frameOverTime: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         legacyChannels: 0b,
+         mode: "Grid",
+         rowIndex: 0,
+         rowMode: "Random",
+         speedRange: {
+          a: 0.0f,
+          b: 1.0f
+         },
+         startFrame: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         tiles: [I; 1, 1],
+         timeMode: "Lifetime"
+        },
+        velocityOverLifetime: {
+         _enable: 0b
+        }
+       },
+       name: "Halo",
+       transform: {
+        _childrenId: [],
+        _parentId: "2ac0a528-deca-45f1-bd1f-8c043b0f8f7d",
+        id: "ab8f08ab-112a-4ee0-9d9b-e0b13d4849e2",
+        localPosition: [
+         0.0f,
+         0.0f,
+         0.0f
+        ],
+        localRotation: [
+         0.0f,
+         0.0f,
+         0.0f,
+         1.0f
+        ],
+        localScale: [
+         1.0f,
+         1.0f,
+         1.0f
+        ]
+       },
+       version: 2
+      },
+      type: "particle_emitter"
+     },
+     {
+      data: {
+       config: {
+        additionalGPUDataSetting: {
+         _enable: 0b
+        },
+        autoPrewarm: 0b,
+        autoRandomSeed: 1b,
+        colorBySpeed: {
+         _enable: 0b
+        },
+        colorOverLifetime: {
+         _enable: 1b,
+         color: {
+          data: {
+           fade: 0.0f,
+           glow: 1.0f,
+           of: "gem",
+           white: 0.15f
+          },
+          type: "spell_colour"
+         }
+        },
+        customEmitterVelocity: [
+         0.0f,
+         0.0f,
+         0.0f
+        ],
+        customSpace: "",
+        delayMode: "Emitter",
+        duration: 100,
+        emission: {
+         _enable: 1b,
+         bursts: {
+          payload: [],
+          uid: 0
+         },
+         distanceMode: "Density",
+         distanceRate: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         emissionMode: "Exacting",
+         emissionRate: {
+          data: {
+           number: 0.9f
+          },
+          type: "constant"
+         }
+        },
+        emitterVelocityMode: "Transform",
+        externalForces: {
+         _enable: 0b
+        },
+        forceOverLifetime: {
+         _enable: 0b,
+         customSpace: "",
+         force: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         mode: "Acceleration",
+         randomized: 0b,
+         simulationSpace: "Local"
+        },
+        gravityMode: "Unity",
+        gravityModifier: {
+         data: {
+          number: 0
+         },
+         type: "constant"
+        },
+        inheritVelocity: {
+         _enable: 0b
+        },
+        lifetimeByEmitterSpeed: {
+         _enable: 0b
+        },
+        lifetimeMode: "Once",
+        lightEmission: {
+         _enable: 0b
+        },
+        lights: {
+         _enable: 1b,
+         blockLight: {
+          data: {
+           number: 15
+          },
+          type: "constant"
+         },
+         skyLight: {
+          data: {
+           number: 15
+          },
+          type: "constant"
+         }
+        },
+        limitVelocity: {
+         _enable: 0b
+        },
+        looping: 1b,
+        maxParticles: 2000,
+        noise: {
+         _enable: 0b,
+         damping: 1b,
+         frequency: 0.5f,
+         legacy: 0b,
+         octaveMultiplier: 0.5f,
+         octaveScale: 2.0f,
+         octaves: 1,
+         position: [
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          }
+         ],
+         quality: "Noise3D",
+         remap: {
+          _enable: 0b
+         },
+         rotation: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         scrollSpeed: {
+          data: {
+           number: 0.0f
+          },
+          type: "constant"
+         },
+         size: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         strength: [
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          }
+         ]
+        },
+        parallelUpdate: 0b,
+        physics: {
+         _enable: 0b
+        },
+        playOnAwake: 1b,
+        prewarm: 0,
+        randomSeed: 0L,
+        renderer: {
+         cameraVelocityScale: 0.0f,
+         compositeMode: "INHERIT",
+         cull: {
+          _enable: 0b
+         },
+         customMask: {
+          _enable: 0b
+         },
+         facingDirection: {
+          customDirection: [
+           0.0f,
+           1.0f,
+           0.0f
+          ],
+          minSpeedThreshold: 0.01f,
+          mode: "DERIVE_FROM_VELOCITY"
+         },
+         facingMode: "DEFAULT",
+         freeformStretching: 0b,
+         layer: "Translucent",
+         legacyStretch: 0b,
+         lengthScale: 2.0f,
+         materials: {
+          payload: [
+           {
+            blendMode: {
+             blendFunc: "ADD",
+             dstAlphaFactor: "ZERO",
+             dstColorFactor: "ONE",
+             enableBlend: 1b,
+             srcAlphaFactor: "ONE",
+             srcColorFactor: "SRC_ALPHA"
+            },
+            cull: 1b,
+            depthMask: 0b,
+            depthTest: 1b,
+            material: {
+             data: {
+              discardThreshold: 0.1f,
+              hdr: {
+               color: [
+                0.0f,
+                0.0f,
+                0.0f,
+                1.0f
+               ]
+              },
+              hdrMode: "ADDITIVE",
+              litParticles: {
+               _enable: 0b
+              },
+              pixelArt: {
+               _enable: 0b
+              },
+              softParticles: {
+               _enable: 0b
+              },
+              texture: "faetouched:textures/particle/sheerie_mist.png"
+             },
+             type: "texture"
+            },
+            renderStateSource: "CUSTOM"
+           }
+          ],
+          uid: 1
+         },
+         maxParticleSize: 0.5f,
+         modelPivot: [
+          0.0f,
+          0.0f,
+          0.0f
+         ],
+         normalizeModelPivot: 0b,
+         orderInLayer: 0,
+         pivot: [
+          0.0f,
+          0.0f,
+          0.0f
+         ],
+         portal: {
+          _enable: 0b
+         },
+         renderMode: "Billboard",
+         rotateWithStretchDirection: 1b,
+         shade: 1b,
+         sortByDistance: 0b,
+         sortingFudge: 0.0f,
+         sortingLayer: 0,
+         tangent: 0b,
+         useBlockUV: 1b,
+         useGPUInstance: 0b,
+         velocityScale: 0.0f,
+         vertexSortingMode: "NONE"
+        },
+        ringBufferLoopRange: {
+         a: 0.0f,
+         b: 1.0f
+        },
+        ringBufferMode: "Disabled",
+        rotationBySpeed: {
+         _enable: 0b,
+         mode: "AngularVelocity",
+         pitch: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         roll: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         speedRange: {
+          a: 0.0f,
+          b: 1.0f
+         },
+         yaw: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         }
+        },
+        rotationOverLifetime: {
+         _enable: 0b,
+         customSpace: "",
+         mode: "AngularVelocity",
+         pitch: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         roll: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         space: "Local",
+         yaw: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         }
+        },
+        scalingMode: "Hierarchy",
+        shape: {
+         _enable: 1b,
+         alignToDirection: 0b,
+         groundSnap: {
+          _enable: 0b
+         },
+         position: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         randomDirectionAmount: 0.0f,
+         randomPositionAmount: 0.0f,
+         rotation: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         scale: [
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          }
+         ],
+         shape: {
+          data: {
+           arc: 360.0f,
+           radius: 0.12f,
+           radiusThickness: 1.0f,
+           shapeArc: {
+            arcMode: "Random",
+            arcSpeed: {
+             data: {
+              number: 1.0f
+             },
+             type: "constant"
+            },
+            arcSpread: 0.0f
+           }
+          },
+          type: "sphere"
+         },
+         sphericalDirectionAmount: 0.0f,
+         texture: {
+          _enable: 0b,
+          alphaAffectsParticles: 1b,
+          bilinear: 1b,
+          clipChannel: "Alpha",
+          clipThreshold: 0.0f,
+          colorAffectsParticles: 1b,
+          texture: "_NULL_",
+          uvChannel: 0
+         }
+        },
+        simulationSpace: "Local",
+        simulationSpeed: 1.0f,
+        sizeBySpeed: {
+         _enable: 0b
+        },
+        sizeOverLifetime: {
+         _enable: 1b,
+         size: [
+          {
+           data: {
+            curves: [
+             [
+              0.0f,
+              0.25f,
+              0.12f,
+              0.8f,
+              0.25f,
+              1.0f,
+              0.4f,
+              1.0f
+             ],
+             [
+              0.4f,
+              1.0f,
+              0.6f,
+              1.0f,
+              0.8f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            ],
+            lockControlPoint: 1b,
+            lower: 0.0f,
+            max: 1.0f,
+            min: 0.0f,
+            postWrap: "Clamp",
+            preWrap: "Clamp",
+            upper: 1.0f,
+            xAxis: "",
+            yAxis: ""
+           },
+           type: "curve"
+          },
+          {
+           data: {
+            curves: [
+             [
+              0.0f,
+              0.25f,
+              0.12f,
+              0.8f,
+              0.25f,
+              1.0f,
+              0.4f,
+              1.0f
+             ],
+             [
+              0.4f,
+              1.0f,
+              0.6f,
+              1.0f,
+              0.8f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            ],
+            lockControlPoint: 1b,
+            lower: 0.0f,
+            max: 1.0f,
+            min: 0.0f,
+            postWrap: "Clamp",
+            preWrap: "Clamp",
+            upper: 1.0f,
+            xAxis: "",
+            yAxis: ""
+           },
+           type: "curve"
+          },
+          {
+           data: {
+            curves: [
+             [
+              0.0f,
+              0.25f,
+              0.12f,
+              0.8f,
+              0.25f,
+              1.0f,
+              0.4f,
+              1.0f
+             ],
+             [
+              0.4f,
+              1.0f,
+              0.6f,
+              1.0f,
+              0.8f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            ],
+            lockControlPoint: 1b,
+            lower: 0.0f,
+            max: 1.0f,
+            min: 0.0f,
+            postWrap: "Clamp",
+            preWrap: "Clamp",
+            upper: 1.0f,
+            xAxis: "",
+            yAxis: ""
+           },
+           type: "curve"
+          }
+         ]
+        },
+        startColor: {
+         data: {
+          number: 1811939327
+         },
+         type: "color"
+        },
+        startDelay: {
+         data: {
+          number: 0
+         },
+         type: "constant"
+        },
+        startLifetime: {
+         data: {
+          number: 16
+         },
+         type: "constant"
+        },
+        startRotation: [
+         {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         {
+          data: {
+           a: 0,
+           b: 360
+          },
+          type: "random_constant"
+         }
+        ],
+        startSize: [
+         {
+          data: {
+           a: 0.45f,
+           b: 0.75f
+          },
+          type: "random_constant"
+         },
+         {
+          data: {
+           a: 0.45f,
+           b: 0.75f
+          },
+          type: "random_constant"
+         },
+         {
+          data: {
+           a: 0.45f,
+           b: 0.75f
+          },
+          type: "random_constant"
+         }
+        ],
+        startSpeed: {
+         data: {
+          number: 0.25f
+         },
+         type: "constant"
+        },
+        stopAction: "None",
+        subEmitters: {
+         _enable: 0b
+        },
+        trails: {
+         _enable: 0b,
+         araConfig: {
+          additionalGPUDataSetting: {
+           _enable: 0b
+          },
+          alignment: "View",
+          colorOverLength: {
+           data: {
+            number: -1
+           },
+           type: "color"
+          },
+          colorOverSegmentTime: {
+           data: {
+            number: -1
+           },
+           type: "color"
+          },
+          colorOverTime: {
+           data: {
+            number: -1
+           },
+           type: "color"
+          },
+          cornerRoundness: 5,
+          customSpace: "",
+          duration: 100,
+          emit: 1b,
+          highQualityCorners: 0b,
+          initialColor: -1,
+          initialThickness: 1.0f,
+          initialVelocity: [
+           0.0f,
+           0.0f,
+           0.0f
+          ],
+          lengthFade: 0.0f,
+          looping: 1b,
+          maxLength: 0.0f,
+          minDistance: 0.05f,
+          physicsSetting: {
+           _enable: 0b
+          },
+          renderer: {
+           compositeMode: "INHERIT",
+           cull: {
+            _enable: 0b
+           },
+           customMask: {
+            _enable: 0b
+           },
+           layer: "Translucent",
+           materials: {
+            payload: [
+             {
+              blendMode: {
+               blendFunc: "ADD",
+               dstAlphaFactor: "ZERO",
+               dstColorFactor: "ONE_MINUS_SRC_ALPHA",
+               enableBlend: 1b,
+               srcAlphaFactor: "ONE",
+               srcColorFactor: "SRC_ALPHA"
+              },
+              cull: 1b,
+              depthMask: 0b,
+              depthTest: 1b,
+              material: {
+               data: {
+                discardThreshold: 0.1f,
+                hdr: {
+                 color: [
+                  0.0f,
+                  0.0f,
+                  0.0f,
+                  1.0f
+                 ]
+                },
+                hdrMode: "ADDITIVE",
+                litParticles: {
+                 _enable: 0b
+                },
+                pixelArt: {
+                 _enable: 0b
+                },
+                softParticles: {
+                 _enable: 0b
+                },
+                texture: "photon:textures/particle/circle.png"
+               },
+               type: "texture"
+              },
+              renderStateSource: "MATERIAL"
+             }
+            ],
+            uid: 1
+           },
+           orderInLayer: 0,
+           portal: {
+            _enable: 0b
+           },
+           sortByDistance: 0b,
+           sortingFudge: 0.0f,
+           sortingLayer: 0,
+           useGPUInstance: 0b,
+           vertexSortingMode: "NONE"
+          },
+          sampleRate: 60.0f,
+          samplingMode: "Tick",
+          section: {
+           _enable: 0b
+          },
+          smoothingDistance: 0.05f,
+          smoothness: 1,
+          sorting: "OlderOnTop",
+          space: "World",
+          squashTextureInTurns: 0b,
+          textureMode: "Stretch",
+          thickness: 0.5f,
+          thicknessOverLength: {
+           data: {
+            number: 1.0f
+           },
+           type: "constant"
+          },
+          thicknessOverSegmentTime: {
+           data: {
+            number: 1.0f
+           },
+           type: "constant"
+          },
+          thicknessOverTime: {
+           data: {
+            number: 1.0f
+           },
+           type: "constant"
+          },
+          tileAnchor: 1.0f,
+          time: 1.0f,
+          timeInterval: 0.05f,
+          uvFactor: 1.0f,
+          uvWidthFactor: 1.0f
+         },
+         attachRibbonsToTransform: 0b,
+         colorOverLifetime: {
+          data: {
+           gradientColor: {
+            a: [
+             0.0f,
+             1.0f,
+             1.0f,
+             1.0f
+            ],
+            rgb: [
+             0.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f
+            ]
+           }
+          },
+          type: "gradient"
+         },
+         config: {
+          additionalGPUDataSetting: {
+           _enable: 0b
+          },
+          colorOverTrail: {
+           data: {
+            gradientColor: {
+             a: [
+              0.0f,
+              1.0f,
+              1.0f,
+              1.0f
+             ],
+             rgb: [
+              0.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            }
+           },
+           type: "gradient"
+          },
+          duration: 100,
+          lengthFade: 0.0f,
+          lifetimeMode: "Window",
+          lights: {
+           _enable: 1b,
+           blockLight: {
+            data: {
+             number: 15
+            },
+            type: "constant"
+           },
+           skyLight: {
+            data: {
+             number: 15
+            },
+            type: "constant"
+           }
+          },
+          looping: 1b,
+          maxLength: 0.0f,
+          minVertexDistance: 0.05f,
+          renderer: {
+           compositeMode: "INHERIT",
+           cull: {
+            _enable: 0b
+           },
+           customMask: {
+            _enable: 0b
+           },
+           layer: "Translucent",
+           materials: {
+            payload: [
+             {
+              blendMode: {
+               blendFunc: "ADD",
+               dstAlphaFactor: "ZERO",
+               dstColorFactor: "ONE_MINUS_SRC_ALPHA",
+               enableBlend: 1b,
+               srcAlphaFactor: "ONE",
+               srcColorFactor: "SRC_ALPHA"
+              },
+              cull: 1b,
+              depthMask: 0b,
+              depthTest: 1b,
+              material: {
+               data: {
+                discardThreshold: 0.1f,
+                hdr: {
+                 color: [
+                  0.0f,
+                  0.0f,
+                  0.0f,
+                  1.0f
+                 ]
+                },
+                hdrMode: "ADDITIVE",
+                litParticles: {
+                 _enable: 0b
+                },
+                pixelArt: {
+                 _enable: 0b
+                },
+                softParticles: {
+                 _enable: 0b
+                },
+                texture: "photon:textures/particle/circle.png"
+               },
+               type: "texture"
+              },
+              renderStateSource: "MATERIAL"
+             }
+            ],
+            uid: 1
+           },
+           orderInLayer: 0,
+           portal: {
+            _enable: 0b
+           },
+           sortByDistance: 0b,
+           sortingFudge: 0.0f,
+           sortingLayer: 0,
+           useGPUInstance: 0b,
+           vertexSortingMode: "NONE"
+          },
+          sampleRate: 60.0f,
+          samplingMode: "Tick",
+          smoothInterpolation: 0b,
+          squashTextureInTurns: 0b,
+          startDelay: 0,
+          time: 20,
+          uvAnimation: {
+           _enable: 0b,
+           animation: "WholeSheet",
+           applyToUV0: 1b,
+           applyToUV1: 1b,
+           applyToUV2: 1b,
+           applyToUV3: 1b,
+           cycle: 1.0f,
+           fps: 20.0f,
+           frameOverTime: {
+            data: {
+             number: 0
+            },
+            type: "constant"
+           },
+           legacyChannels: 0b,
+           mode: "Grid",
+           rowIndex: 0,
+           rowMode: "Random",
+           speedRange: {
+            a: 0.0f,
+            b: 1.0f
+           },
+           startFrame: {
+            data: {
+             number: 0
+            },
+            type: "constant"
+           },
+           tiles: [I; 1, 1],
+           timeMode: "Lifetime"
+          },
+          uvMode: "Stretch",
+          widthOverTrail: {
+           data: {
+            number: 0.5f
+           },
+           type: "constant"
+          }
+         },
+         dieWithParticles: 0b,
+         inheritParticleColor: 1b,
+         lifetime: {
+          data: {
+           number: 1.0f
+          },
+          type: "constant"
+         },
+         lifetimeMode: "Window",
+         mode: "Particles",
+         ratio: 1.0f,
+         ribbonCount: 1,
+         sizeAffectsLifetime: 0b,
+         sizeAffectsWidth: 1b,
+         trailType: "TRAIL",
+         worldSpace: 0b
+        },
+        triggers: {
+         _enable: 0b
+        },
+        uvAnimation: {
+         _enable: 0b,
+         animation: "WholeSheet",
+         applyToUV0: 1b,
+         applyToUV1: 1b,
+         applyToUV2: 1b,
+         applyToUV3: 1b,
+         cycle: 1.0f,
+         fps: 20.0f,
+         frameOverTime: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         legacyChannels: 0b,
+         mode: "Grid",
+         rowIndex: 0,
+         rowMode: "Random",
+         speedRange: {
+          a: 0.0f,
+          b: 1.0f
+         },
+         startFrame: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         tiles: [I; 1, 1],
+         timeMode: "Lifetime"
+        },
+        velocityOverLifetime: {
+         _enable: 0b
+        }
+       },
+       name: "Mist",
+       transform: {
+        _childrenId: [],
+        _parentId: "2ac0a528-deca-45f1-bd1f-8c043b0f8f7d",
+        id: "bdbbc133-3a22-40a0-bc65-2600ed872fee",
+        localPosition: [
+         0.0f,
+         0.0f,
+         0.0f
+        ],
+        localRotation: [
+         0.0f,
+         0.0f,
+         0.0f,
+         1.0f
+        ],
+        localScale: [
+         1.0f,
+         1.0f,
+         1.0f
+        ]
+       },
+       version: 2
+      },
+      type: "particle_emitter"
+     },
+     {
+      data: {
+       config: {
+        additionalGPUDataSetting: {
+         _enable: 0b
+        },
+        autoPrewarm: 0b,
+        autoRandomSeed: 1b,
+        colorBySpeed: {
+         _enable: 0b
+        },
+        colorOverLifetime: {
+         _enable: 1b,
+         color: {
+          data: {
+           fade: 0.0f,
+           glow: 1.0f,
+           of: "wood",
+           white: 0.2f
+          },
+          type: "spell_colour"
+         }
+        },
+        customEmitterVelocity: [
+         0.0f,
+         0.0f,
+         0.0f
+        ],
+        customSpace: "",
+        delayMode: "Emitter",
+        duration: 100,
+        emission: {
+         _enable: 1b,
+         bursts: {
+          payload: [],
+          uid: 0
+         },
+         distanceMode: "Density",
+         distanceRate: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         emissionMode: "Exacting",
+         emissionRate: {
+          data: {
+           number: 0.6f
+          },
+          type: "constant"
+         }
+        },
+        emitterVelocityMode: "Transform",
+        externalForces: {
+         _enable: 0b
+        },
+        forceOverLifetime: {
+         _enable: 0b,
+         customSpace: "",
+         force: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         mode: "Acceleration",
+         randomized: 0b,
+         simulationSpace: "Local"
+        },
+        gravityMode: "Unity",
+        gravityModifier: {
+         data: {
+          number: 0
+         },
+         type: "constant"
+        },
+        inheritVelocity: {
+         _enable: 0b
+        },
+        lifetimeByEmitterSpeed: {
+         _enable: 0b
+        },
+        lifetimeMode: "Once",
+        lightEmission: {
+         _enable: 0b
+        },
+        lights: {
+         _enable: 1b,
+         blockLight: {
+          data: {
+           number: 15
+          },
+          type: "constant"
+         },
+         skyLight: {
+          data: {
+           number: 15
+          },
+          type: "constant"
+         }
+        },
+        limitVelocity: {
+         _enable: 0b
+        },
+        looping: 1b,
+        maxParticles: 2000,
+        noise: {
+         _enable: 0b,
+         damping: 1b,
+         frequency: 0.5f,
+         legacy: 0b,
+         octaveMultiplier: 0.5f,
+         octaveScale: 2.0f,
+         octaves: 1,
+         position: [
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          }
+         ],
+         quality: "Noise3D",
+         remap: {
+          _enable: 0b
+         },
+         rotation: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         scrollSpeed: {
+          data: {
+           number: 0.0f
+          },
+          type: "constant"
+         },
+         size: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         strength: [
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          }
+         ]
+        },
+        parallelUpdate: 0b,
+        physics: {
+         _enable: 0b
+        },
+        playOnAwake: 1b,
+        prewarm: 0,
+        randomSeed: 0L,
+        renderer: {
+         cameraVelocityScale: 0.0f,
+         compositeMode: "INHERIT",
+         cull: {
+          _enable: 0b
+         },
+         customMask: {
+          _enable: 0b
+         },
+         facingDirection: {
+          customDirection: [
+           0.0f,
+           1.0f,
+           0.0f
+          ],
+          minSpeedThreshold: 0.01f,
+          mode: "DERIVE_FROM_VELOCITY"
+         },
+         facingMode: "DEFAULT",
+         freeformStretching: 0b,
+         layer: "Translucent",
+         legacyStretch: 0b,
+         lengthScale: 2.0f,
+         materials: {
+          payload: [
+           {
+            blendMode: {
+             blendFunc: "ADD",
+             dstAlphaFactor: "ZERO",
+             dstColorFactor: "ONE",
+             enableBlend: 1b,
+             srcAlphaFactor: "ONE",
+             srcColorFactor: "SRC_ALPHA"
+            },
+            cull: 1b,
+            depthMask: 0b,
+            depthTest: 1b,
+            material: {
+             data: {
+              discardThreshold: 0.1f,
+              hdr: {
+               color: [
+                0.0f,
+                0.0f,
+                0.0f,
+                1.0f
+               ]
+              },
+              hdrMode: "ADDITIVE",
+              litParticles: {
+               _enable: 0b
+              },
+              pixelArt: {
+               _enable: 0b
+              },
+              softParticles: {
+               _enable: 0b
+              },
+              texture: "faetouched:textures/particle/sheerie_glow.png"
+             },
+             type: "texture"
+            },
+            renderStateSource: "CUSTOM"
+           }
+          ],
+          uid: 1
+         },
+         maxParticleSize: 0.5f,
+         modelPivot: [
+          0.0f,
+          0.0f,
+          0.0f
+         ],
+         normalizeModelPivot: 0b,
+         orderInLayer: 0,
+         pivot: [
+          0.0f,
+          0.0f,
+          0.0f
+         ],
+         portal: {
+          _enable: 0b
+         },
+         renderMode: "Billboard",
+         rotateWithStretchDirection: 1b,
+         shade: 1b,
+         sortByDistance: 0b,
+         sortingFudge: 0.0f,
+         sortingLayer: 0,
+         tangent: 0b,
+         useBlockUV: 1b,
+         useGPUInstance: 0b,
+         velocityScale: 0.0f,
+         vertexSortingMode: "NONE"
+        },
+        ringBufferLoopRange: {
+         a: 0.0f,
+         b: 1.0f
+        },
+        ringBufferMode: "Disabled",
+        rotationBySpeed: {
+         _enable: 0b,
+         mode: "AngularVelocity",
+         pitch: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         roll: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         speedRange: {
+          a: 0.0f,
+          b: 1.0f
+         },
+         yaw: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         }
+        },
+        rotationOverLifetime: {
+         _enable: 0b,
+         customSpace: "",
+         mode: "AngularVelocity",
+         pitch: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         roll: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         space: "Local",
+         yaw: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         }
+        },
+        scalingMode: "Hierarchy",
+        shape: {
+         _enable: 1b,
+         alignToDirection: 0b,
+         groundSnap: {
+          _enable: 0b
+         },
+         position: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         randomDirectionAmount: 0.0f,
+         randomPositionAmount: 0.0f,
+         rotation: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         scale: [
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          }
+         ],
+         shape: {
+          data: {
+           arc: 360.0f,
+           radius: 0.01f,
+           radiusThickness: 1.0f,
+           shapeArc: {
+            arcMode: "Random",
+            arcSpeed: {
+             data: {
+              number: 1.0f
+             },
+             type: "constant"
+            },
+            arcSpread: 0.0f
+           }
+          },
+          type: "sphere"
+         },
+         sphericalDirectionAmount: 0.0f,
+         texture: {
+          _enable: 0b,
+          alphaAffectsParticles: 1b,
+          bilinear: 1b,
+          clipChannel: "Alpha",
+          clipThreshold: 0.0f,
+          colorAffectsParticles: 1b,
+          texture: "_NULL_",
+          uvChannel: 0
+         }
+        },
+        simulationSpace: "Local",
+        simulationSpeed: 1.0f,
+        sizeBySpeed: {
+         _enable: 0b
+        },
+        sizeOverLifetime: {
+         _enable: 1b,
+         size: [
+          {
+           data: {
+            curves: [
+             [
+              0.0f,
+              0.25f,
+              0.12f,
+              0.8f,
+              0.25f,
+              1.0f,
+              0.4f,
+              1.0f
+             ],
+             [
+              0.4f,
+              1.0f,
+              0.6f,
+              1.0f,
+              0.8f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            ],
+            lockControlPoint: 1b,
+            lower: 0.0f,
+            max: 1.0f,
+            min: 0.0f,
+            postWrap: "Clamp",
+            preWrap: "Clamp",
+            upper: 1.0f,
+            xAxis: "",
+            yAxis: ""
+           },
+           type: "curve"
+          },
+          {
+           data: {
+            curves: [
+             [
+              0.0f,
+              0.25f,
+              0.12f,
+              0.8f,
+              0.25f,
+              1.0f,
+              0.4f,
+              1.0f
+             ],
+             [
+              0.4f,
+              1.0f,
+              0.6f,
+              1.0f,
+              0.8f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            ],
+            lockControlPoint: 1b,
+            lower: 0.0f,
+            max: 1.0f,
+            min: 0.0f,
+            postWrap: "Clamp",
+            preWrap: "Clamp",
+            upper: 1.0f,
+            xAxis: "",
+            yAxis: ""
+           },
+           type: "curve"
+          },
+          {
+           data: {
+            curves: [
+             [
+              0.0f,
+              0.25f,
+              0.12f,
+              0.8f,
+              0.25f,
+              1.0f,
+              0.4f,
+              1.0f
+             ],
+             [
+              0.4f,
+              1.0f,
+              0.6f,
+              1.0f,
+              0.8f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            ],
+            lockControlPoint: 1b,
+            lower: 0.0f,
+            max: 1.0f,
+            min: 0.0f,
+            postWrap: "Clamp",
+            preWrap: "Clamp",
+            upper: 1.0f,
+            xAxis: "",
+            yAxis: ""
+           },
+           type: "curve"
+          }
+         ]
+        },
+        startColor: {
+         data: {
+          number: -1929379841
+         },
+         type: "color"
+        },
+        startDelay: {
+         data: {
+          number: 0
+         },
+         type: "constant"
+        },
+        startLifetime: {
+         data: {
+          number: 10
+         },
+         type: "constant"
+        },
+        startRotation: [
+         {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         }
+        ],
+        startSize: [
+         {
+          data: {
+           a: 0.34f,
+           b: 0.42f
+          },
+          type: "random_constant"
+         },
+         {
+          data: {
+           a: 0.34f,
+           b: 0.42f
+          },
+          type: "random_constant"
+         },
+         {
+          data: {
+           a: 0.34f,
+           b: 0.42f
+          },
+          type: "random_constant"
+         }
+        ],
+        startSpeed: {
+         data: {
+          number: 0.0f
+         },
+         type: "constant"
+        },
+        stopAction: "None",
+        subEmitters: {
+         _enable: 0b
+        },
+        trails: {
+         _enable: 0b,
+         araConfig: {
+          additionalGPUDataSetting: {
+           _enable: 0b
+          },
+          alignment: "View",
+          colorOverLength: {
+           data: {
+            number: -1
+           },
+           type: "color"
+          },
+          colorOverSegmentTime: {
+           data: {
+            number: -1
+           },
+           type: "color"
+          },
+          colorOverTime: {
+           data: {
+            number: -1
+           },
+           type: "color"
+          },
+          cornerRoundness: 5,
+          customSpace: "",
+          duration: 100,
+          emit: 1b,
+          highQualityCorners: 0b,
+          initialColor: -1,
+          initialThickness: 1.0f,
+          initialVelocity: [
+           0.0f,
+           0.0f,
+           0.0f
+          ],
+          lengthFade: 0.0f,
+          looping: 1b,
+          maxLength: 0.0f,
+          minDistance: 0.05f,
+          physicsSetting: {
+           _enable: 0b
+          },
+          renderer: {
+           compositeMode: "INHERIT",
+           cull: {
+            _enable: 0b
+           },
+           customMask: {
+            _enable: 0b
+           },
+           layer: "Translucent",
+           materials: {
+            payload: [
+             {
+              blendMode: {
+               blendFunc: "ADD",
+               dstAlphaFactor: "ZERO",
+               dstColorFactor: "ONE_MINUS_SRC_ALPHA",
+               enableBlend: 1b,
+               srcAlphaFactor: "ONE",
+               srcColorFactor: "SRC_ALPHA"
+              },
+              cull: 1b,
+              depthMask: 0b,
+              depthTest: 1b,
+              material: {
+               data: {
+                discardThreshold: 0.1f,
+                hdr: {
+                 color: [
+                  0.0f,
+                  0.0f,
+                  0.0f,
+                  1.0f
+                 ]
+                },
+                hdrMode: "ADDITIVE",
+                litParticles: {
+                 _enable: 0b
+                },
+                pixelArt: {
+                 _enable: 0b
+                },
+                softParticles: {
+                 _enable: 0b
+                },
+                texture: "photon:textures/particle/circle.png"
+               },
+               type: "texture"
+              },
+              renderStateSource: "MATERIAL"
+             }
+            ],
+            uid: 1
+           },
+           orderInLayer: 0,
+           portal: {
+            _enable: 0b
+           },
+           sortByDistance: 0b,
+           sortingFudge: 0.0f,
+           sortingLayer: 0,
+           useGPUInstance: 0b,
+           vertexSortingMode: "NONE"
+          },
+          sampleRate: 60.0f,
+          samplingMode: "Tick",
+          section: {
+           _enable: 0b
+          },
+          smoothingDistance: 0.05f,
+          smoothness: 1,
+          sorting: "OlderOnTop",
+          space: "World",
+          squashTextureInTurns: 0b,
+          textureMode: "Stretch",
+          thickness: 0.5f,
+          thicknessOverLength: {
+           data: {
+            number: 1.0f
+           },
+           type: "constant"
+          },
+          thicknessOverSegmentTime: {
+           data: {
+            number: 1.0f
+           },
+           type: "constant"
+          },
+          thicknessOverTime: {
+           data: {
+            number: 1.0f
+           },
+           type: "constant"
+          },
+          tileAnchor: 1.0f,
+          time: 1.0f,
+          timeInterval: 0.05f,
+          uvFactor: 1.0f,
+          uvWidthFactor: 1.0f
+         },
+         attachRibbonsToTransform: 0b,
+         colorOverLifetime: {
+          data: {
+           gradientColor: {
+            a: [
+             0.0f,
+             1.0f,
+             1.0f,
+             1.0f
+            ],
+            rgb: [
+             0.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f
+            ]
+           }
+          },
+          type: "gradient"
+         },
+         config: {
+          additionalGPUDataSetting: {
+           _enable: 0b
+          },
+          colorOverTrail: {
+           data: {
+            gradientColor: {
+             a: [
+              0.0f,
+              1.0f,
+              1.0f,
+              1.0f
+             ],
+             rgb: [
+              0.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            }
+           },
+           type: "gradient"
+          },
+          duration: 100,
+          lengthFade: 0.0f,
+          lifetimeMode: "Window",
+          lights: {
+           _enable: 1b,
+           blockLight: {
+            data: {
+             number: 15
+            },
+            type: "constant"
+           },
+           skyLight: {
+            data: {
+             number: 15
+            },
+            type: "constant"
+           }
+          },
+          looping: 1b,
+          maxLength: 0.0f,
+          minVertexDistance: 0.05f,
+          renderer: {
+           compositeMode: "INHERIT",
+           cull: {
+            _enable: 0b
+           },
+           customMask: {
+            _enable: 0b
+           },
+           layer: "Translucent",
+           materials: {
+            payload: [
+             {
+              blendMode: {
+               blendFunc: "ADD",
+               dstAlphaFactor: "ZERO",
+               dstColorFactor: "ONE_MINUS_SRC_ALPHA",
+               enableBlend: 1b,
+               srcAlphaFactor: "ONE",
+               srcColorFactor: "SRC_ALPHA"
+              },
+              cull: 1b,
+              depthMask: 0b,
+              depthTest: 1b,
+              material: {
+               data: {
+                discardThreshold: 0.1f,
+                hdr: {
+                 color: [
+                  0.0f,
+                  0.0f,
+                  0.0f,
+                  1.0f
+                 ]
+                },
+                hdrMode: "ADDITIVE",
+                litParticles: {
+                 _enable: 0b
+                },
+                pixelArt: {
+                 _enable: 0b
+                },
+                softParticles: {
+                 _enable: 0b
+                },
+                texture: "photon:textures/particle/circle.png"
+               },
+               type: "texture"
+              },
+              renderStateSource: "MATERIAL"
+             }
+            ],
+            uid: 1
+           },
+           orderInLayer: 0,
+           portal: {
+            _enable: 0b
+           },
+           sortByDistance: 0b,
+           sortingFudge: 0.0f,
+           sortingLayer: 0,
+           useGPUInstance: 0b,
+           vertexSortingMode: "NONE"
+          },
+          sampleRate: 60.0f,
+          samplingMode: "Tick",
+          smoothInterpolation: 0b,
+          squashTextureInTurns: 0b,
+          startDelay: 0,
+          time: 20,
+          uvAnimation: {
+           _enable: 0b,
+           animation: "WholeSheet",
+           applyToUV0: 1b,
+           applyToUV1: 1b,
+           applyToUV2: 1b,
+           applyToUV3: 1b,
+           cycle: 1.0f,
+           fps: 20.0f,
+           frameOverTime: {
+            data: {
+             number: 0
+            },
+            type: "constant"
+           },
+           legacyChannels: 0b,
+           mode: "Grid",
+           rowIndex: 0,
+           rowMode: "Random",
+           speedRange: {
+            a: 0.0f,
+            b: 1.0f
+           },
+           startFrame: {
+            data: {
+             number: 0
+            },
+            type: "constant"
+           },
+           tiles: [I; 1, 1],
+           timeMode: "Lifetime"
+          },
+          uvMode: "Stretch",
+          widthOverTrail: {
+           data: {
+            number: 0.5f
+           },
+           type: "constant"
+          }
+         },
+         dieWithParticles: 0b,
+         inheritParticleColor: 1b,
+         lifetime: {
+          data: {
+           number: 1.0f
+          },
+          type: "constant"
+         },
+         lifetimeMode: "Window",
+         mode: "Particles",
+         ratio: 1.0f,
+         ribbonCount: 1,
+         sizeAffectsLifetime: 0b,
+         sizeAffectsWidth: 1b,
+         trailType: "TRAIL",
+         worldSpace: 0b
+        },
+        triggers: {
+         _enable: 0b
+        },
+        uvAnimation: {
+         _enable: 0b,
+         animation: "WholeSheet",
+         applyToUV0: 1b,
+         applyToUV1: 1b,
+         applyToUV2: 1b,
+         applyToUV3: 1b,
+         cycle: 1.0f,
+         fps: 20.0f,
+         frameOverTime: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         legacyChannels: 0b,
+         mode: "Grid",
+         rowIndex: 0,
+         rowMode: "Random",
+         speedRange: {
+          a: 0.0f,
+          b: 1.0f
+         },
+         startFrame: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         tiles: [I; 1, 1],
+         timeMode: "Lifetime"
+        },
+        velocityOverLifetime: {
+         _enable: 0b
+        }
+       },
+       name: "Core",
+       transform: {
+        _childrenId: [],
+        _parentId: "2ac0a528-deca-45f1-bd1f-8c043b0f8f7d",
+        id: "8366d26e-a510-4a7a-8860-c1b997b6df42",
+        localPosition: [
+         0.0f,
+         0.0f,
+         0.0f
+        ],
+        localRotation: [
+         0.0f,
+         0.0f,
+         0.0f,
+         1.0f
+        ],
+        localScale: [
+         1.0f,
+         1.0f,
+         1.0f
+        ]
+       },
+       version: 2
+      },
+      type: "particle_emitter"
+     },
+     {
+      data: {
+       config: {
+        additionalGPUDataSetting: {
+         _enable: 0b
+        },
+        autoPrewarm: 0b,
+        autoRandomSeed: 1b,
+        colorBySpeed: {
+         _enable: 0b
+        },
+        colorOverLifetime: {
+         _enable: 1b,
+         color: {
+          data: {
+           fade: 0.0f,
+           glow: 1.0f,
+           of: "gem",
+           white: 0.5f
+          },
+          type: "spell_colour"
+         }
+        },
+        customEmitterVelocity: [
+         0.0f,
+         0.0f,
+         0.0f
+        ],
+        customSpace: "",
+        delayMode: "Emitter",
+        duration: 100,
+        emission: {
+         _enable: 1b,
+         bursts: {
+          payload: [],
+          uid: 0
+         },
+         distanceMode: "Density",
+         distanceRate: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         emissionMode: "Exacting",
+         emissionRate: {
+          data: {
+           number: 0.3f
+          },
+          type: "constant"
+         }
+        },
+        emitterVelocityMode: "Transform",
+        externalForces: {
+         _enable: 0b
+        },
+        forceOverLifetime: {
+         _enable: 0b,
+         customSpace: "",
+         force: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         mode: "Acceleration",
+         randomized: 0b,
+         simulationSpace: "Local"
+        },
+        gravityMode: "Unity",
+        gravityModifier: {
+         data: {
+          number: 0
+         },
+         type: "constant"
+        },
+        inheritVelocity: {
+         _enable: 0b
+        },
+        lifetimeByEmitterSpeed: {
+         _enable: 0b
+        },
+        lifetimeMode: "Once",
+        lightEmission: {
+         _enable: 0b
+        },
+        lights: {
+         _enable: 1b,
+         blockLight: {
+          data: {
+           number: 15
+          },
+          type: "constant"
+         },
+         skyLight: {
+          data: {
+           number: 15
+          },
+          type: "constant"
+         }
+        },
+        limitVelocity: {
+         _enable: 0b
+        },
+        looping: 1b,
+        maxParticles: 2000,
+        noise: {
+         _enable: 0b,
+         damping: 1b,
+         frequency: 0.5f,
+         legacy: 0b,
+         octaveMultiplier: 0.5f,
+         octaveScale: 2.0f,
+         octaves: 1,
+         position: [
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          }
+         ],
+         quality: "Noise3D",
+         remap: {
+          _enable: 0b
+         },
+         rotation: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         scrollSpeed: {
+          data: {
+           number: 0.0f
+          },
+          type: "constant"
+         },
+         size: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         strength: [
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          }
+         ]
+        },
+        parallelUpdate: 0b,
+        physics: {
+         _enable: 0b
+        },
+        playOnAwake: 1b,
+        prewarm: 0,
+        randomSeed: 0L,
+        renderer: {
+         cameraVelocityScale: 0.0f,
+         compositeMode: "INHERIT",
+         cull: {
+          _enable: 0b
+         },
+         customMask: {
+          _enable: 0b
+         },
+         facingDirection: {
+          customDirection: [
+           0.0f,
+           1.0f,
+           0.0f
+          ],
+          minSpeedThreshold: 0.01f,
+          mode: "DERIVE_FROM_VELOCITY"
+         },
+         facingMode: "DEFAULT",
+         freeformStretching: 0b,
+         layer: "Translucent",
+         legacyStretch: 0b,
+         lengthScale: 2.0f,
+         materials: {
+          payload: [
+           {
+            blendMode: {
+             blendFunc: "ADD",
+             dstAlphaFactor: "ZERO",
+             dstColorFactor: "ONE",
+             enableBlend: 1b,
+             srcAlphaFactor: "ONE",
+             srcColorFactor: "SRC_ALPHA"
+            },
+            cull: 1b,
+            depthMask: 0b,
+            depthTest: 1b,
+            material: {
+             data: {
+              discardThreshold: 0.1f,
+              hdr: {
+               color: [
+                0.0f,
+                0.0f,
+                0.0f,
+                1.0f
+               ]
+              },
+              hdrMode: "ADDITIVE",
+              litParticles: {
+               _enable: 0b
+              },
+              pixelArt: {
+               _enable: 0b
+              },
+              softParticles: {
+               _enable: 0b
+              },
+              texture: "faetouched:textures/particle/sheerie_glow.png"
+             },
+             type: "texture"
+            },
+            renderStateSource: "CUSTOM"
+           }
+          ],
+          uid: 1
+         },
+         maxParticleSize: 0.5f,
+         modelPivot: [
+          0.0f,
+          0.0f,
+          0.0f
+         ],
+         normalizeModelPivot: 0b,
+         orderInLayer: 0,
+         pivot: [
+          0.0f,
+          0.0f,
+          0.0f
+         ],
+         portal: {
+          _enable: 0b
+         },
+         renderMode: "Billboard",
+         rotateWithStretchDirection: 1b,
+         shade: 1b,
+         sortByDistance: 0b,
+         sortingFudge: 0.0f,
+         sortingLayer: 0,
+         tangent: 0b,
+         useBlockUV: 1b,
+         useGPUInstance: 0b,
+         velocityScale: 0.0f,
+         vertexSortingMode: "NONE"
+        },
+        ringBufferLoopRange: {
+         a: 0.0f,
+         b: 1.0f
+        },
+        ringBufferMode: "Disabled",
+        rotationBySpeed: {
+         _enable: 0b,
+         mode: "AngularVelocity",
+         pitch: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         roll: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         speedRange: {
+          a: 0.0f,
+          b: 1.0f
+         },
+         yaw: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         }
+        },
+        rotationOverLifetime: {
+         _enable: 0b,
+         customSpace: "",
+         mode: "AngularVelocity",
+         pitch: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         roll: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         space: "Local",
+         yaw: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         }
+        },
+        scalingMode: "Hierarchy",
+        shape: {
+         _enable: 1b,
+         alignToDirection: 0b,
+         groundSnap: {
+          _enable: 0b
+         },
+         position: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         randomDirectionAmount: 0.0f,
+         randomPositionAmount: 0.0f,
+         rotation: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         scale: [
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1
+           },
+           type: "constant"
+          }
+         ],
+         shape: {
+          data: {
+           arc: 360.0f,
+           radius: 0.32f,
+           radiusThickness: 1.0f,
+           shapeArc: {
+            arcMode: "Random",
+            arcSpeed: {
+             data: {
+              number: 1.0f
+             },
+             type: "constant"
+            },
+            arcSpread: 0.0f
+           }
+          },
+          type: "sphere"
+         },
+         sphericalDirectionAmount: 0.0f,
+         texture: {
+          _enable: 0b,
+          alphaAffectsParticles: 1b,
+          bilinear: 1b,
+          clipChannel: "Alpha",
+          clipThreshold: 0.0f,
+          colorAffectsParticles: 1b,
+          texture: "_NULL_",
+          uvChannel: 0
+         }
+        },
+        simulationSpace: "Local",
+        simulationSpeed: 1.0f,
+        sizeBySpeed: {
+         _enable: 0b
+        },
+        sizeOverLifetime: {
+         _enable: 1b,
+         size: [
+          {
+           data: {
+            curves: [
+             [
+              0.0f,
+              0.25f,
+              0.12f,
+              0.8f,
+              0.25f,
+              1.0f,
+              0.4f,
+              1.0f
+             ],
+             [
+              0.4f,
+              1.0f,
+              0.6f,
+              1.0f,
+              0.8f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            ],
+            lockControlPoint: 1b,
+            lower: 0.0f,
+            max: 1.0f,
+            min: 0.0f,
+            postWrap: "Clamp",
+            preWrap: "Clamp",
+            upper: 1.0f,
+            xAxis: "",
+            yAxis: ""
+           },
+           type: "curve"
+          },
+          {
+           data: {
+            curves: [
+             [
+              0.0f,
+              0.25f,
+              0.12f,
+              0.8f,
+              0.25f,
+              1.0f,
+              0.4f,
+              1.0f
+             ],
+             [
+              0.4f,
+              1.0f,
+              0.6f,
+              1.0f,
+              0.8f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            ],
+            lockControlPoint: 1b,
+            lower: 0.0f,
+            max: 1.0f,
+            min: 0.0f,
+            postWrap: "Clamp",
+            preWrap: "Clamp",
+            upper: 1.0f,
+            xAxis: "",
+            yAxis: ""
+           },
+           type: "curve"
+          },
+          {
+           data: {
+            curves: [
+             [
+              0.0f,
+              0.25f,
+              0.12f,
+              0.8f,
+              0.25f,
+              1.0f,
+              0.4f,
+              1.0f
+             ],
+             [
+              0.4f,
+              1.0f,
+              0.6f,
+              1.0f,
+              0.8f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            ],
+            lockControlPoint: 1b,
+            lower: 0.0f,
+            max: 1.0f,
+            min: 0.0f,
+            postWrap: "Clamp",
+            preWrap: "Clamp",
+            upper: 1.0f,
+            xAxis: "",
+            yAxis: ""
+           },
+           type: "curve"
+          }
+         ]
+        },
+        startColor: {
+         data: {
+          number: -419430401
+         },
+         type: "color"
+        },
+        startDelay: {
+         data: {
+          number: 0
+         },
+         type: "constant"
+        },
+        startLifetime: {
+         data: {
+          number: 24
+         },
+         type: "constant"
+        },
+        startRotation: [
+         {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         }
+        ],
+        startSize: [
+         {
+          data: {
+           a: 0.06f,
+           b: 0.11f
+          },
+          type: "random_constant"
+         },
+         {
+          data: {
+           a: 0.06f,
+           b: 0.11f
+          },
+          type: "random_constant"
+         },
+         {
+          data: {
+           a: 0.06f,
+           b: 0.11f
+          },
+          type: "random_constant"
+         }
+        ],
+        startSpeed: {
+         data: {
+          number: 0.05f
+         },
+         type: "constant"
+        },
+        stopAction: "None",
+        subEmitters: {
+         _enable: 0b
+        },
+        trails: {
+         _enable: 0b,
+         araConfig: {
+          additionalGPUDataSetting: {
+           _enable: 0b
+          },
+          alignment: "View",
+          colorOverLength: {
+           data: {
+            number: -1
+           },
+           type: "color"
+          },
+          colorOverSegmentTime: {
+           data: {
+            number: -1
+           },
+           type: "color"
+          },
+          colorOverTime: {
+           data: {
+            number: -1
+           },
+           type: "color"
+          },
+          cornerRoundness: 5,
+          customSpace: "",
+          duration: 100,
+          emit: 1b,
+          highQualityCorners: 0b,
+          initialColor: -1,
+          initialThickness: 1.0f,
+          initialVelocity: [
+           0.0f,
+           0.0f,
+           0.0f
+          ],
+          lengthFade: 0.0f,
+          looping: 1b,
+          maxLength: 0.0f,
+          minDistance: 0.05f,
+          physicsSetting: {
+           _enable: 0b
+          },
+          renderer: {
+           compositeMode: "INHERIT",
+           cull: {
+            _enable: 0b
+           },
+           customMask: {
+            _enable: 0b
+           },
+           layer: "Translucent",
+           materials: {
+            payload: [
+             {
+              blendMode: {
+               blendFunc: "ADD",
+               dstAlphaFactor: "ZERO",
+               dstColorFactor: "ONE_MINUS_SRC_ALPHA",
+               enableBlend: 1b,
+               srcAlphaFactor: "ONE",
+               srcColorFactor: "SRC_ALPHA"
+              },
+              cull: 1b,
+              depthMask: 0b,
+              depthTest: 1b,
+              material: {
+               data: {
+                discardThreshold: 0.1f,
+                hdr: {
+                 color: [
+                  0.0f,
+                  0.0f,
+                  0.0f,
+                  1.0f
+                 ]
+                },
+                hdrMode: "ADDITIVE",
+                litParticles: {
+                 _enable: 0b
+                },
+                pixelArt: {
+                 _enable: 0b
+                },
+                softParticles: {
+                 _enable: 0b
+                },
+                texture: "photon:textures/particle/circle.png"
+               },
+               type: "texture"
+              },
+              renderStateSource: "MATERIAL"
+             }
+            ],
+            uid: 1
+           },
+           orderInLayer: 0,
+           portal: {
+            _enable: 0b
+           },
+           sortByDistance: 0b,
+           sortingFudge: 0.0f,
+           sortingLayer: 0,
+           useGPUInstance: 0b,
+           vertexSortingMode: "NONE"
+          },
+          sampleRate: 60.0f,
+          samplingMode: "Tick",
+          section: {
+           _enable: 0b
+          },
+          smoothingDistance: 0.05f,
+          smoothness: 1,
+          sorting: "OlderOnTop",
+          space: "World",
+          squashTextureInTurns: 0b,
+          textureMode: "Stretch",
+          thickness: 0.5f,
+          thicknessOverLength: {
+           data: {
+            number: 1.0f
+           },
+           type: "constant"
+          },
+          thicknessOverSegmentTime: {
+           data: {
+            number: 1.0f
+           },
+           type: "constant"
+          },
+          thicknessOverTime: {
+           data: {
+            number: 1.0f
+           },
+           type: "constant"
+          },
+          tileAnchor: 1.0f,
+          time: 1.0f,
+          timeInterval: 0.05f,
+          uvFactor: 1.0f,
+          uvWidthFactor: 1.0f
+         },
+         attachRibbonsToTransform: 0b,
+         colorOverLifetime: {
+          data: {
+           gradientColor: {
+            a: [
+             0.0f,
+             1.0f,
+             1.0f,
+             1.0f
+            ],
+            rgb: [
+             0.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f,
+             1.0f
+            ]
+           }
+          },
+          type: "gradient"
+         },
+         config: {
+          additionalGPUDataSetting: {
+           _enable: 0b
+          },
+          colorOverTrail: {
+           data: {
+            gradientColor: {
+             a: [
+              0.0f,
+              1.0f,
+              1.0f,
+              1.0f
+             ],
+             rgb: [
+              0.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f,
+              1.0f
+             ]
+            }
+           },
+           type: "gradient"
+          },
+          duration: 100,
+          lengthFade: 0.0f,
+          lifetimeMode: "Window",
+          lights: {
+           _enable: 1b,
+           blockLight: {
+            data: {
+             number: 15
+            },
+            type: "constant"
+           },
+           skyLight: {
+            data: {
+             number: 15
+            },
+            type: "constant"
+           }
+          },
+          looping: 1b,
+          maxLength: 0.0f,
+          minVertexDistance: 0.05f,
+          renderer: {
+           compositeMode: "INHERIT",
+           cull: {
+            _enable: 0b
+           },
+           customMask: {
+            _enable: 0b
+           },
+           layer: "Translucent",
+           materials: {
+            payload: [
+             {
+              blendMode: {
+               blendFunc: "ADD",
+               dstAlphaFactor: "ZERO",
+               dstColorFactor: "ONE_MINUS_SRC_ALPHA",
+               enableBlend: 1b,
+               srcAlphaFactor: "ONE",
+               srcColorFactor: "SRC_ALPHA"
+              },
+              cull: 1b,
+              depthMask: 0b,
+              depthTest: 1b,
+              material: {
+               data: {
+                discardThreshold: 0.1f,
+                hdr: {
+                 color: [
+                  0.0f,
+                  0.0f,
+                  0.0f,
+                  1.0f
+                 ]
+                },
+                hdrMode: "ADDITIVE",
+                litParticles: {
+                 _enable: 0b
+                },
+                pixelArt: {
+                 _enable: 0b
+                },
+                softParticles: {
+                 _enable: 0b
+                },
+                texture: "photon:textures/particle/circle.png"
+               },
+               type: "texture"
+              },
+              renderStateSource: "MATERIAL"
+             }
+            ],
+            uid: 1
+           },
+           orderInLayer: 0,
+           portal: {
+            _enable: 0b
+           },
+           sortByDistance: 0b,
+           sortingFudge: 0.0f,
+           sortingLayer: 0,
+           useGPUInstance: 0b,
+           vertexSortingMode: "NONE"
+          },
+          sampleRate: 60.0f,
+          samplingMode: "Tick",
+          smoothInterpolation: 0b,
+          squashTextureInTurns: 0b,
+          startDelay: 0,
+          time: 20,
+          uvAnimation: {
+           _enable: 0b,
+           animation: "WholeSheet",
+           applyToUV0: 1b,
+           applyToUV1: 1b,
+           applyToUV2: 1b,
+           applyToUV3: 1b,
+           cycle: 1.0f,
+           fps: 20.0f,
+           frameOverTime: {
+            data: {
+             number: 0
+            },
+            type: "constant"
+           },
+           legacyChannels: 0b,
+           mode: "Grid",
+           rowIndex: 0,
+           rowMode: "Random",
+           speedRange: {
+            a: 0.0f,
+            b: 1.0f
+           },
+           startFrame: {
+            data: {
+             number: 0
+            },
+            type: "constant"
+           },
+           tiles: [I; 1, 1],
+           timeMode: "Lifetime"
+          },
+          uvMode: "Stretch",
+          widthOverTrail: {
+           data: {
+            number: 0.5f
+           },
+           type: "constant"
+          }
+         },
+         dieWithParticles: 0b,
+         inheritParticleColor: 1b,
+         lifetime: {
+          data: {
+           number: 1.0f
+          },
+          type: "constant"
+         },
+         lifetimeMode: "Window",
+         mode: "Particles",
+         ratio: 1.0f,
+         ribbonCount: 1,
+         sizeAffectsLifetime: 0b,
+         sizeAffectsWidth: 1b,
+         trailType: "TRAIL",
+         worldSpace: 0b
+        },
+        triggers: {
+         _enable: 0b
+        },
+        uvAnimation: {
+         _enable: 0b,
+         animation: "WholeSheet",
+         applyToUV0: 1b,
+         applyToUV1: 1b,
+         applyToUV2: 1b,
+         applyToUV3: 1b,
+         cycle: 1.0f,
+         fps: 20.0f,
+         frameOverTime: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         legacyChannels: 0b,
+         mode: "Grid",
+         rowIndex: 0,
+         rowMode: "Random",
+         speedRange: {
+          a: 0.0f,
+          b: 1.0f
+         },
+         startFrame: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         tiles: [I; 1, 1],
+         timeMode: "Lifetime"
+        },
+        velocityOverLifetime: {
+         _enable: 1b,
+         customSpace: "",
+         linear: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0.12f
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         offset: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         orbital: [
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 1.5f
+           },
+           type: "constant"
+          },
+          {
+           data: {
+            number: 0
+           },
+           type: "constant"
+          }
+         ],
+         orbitalMode: "AngularVelocity",
+         radial: {
+          data: {
+           number: 0
+          },
+          type: "constant"
+         },
+         space: "Local",
+         speedModifier: {
+          data: {
+           number: 1
+          },
+          type: "constant"
+         }
+        }
+       },
+       name: "Motes",
+       transform: {
+        _childrenId: [],
+        _parentId: "2ac0a528-deca-45f1-bd1f-8c043b0f8f7d",
+        id: "23e7b378-f6d5-4930-be2e-f436d2af018b",
+        localPosition: [
+         0.0f,
+         0.0f,
+         0.0f
+        ],
+        localRotation: [
+         0.0f,
+         0.0f,
+         0.0f,
+         1.0f
+        ],
+        localScale: [
+         1.0f,
+         1.0f,
+         1.0f
+        ]
+       },
+       version: 2
+      },
+      type: "particle_emitter"
+     }
+    ]
+   }
+  }
+ },
+ meta: {
+  name: "gobo_spell",
+  suffix: ".spellfx",
+  version: "10.0",
+  version_num: 10
+ }
+}

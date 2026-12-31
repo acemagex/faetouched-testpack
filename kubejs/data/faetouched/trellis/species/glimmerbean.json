@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 1,
+  "difficulty": 2,
+  "plot": 4,
+  "water": 45,
+  "growth": 20,
+  "hardiness": 1,
+  "fertility": 45,
+  "mana": 3,
+  "wilt": 45,
+  "model": "glimmerbean"
+}

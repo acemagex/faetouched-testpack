@@ -1,0 +1,7 @@
+{
+  "parent": "handandhearth:block/template_stack_3",
+  "textures": {
+    "top": "faetouched:block/wool_cloth_laid_out_white",
+    "side": "faetouched:block/wool_cloth_laid_out_white"
+  }
+}

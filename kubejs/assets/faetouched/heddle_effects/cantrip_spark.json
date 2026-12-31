@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "particles": [
+    {
+      "particle": {
+        "type": "minecraft:small_flame"
+      },
+      "count": 6,
+      "spread": 0.08,
+      "speed": 0.02
+    }
+  ]
+}

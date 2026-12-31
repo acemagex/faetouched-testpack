@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "cloud": "faetouched:argent_cloud",
+  "fluid": "faetouched:argent",
+  "density": 8000,
+  "interval": 1,
+  "effects": [
+    {
+      "effect": "minecraft:mining_fatigue",
+      "seconds": 8,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:nausea",
+      "seconds": 8,
+      "amplifier": 0
+    }
+  ]
+}

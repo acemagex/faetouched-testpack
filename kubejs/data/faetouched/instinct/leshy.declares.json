@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "rules": [
+    "cantrip:broken",
+    "cantrip:give_status"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "gem": "faetouched:j2",
+  "tags": [
+    "faetouched:sorcery",
+    "cantrip:zone",
+    "cantrip:lightning"
+  ],
+  "damage_types": [
+    "cantrip:lightning"
+  ],
+  "level": 3,
+  "stats": {
+    "damage": 2,
+    "range": 16,
+    "radius": 3,
+    "duration": 100,
+    "pulse": 20,
+    "max_charges": 4,
+    "cooldown": 60,
+    "recovery": 10
+  },
+  "recharge": "faetouched:heavy",
+  "cast": {
+    "piece": "cantrip:zone",
+    "each_pulse": [
+      {
+        "piece": "cantrip:damage"
+      }
+    ]
+  }
+}

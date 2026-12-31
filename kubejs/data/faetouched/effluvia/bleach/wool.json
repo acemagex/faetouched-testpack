@@ -1,0 +1,6 @@
+{
+  "format": 1,
+  "order": 10,
+  "from": "#minecraft:wool",
+  "to": "minecraft:white_wool"
+}

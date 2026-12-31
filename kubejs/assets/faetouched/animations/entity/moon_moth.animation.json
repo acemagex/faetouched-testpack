@@ -1,0 +1,291 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.moon_moth.fly": {
+      "loop": true,
+      "animation_length": 0.4,
+      "bones": {
+        "left": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                -55
+              ]
+            },
+            "0.2": {
+              "vector": [
+                0,
+                0,
+                25
+              ]
+            },
+            "0.4": {
+              "vector": [
+                0,
+                0,
+                -55
+              ]
+            }
+          }
+        },
+        "right": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                55
+              ]
+            },
+            "0.2": {
+              "vector": [
+                0,
+                0,
+                -25
+              ]
+            },
+            "0.4": {
+              "vector": [
+                0,
+                0,
+                55
+              ]
+            }
+          }
+        }
+      }
+    },
+    "animation.moon_moth.rest": {
+      "loop": true,
+      "animation_length": 4,
+      "bones": {
+        "left": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                -12
+              ]
+            },
+            "2.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "4.0": {
+              "vector": [
+                0,
+                0,
+                -12
+              ]
+            }
+          }
+        },
+        "right": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                12
+              ]
+            },
+            "2.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "4.0": {
+              "vector": [
+                0,
+                0,
+                12
+              ]
+            }
+          }
+        }
+      }
+    },
+    "animation.moon_moth.eat": {
+      "animation_length": 3,
+      "bones": {
+        "left": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                -65
+              ]
+            },
+            "1.5": {
+              "vector": [
+                0,
+                0,
+                -40
+              ]
+            },
+            "3.0": {
+              "vector": [
+                0,
+                0,
+                -65
+              ]
+            }
+          }
+        },
+        "right": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                65
+              ]
+            },
+            "1.5": {
+              "vector": [
+                0,
+                0,
+                40
+              ]
+            },
+            "3.0": {
+              "vector": [
+                0,
+                0,
+                65
+              ]
+            }
+          }
+        },
+        "moth": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.5": {
+              "vector": [
+                35,
+                0,
+                0
+              ]
+            },
+            "2.5": {
+              "vector": [
+                35,
+                0,
+                0
+              ]
+            },
+            "3.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "animation.moon_moth.lay": {
+      "animation_length": 3,
+      "bones": {
+        "left": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                -30
+              ]
+            },
+            "1.5": {
+              "vector": [
+                0,
+                0,
+                10
+              ]
+            },
+            "3.0": {
+              "vector": [
+                0,
+                0,
+                -30
+              ]
+            }
+          }
+        },
+        "right": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                30
+              ]
+            },
+            "1.5": {
+              "vector": [
+                0,
+                0,
+                -10
+              ]
+            },
+            "3.0": {
+              "vector": [
+                0,
+                0,
+                30
+              ]
+            }
+          }
+        },
+        "moth": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.5": {
+              "vector": [
+                -30,
+                0,
+                0
+              ]
+            },
+            "2.5": {
+              "vector": [
+                -30,
+                0,
+                0
+              ]
+            },
+            "3.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

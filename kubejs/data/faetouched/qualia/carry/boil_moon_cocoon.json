@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "target": "faetouched:boil_moon_cocoon",
+  "carry": [
+    {
+      "quale": "faetouched:textile_grade",
+      "from": [
+        "faetouched:moon_cocoon"
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "faetouched:boiled_moon_cocoon"
+      ]
+    }
+  ]
+}

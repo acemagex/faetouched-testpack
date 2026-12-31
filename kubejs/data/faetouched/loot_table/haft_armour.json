@@ -1,0 +1,276 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "faetouched:haft_doublet"
+    }
+  ],
+  "type": "minecraft:command",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_doublet",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "haftandhelm:made_of": [
+                  {
+                    "place": "garment",
+                    "item": {
+                      "id": "faetouched:haft_doublet_cloth",
+                      "count": 1
+                    }
+                  },
+                  {
+                    "place": "lining",
+                    "item": {
+                      "id": "minecraft:white_wool",
+                      "count": 1
+                    }
+                  },
+                  {
+                    "place": "fastening",
+                    "item": {
+                      "id": "minecraft:string",
+                      "count": 1
+                    }
+                  },
+                  {
+                    "place": "outer",
+                    "item": {
+                      "id": "faetouched:haft_plate",
+                      "count": 1
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_doublet",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "haftandhelm:made_of": [
+                  {
+                    "place": "garment",
+                    "item": {
+                      "id": "faetouched:haft_doublet_cloth",
+                      "count": 1
+                    }
+                  },
+                  {
+                    "place": "lining",
+                    "item": {
+                      "id": "minecraft:rabbit_hide",
+                      "count": 1
+                    }
+                  },
+                  {
+                    "place": "fastening",
+                    "item": {
+                      "id": "minecraft:string",
+                      "count": 1
+                    }
+                  },
+                  {
+                    "place": "outer",
+                    "item": {
+                      "id": "faetouched:haft_mail",
+                      "count": 1
+                    }
+                  }
+                ],
+                "haftandhelm:wear": {
+                  "cloth": {
+                    "wear": 138
+                  },
+                  "lining": {
+                    "wear": 86
+                  },
+                  "cords": {
+                    "wear": 39
+                  },
+                  "mail": {
+                    "wear": 58
+                  },
+                  "rust": {
+                    "wear": 159
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_cap"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_mending_bench"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_doublet_cloth"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_plate"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_mail"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_rag"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:string",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:white_wool",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:rabbit_hide",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_nugget",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cobblestone",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stick"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:flint"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shears"
+        }
+      ]
+    }
+  ]
+}

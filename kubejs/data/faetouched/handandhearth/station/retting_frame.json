@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "readings": {
+    "water": {
+      "is": {
+        "type": "if",
+        "then": 1,
+        "condition": {
+          "type": "predicate",
+          "predicate": {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "fluid": {
+                "fluids": "#minecraft:water"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

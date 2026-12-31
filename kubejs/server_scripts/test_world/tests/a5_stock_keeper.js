@@ -1,4 +1,4 @@
-// Spike A5 (knowledge/proposals/systems-suite-spike.md; prototypes/suite-spike/README.md; B-119 rerun with real
+// Spike A5 (knowledge/archive/proposals/systems-suite-spike.md; prototypes/suite-spike/README.md; B-119 rerun with real
 // qualia): what do Create's stock keeper and factory gauge make of ten real values of one item (faetouched:a_purity
 // 10 to 100, plus one plain stack)?
 //

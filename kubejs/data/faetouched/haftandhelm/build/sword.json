@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "of": {
+    "blade": "sword",
+    "hilt": "sword"
+  },
+  "may_have": {
+    "wrap": "cloth"
+  },
+  "makes": "faetouched:haft_sword"
+}

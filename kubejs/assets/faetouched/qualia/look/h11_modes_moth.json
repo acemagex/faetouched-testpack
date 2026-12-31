@@ -1,0 +1,6 @@
+{
+  "format": 1,
+  "quale": "faetouched:h11_mode",
+  "on": { "entities": ["betterend:silk_moth"] },
+  "tint": [ { "when": { "has": "colourise" }, "mode": "colourise", "colour": "#3A7BD5" } ]
+}

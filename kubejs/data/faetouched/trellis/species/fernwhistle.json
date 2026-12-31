@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 3,
+  "difficulty": 6,
+  "plot": 8,
+  "water": 70,
+  "growth": 35,
+  "hardiness": 4,
+  "fertility": 70,
+  "mana": 9,
+  "wilt": 30,
+  "model": "fernwhistle"
+}

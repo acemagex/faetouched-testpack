@@ -1,0 +1,135 @@
+{
+  "format": 1,
+  "on": "struck",
+  "tools": [
+    "faetouched:doublet",
+    "faetouched:cap"
+  ],
+  "wear": {
+    "cloth": 0.3,
+    "lining": {
+      "type": "curve",
+      "input": {
+        "type": "if",
+        "condition": {
+          "type": "item_is",
+          "item": "#faetouched:textile_cloth",
+          "subject": "lining"
+        },
+        "then": {
+          "type": "min",
+          "values": [
+            {
+              "type": "qualia:quale",
+              "quale": "faetouched:textile_grade",
+              "subject": "lining"
+            },
+            {
+              "type": "qualia:quale",
+              "quale": "faetouched:textile_quality",
+              "subject": "lining"
+            }
+          ]
+        },
+        "else": {
+          "type": "qualia:quale",
+          "quale": "faetouched:haft_cloth",
+          "subject": "lining"
+        }
+      },
+      "points": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          0.5
+        ]
+      ]
+    },
+    "cords": 0.3,
+    "plate": {
+      "type": "curve",
+      "input": {
+        "type": "if",
+        "condition": {
+          "type": "item_is",
+          "item": "#faetouched:textile_cloth",
+          "subject": "lining"
+        },
+        "then": {
+          "type": "min",
+          "values": [
+            {
+              "type": "qualia:quale",
+              "quale": "faetouched:textile_grade",
+              "subject": "lining"
+            },
+            {
+              "type": "qualia:quale",
+              "quale": "faetouched:textile_quality",
+              "subject": "lining"
+            }
+          ]
+        },
+        "else": {
+          "type": "qualia:quale",
+          "quale": "faetouched:haft_cloth",
+          "subject": "lining"
+        }
+      },
+      "points": [
+        [
+          1,
+          0.2
+        ],
+        [
+          3,
+          0.1
+        ]
+      ]
+    },
+    "mail": {
+      "type": "curve",
+      "input": {
+        "type": "if",
+        "condition": {
+          "type": "item_is",
+          "item": "#faetouched:textile_cloth",
+          "subject": "lining"
+        },
+        "then": {
+          "type": "min",
+          "values": [
+            {
+              "type": "qualia:quale",
+              "quale": "faetouched:textile_grade",
+              "subject": "lining"
+            },
+            {
+              "type": "qualia:quale",
+              "quale": "faetouched:textile_quality",
+              "subject": "lining"
+            }
+          ]
+        },
+        "else": {
+          "type": "qualia:quale",
+          "quale": "faetouched:haft_cloth",
+          "subject": "lining"
+        }
+      },
+      "points": [
+        [
+          1,
+          0.2
+        ],
+        [
+          3,
+          0.1
+        ]
+      ]
+    }
+  }
+}

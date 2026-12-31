@@ -1,0 +1,131 @@
+[Validation]
+	#Allow use of the mod for players that are in survival mode. Otherwise, only creative mode players can use the mod.
+	allowInSurvival = true
+	#Use a whitelist to determine which players can use the mod. If false, all players can use the mod.
+	useWhitelist = false
+	#List of player names that can use the mod.
+	whitelist = ["Player1", "Player2"]
+	#Maximum number of blocks that can be placed at once. This is a last check. If you want the player to receive visual feedback instead of an error message, change values in the common config.
+	# Default: 1000000
+	# Range: 1 ~ 1000000
+	maxBlocksPlacedAtOnce = 10000
+	#Maximum number of build, break, undo and redo requests one player may send per second. More are dropped.
+	#Normal building sends a handful per second; this only stops modified clients from flooding the server.
+	# Default: 30
+	# Range: 1 ~ 1000
+	maxRequestsPerSecond = 30
+
+[Memory]
+	#How many sets of blocks are remembered for the undo functionality, per player.
+	# Default: 50
+	# Range: 10 ~ 200
+	undoStackSize = 50
+	#Large placements and breaks are applied in chunks over several ticks. This many blocks are applied per tick on the whole server, shared equally between the running builds.
+	#A build of at most this many blocks is applied at once.
+	# Default: 2048
+	# Range: 64 ~ 1000000
+	maxBlocksPerTick = 2048
+	#How many blocks the undo and redo history of one player may hold together. The oldest entries are dropped beyond it (the newest is always kept).
+	# Default: 300000
+	# Range: 1000 ~ 10000000
+	maxUndoBlocks = 300000
+
+[SurvivalBreaking]
+	#Allow build-mode mass breaking for survival players (creative players can always use it).
+	enabled = true
+	#Skip a candidate tool once it has 1 use left, so the mod never breaks your tool.
+	stopBeforeToolBreaks = true
+	#Maximum mining delay (in ticks) for one survival break operation that is not balanced (see BalancedBreaking2).
+	# Default: 40
+	# Range: 0 ~ 1200
+	maxDelayTicks = 40
+	#Hunger exhaustion applied per block broken in survival, like vanilla mining.
+	# Default: 0.005
+	# Range: 0.0 ~ 1.0
+	exhaustionPerBlock = 0.005
+
+[SurvivalReplace]
+	#Allow survival players to use the replace modes of the radial menu (replace blocks and air / only blocks / filtered by offhand) and Quick Replace. Replaced blocks are mined like survival breaking: the right tool is used and loses durability, drops go to the inventory, protected and unbreakable blocks are skipped, and the mining delay applies.
+	enabled = false
+
+[Preset]
+	#Balance preset: casual, balanced, hardcore or custom. A preset sets the power level limits of the common config
+	#(reach, blocks per operation, blocks per axis, mirror radius) and the survival values: tool wear, hunger, minimum food and
+	#survival replace. With custom every single option counts instead; changing one of them with /ebe config or the
+	#Server Settings screen switches to custom and keeps the values you saw.
+	#casual: every level has the limits of level 3, light wear and hunger. balanced: the defaults, level 0 builds a 16 x 16 wall.
+	#hardcore: the limits of 6.0 (level 0 has vanilla reach and 8 blocks per axis), heavy wear and hunger, no survival replace.
+	preset = "balanced"
+
+#Balanced survival breaking: build-mode mass breaking and the mining of survival replace take time while they run
+#(progressive breaking: the first block breaks at once, the rest follow from the top down) and cost survival players
+#more tool durability and hunger. The time grows with the number and hardness of the mined blocks; better tools and
+#the Building Upgrade shorten it. Nothing is locked afterwards. Operations that mine a single block and creative
+#players are never affected; placing is never affected.
+#(This section replaces the old BalancedBreaking section of 5.1, whose values are no longer read.)
+[BalancedBreaking2]
+	#Balanced breaking for all players. Dedicated servers only; in singleplayer and on LAN worlds the host's client
+	#setting (player settings, client config Gameplay.balancedBreakingEnabled) decides and this switch is ignored.
+	enabled = true
+	#Durability uses each mined block costs the tool (vanilla: 1). Unbreaking reduces it like vanilla.
+	#With SurvivalBreaking.stopBeforeToolBreaks a tool is only used while it has more uses left than this.
+	# Default: 1.5
+	# Range: 1.0 ~ 20.0
+	durabilityMultiplier = 1.5
+	#Hunger exhaustion per mined stone block, used instead of SurvivalBreaking.exhaustionPerBlock (4.0 exhaustion = 1 food point).
+	#Scaled per block like the cooldown: softer blocks cost less, harder ones up to twice this; better tools a little less.
+	# Default: 0.01
+	# Range: 0.0 ~ 1.0
+	exhaustionPerBlock = 0.01
+	#A balanced operation is refused while the player's food level (0-20, two per shank) is below this. 0 = never refused.
+	# Default: 6
+	# Range: 0 ~ 20
+	minFoodLevel = 6
+	#Percent the Building Upgrade of Sophisticated Backpacks takes off the time per tier (tier 5 with 5: 25 % shorter).
+	# Default: 5
+	# Range: 0 ~ 20
+	upgradeReductionPercentPerTier = 5
+
+#Progressive breaking (balanced breaking, see BalancedBreaking2): how long a mass break takes while its blocks
+#break, how many blocks break per tick, and how much better tools shorten it. Nothing is locked afterwards.
+[BreakPacing]
+	#Ticks (1/20 s) each mined block adds to the operation. A stone block counts 1; a block counts its hardness / 1.5,
+	#at least 0.1 and at most 3 (dirt about 0.33, deepslate 2, obsidian 3), less the tool reduction. Example with the
+	#defaults and an iron pickaxe: 64 stone about 1.9 s, 512 stone about 14.5 s, 2048 stone about 58 s.
+	# Default: 0.6
+	# Range: 0.0 ~ 100.0
+	ticksPerUnit = 0.6
+	#Longest time one operation takes, in seconds; larger ones break faster.
+	# Default: 60
+	# Range: 0 ~ 3600
+	maxSeconds = 60
+	#Most blocks one operation breaks per tick.
+	# Default: 32
+	# Range: 1 ~ 4096
+	maxBlocksPerTickPerJob = 32
+	#Most blocks all running operations of the server break per tick together, shared in turn.
+	# Default: 256
+	# Range: 1 ~ 65536
+	maxBlocksPerTickServer = 256
+	#Percent a tool takes off each block's time and hunger per doubling of its mining speed (Efficiency included)
+	#above a stone pickaxe: with 10, iron about 6 %, diamond 10 %, netherite 12 %, netherite with Efficiency V about 31 %.
+	# Default: 10
+	# Range: 0 ~ 100
+	toolReductionPercentPerDoubling = 10
+	#Most a fast tool takes off each block's time and hunger, in percent.
+	# Default: 40
+	# Range: 0 ~ 90
+	maxToolReductionPercent = 40
+
+[Admin]
+	#Permission level (0-4, 2 = operators) a player needs to change the server config in game: with /ebe config and the Server Settings screen.
+	#This option itself can only be changed by level 4 or from the server console.
+	# Default: 2
+	# Range: 0 ~ 4
+	configPermissionLevel = 2
+
+[Version]
+	#Internal: the config format version. Do not change.
+	# Default: 0
+	# Range: 0 ~ 1000
+	configVersion = 7

@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "says": "Where moon moths come by themselves, and what they lay (knowledge/gameplay/textiles-moon-silk.md). Every number is a placeholder. Distances are in blocks, times in ticks. By night one try for each player every so often, on the surface of a biome of the tag faetouched:moon_moth_woods, until so many are about them. moon: the grade of the eggs by the moon they are laid under, from the full moon on, the new moon fifth. eggs: the fewest and the most at one laying. leave_at needs a restart, the rest /reload.",
+  "appears": true,
+  "most": 3,
+  "every": 200,
+  "nearest": 16,
+  "farthest": 32,
+  "leave_at": 96,
+  "eggs": [
+    2,
+    4
+  ],
+  "moon": [
+    "fine",
+    "plain",
+    "plain",
+    "plain",
+    "poor",
+    "plain",
+    "plain",
+    "plain"
+  ]
+}

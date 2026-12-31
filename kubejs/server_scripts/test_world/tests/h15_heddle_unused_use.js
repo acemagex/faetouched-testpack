@@ -17,9 +17,10 @@
 //   rate              the 11th report in one second is dropped (input.unused_use_per_second is 10)
 var TEST_WORLD_TESTS = typeof TEST_WORLD_TESTS == 'undefined' ? {} : TEST_WORLD_TESTS
 
+// Only under the switch H15 needs to run at all: in an ordinary game the list would grow with every idle right-click.
 var H15_SEEN = { list: [] }
 try {
-  NativeEvents.onEvent(Java.loadClass('dev.acemagex.heddle.api.UnusedUseEvent'), function (e) {
+  if (Java.loadClass('java.lang.Boolean').getBoolean('heddle.test')) NativeEvents.onEvent(Java.loadClass('dev.acemagex.heddle.api.UnusedUseEvent'), function (e) {
     var note = e.note(Java.loadClass('net.minecraft.resources.ResourceLocation').fromNamespaceAndPath('heddle', 'test_note'))
     H15_SEEN.list.push({ hit: String(e.getHit().getType()), whileMining: e.whileMining(), note: note.isPresent() ? Number(note.getAsLong()) : -1 })
   })

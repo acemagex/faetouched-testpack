@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 5,
+  "difficulty": 7,
+  "plot": 8,
+  "water": 50,
+  "growth": 35,
+  "hardiness": 3,
+  "fertility": 75,
+  "mana": 10,
+  "wilt": 30,
+  "model": "suncurl"
+}

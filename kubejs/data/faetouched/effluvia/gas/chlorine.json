@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "cloud": "faetouched:chlorine_cloud",
+  "fluid": "faetouched:chlorine",
+  "density": 3000,
+  "interval": 1,
+  "effects": [
+    {
+      "effect": "minecraft:poison",
+      "seconds": 4,
+      "amplifier": 1
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "order": 310,
+  "gas": "faetouched:carbon_dioxide",
+  "with": [
+    {
+      "block": "#minecraft:crops",
+      "growing": true
+    },
+    {
+      "block": "agricraft:crop",
+      "growing": true
+    }
+  ],
+  "chance": 0.2,
+  "consume": 0,
+  "result": {
+    "tick": 1
+  },
+  "rig": {
+    "block": "minecraft:wheat",
+    "floor": "minecraft:farmland",
+    "expect": "the Wheat Crops grow faster than wheat outside, but only in light 9 or more (daylight or a torch)"
+  }
+}

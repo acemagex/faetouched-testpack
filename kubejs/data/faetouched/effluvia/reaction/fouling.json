@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "order": 160,
+  "gas": "faetouched:rime",
+  "with": [
+    {
+      "gas": "faetouched:reek"
+    }
+  ],
+  "chance": 0.25,
+  "consume": 1,
+  "consume_other": 1,
+  "burst": {
+    "particle": "minecraft:white_ash",
+    "count": 8
+  }
+}

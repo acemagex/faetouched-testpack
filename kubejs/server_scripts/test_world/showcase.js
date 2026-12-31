@@ -200,6 +200,7 @@ ItemEvents.entityInteracted('minecraft:shears', function (event) {
   if (player == null || target == null || !scInLab(player.level)) return
   if (String(TwRegistries.ENTITY_TYPE.getKey(target.getEntityType())) != 'minecraft:sheep') return
   if (!Qualia.isStored(target, SC_V)) return
+  var sheared = false
   try {
     if (typeof target.isSheared == 'function' && target.isSheared()) {
       scTell(player, 'This sheep has already been sheared — wait for its wool to regrow or shear another.')
@@ -215,10 +216,11 @@ ItemEvents.entityInteracted('minecraft:shears', function (event) {
     if (typeof target.setSheared == 'function') target.setSheared(true)
     player.give(wool)
     scTell(player, 'Sheared 2 graded wool (' + scSayQualia(wool) + '). Carry it to Station 6 (The Tailor\'s Loom)!')
-    event.cancel()
+    sheared = true
   } catch (err) {
     console.error('[showcase] shearing sheep failed: ' + err)
   }
+  if (sheared) event.cancel()   // outside the try: cancel() ends the handler by throwing, and the catch would swallow it
 })
 
 // --- Loot table rolling helper (Stations 7 & 8) ---
@@ -462,6 +464,7 @@ BlockEvents.rightClicked(function (e) {
   var level = e.level
   var server = level.getServer()
   var held = e.item
+  var used = false   // the click worked a station: cancelled after the try, since cancel() ends the handler by throwing
 
   try {
     // Station 2: blending levers & reset button
@@ -473,8 +476,8 @@ BlockEvents.rightClicked(function (e) {
       scTell(player, 'Blending vat reset to 2,000 mB Pure Moonwater (Purity 90%, moonlit, strong_ward).')
       return
     }
-    if (scSamePos(pos, SC_POS.s2AlembicPure)) { scRunAlembic(level, player, SC_POS.s2PureTank, held); e.cancel(); return }
-    if (scSamePos(pos, SC_POS.s2AlembicTurbid)) { scRunAlembic(level, player, SC_POS.s2TurbidTank, held); e.cancel(); return }
+    if (scSamePos(pos, SC_POS.s2AlembicPure)) { scRunAlembic(level, player, SC_POS.s2PureTank, held); used = true }
+    if (scSamePos(pos, SC_POS.s2AlembicTurbid)) { scRunAlembic(level, player, SC_POS.s2TurbidTank, held); used = true }
 
     // Station 4: Sundial lever & Quench anvils
     if (scSamePos(pos, SC_POS.s4SundialLev) || scSamePos(pos, SC_POS.s7TimeLev)) {
@@ -484,8 +487,8 @@ BlockEvents.rightClicked(function (e) {
       scTell(player, 'Time shifted to ' + (toNight ? 'MIDNIGHT (18000)' : 'NOON (6000)') + '. Hover your moonlit blade or dispense a quarry to see the difference!')
       return
     }
-    if (scSamePos(pos, SC_POS.s4FaeAnvil)) { scRunQuench(level, player, SC_POS.s4FaeAnvil, SC_POS.s4FaeTank, held); e.cancel(); return }
-    if (scSamePos(pos, SC_POS.s4IronAnvil)) { scRunQuench(level, player, SC_POS.s4IronAnvil, SC_POS.s4IronTank, held); e.cancel(); return }
+    if (scSamePos(pos, SC_POS.s4FaeAnvil)) { scRunQuench(level, player, SC_POS.s4FaeAnvil, SC_POS.s4FaeTank, held); used = true }
+    if (scSamePos(pos, SC_POS.s4IronAnvil)) { scRunQuench(level, player, SC_POS.s4IronAnvil, SC_POS.s4IronTank, held); used = true }
 
     // Station 7: Weather & Hunter Rank levers
     if (scSamePos(pos, SC_POS.s7WeatherLev)) {
@@ -505,7 +508,7 @@ BlockEvents.rightClicked(function (e) {
     }
 
     // Station 8: Offering Pedestal & Mortality Bell
-    if (scSamePos(pos, SC_POS.s8Pedestal)) { scSummonSentinel(server, level, player, held); e.cancel(); return }
+    if (scSamePos(pos, SC_POS.s8Pedestal)) { scSummonSentinel(server, level, player, held); used = true }
     if (scSamePos(pos, SC_POS.s8Bell)) {
       if (!Qualia.isStored(player, SC_V) && !Qualia.isStored(player, SC_M)) {
         scTell(player, 'You carry no showcase vigour or marks yet — drink a Station 2 Moonlit Draught first, then ring this bell to watch Vigour halve and Marks clear on respawn!')
@@ -515,19 +518,19 @@ BlockEvents.rightClicked(function (e) {
       player.persistentData.putString('showcase_before_vigour', Qualia.isStored(player, SC_V) ? Qualia.written(player, SC_V) : 'none')
       player.persistentData.putString('showcase_before_marks', Qualia.isStored(player, SC_M) ? Qualia.written(player, SC_M) : 'none')
       server.runCommandSilent('kill ' + player.getGameProfile().getName())
-      e.cancel()
-      return
+      used = true
     }
   } catch (err) {
     console.error('[showcase] right-click handler failed: ' + err)
   }
+  if (used) e.cancel()
 })
 
 // --- Courtyard Builder (/testworld showcase) ---
 
 function scLabel(server, x, y, z, text) {
   twCmd(server, SC_DIM, 'summon minecraft:text_display ' + (x + 0.5) + ' ' + y + ' ' + (z + 0.5)
-    + ' {billboard:"center",Tags:["showcase_entity"],text:\'"' + text.replace(/"/g, '') + '"\'}')
+    + ' {billboard:"center",alignment:"center",Tags:["showcase_entity"],text:\'"' + text.replace(/"/g, '') + '"\'}')
 }
 
 function scSet(server, x, y, z, block) {
@@ -756,8 +759,8 @@ function scPopulate(server, level) {
   scSummonAnimal(level, 'minecraft:cow', X + 43, Y, Z - 9, { 'faetouched:showcase_marks': ['cold_iron'], 'faetouched:showcase_vigour': 1.5 })
   scSummonAnimal(level, 'minecraft:sheep', X + 47, Y, Z - 7, { 'faetouched:showcase_marks': ['moonlit'], 'faetouched:showcase_vigour': 9.0 })
   scSummonAnimal(level, 'minecraft:sheep', X + 49, Y, Z - 9, { 'faetouched:showcase_marks': ['cold_iron'], 'faetouched:showcase_vigour': 1.5 })
-  if (Platform.isLoaded('alexsmobs')) {
-    scSummonAnimal(level, 'alexsmobs:bison', X + 53, Y, Z - 7, { 'faetouched:showcase_marks': ['silvered', 'moonlit'], 'faetouched:showcase_vigour': 8.5 })
+  if (Platform.isLoaded('twilightforest')) {
+    scSummonAnimal(level, 'twilightforest:deer', X + 53, Y, Z - 7, { 'faetouched:showcase_marks': ['silvered', 'moonlit'], 'faetouched:showcase_vigour': 8.5 })
   }
   scPutChest(level, X + 45, Y, Z - 3, [
     scItem('minecraft:wheat', 32, null),

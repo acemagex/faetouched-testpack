@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "of": {
+    "head": "axe",
+    "haft": [
+      "short",
+      "long"
+    ],
+    "joint": [
+      "wedge",
+      "glue"
+    ]
+  },
+  "may_have": {
+    "wrap": "cloth"
+  },
+  "makes": "faetouched:haft_axe"
+}

@@ -1,0 +1,7 @@
+{
+  "match": {
+    "type": "faetouched:sheerie",
+    "flags": { "is_sprinting": true }
+  },
+  "luminance": 13
+}

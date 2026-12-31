@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "quale": "faetouched:h11_coat",
+  "on": { "entities": ["twilightforest:deer"] },
+  "tint": [ { "when": { "has": "silver" }, "colour": "#E040C0" } ],
+  "overlays": [ { "when": { "has": "moonlit" }, "texture": "faetouched:textures/entity/h11_deer_moonlit.png", "render": "emissive" } ]
+}

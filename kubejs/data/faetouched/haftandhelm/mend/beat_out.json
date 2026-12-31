@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "name": "Beating out dents",
+  "where": "bench",
+  "parts": "faetouched:plate",
+  "with": "minecraft:cobblestone",
+  "to": "smooth",
+  "takes": 6,
+  "grinds": 0.02,
+  "mark": {
+    "id": "hammered",
+    "name": "hammer marks"
+  },
+  "sound": "minecraft:block.anvil.hit"
+}

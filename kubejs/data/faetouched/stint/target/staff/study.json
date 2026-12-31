@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "kind": "heddle:block",
+  "blocks": "faetouched:cantrip_study",
+  "floor": "none",
+  "session": {
+    "idle_ticks": 600
+  },
+  "sequence": "faetouched:staff/study"
+}

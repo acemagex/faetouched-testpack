@@ -1,0 +1,15 @@
+{
+  "condition": "minecraft:all_of",
+  "terms": [
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -1,
+      "predicate": { "block": { "blocks": "#faetouched:deep_mud" } }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -2,
+      "predicate": { "block": { "blocks": "#faetouched:deep_mud" } }
+    }
+  ]
+}

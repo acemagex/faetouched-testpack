@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_axe_head",
+  "place": "head",
+  "shape": "axe",
+  "parts": {
+    "edge": "faetouched:edge"
+  },
+  "sound": "minecraft:block.chain.place"
+}

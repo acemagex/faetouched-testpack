@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "order": 180,
+  "gas": "faetouched:bog_miasma",
+  "with": [
+    {
+      "block": "#minecraft:fire"
+    },
+    {
+      "block": "#minecraft:campfires",
+      "state": {
+        "lit": true
+      }
+    },
+    {
+      "block": "#minecraft:candles",
+      "state": {
+        "lit": true
+      }
+    },
+    {
+      "fluid": "#minecraft:lava"
+    }
+  ],
+  "chance": 0.5,
+  "consume": "all",
+  "result": {
+    "gas": "faetouched:carbon_dioxide",
+    "layers": "same"
+  },
+  "burst": {
+    "particle": "minecraft:flame",
+    "count": 8
+  },
+  "rig": {
+    "block": "minecraft:fire",
+    "floor": "minecraft:netherrack"
+  }
+}

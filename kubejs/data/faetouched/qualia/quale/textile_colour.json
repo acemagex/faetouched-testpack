@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "shape": {
+    "type": "levels",
+    "steps": [
+      "raw",
+      "white"
+    ]
+  },
+  "default": "raw",
+  "carriers": [
+    "item"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "stacking": "refresh",
+  "duration": 30,
+  "controls": [
+    "root",
+    "silence"
+  ],
+  "groups": [
+    "cantrip:immobilize",
+    "cantrip:silence"
+  ]
+}

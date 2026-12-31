@@ -1,0 +1,13 @@
+{
+  "note": "What the placeholder hound's clips and paces are. Its clips' ticks and marks count the 2 they are blended in for: assets/faetouched/animations/entity/hound.animation.json. The bite carries at the run's pace; the one from standing is the same without its run, and carries nothing. front is half as wide as its model, seen from before it: what must be hidden as it comes up.",
+  "paces": { "still": 0, "walk": 0.1, "run": 0.32 },
+  "boxes": { "standing": [0.8, 0.95] },
+  "front": [0, 0.1875],
+  "way": { "dives": 4 },
+  "clips": {
+    "bite": { "ticks": 20, "marks": { "snap": 12, "snap_end": 14 }, "carries": 0.32 },
+    "bite_standing": { "ticks": 20, "marks": { "snap": 12, "snap_end": 14 } },
+    "feint": { "ticks": 16, "marks": {} },
+    "howl": { "ticks": 42, "marks": {} }
+  }
+}

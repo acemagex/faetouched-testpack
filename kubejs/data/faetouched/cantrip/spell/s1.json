@@ -26,5 +26,18 @@
         "piece": "cantrip:damage"
       }
     ]
+  },
+  "look": {
+    "cast": {
+      "sound": {
+        "id": "minecraft:item.firecharge.use",
+        "volume": 0.6,
+        "pitch": 1.2
+      }
+    },
+    "travel": {
+      "effect": "faetouched:cantrip_flame",
+      "item": "minecraft:blaze_powder"
+    }
   }
 }

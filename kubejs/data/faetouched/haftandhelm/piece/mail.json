@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_mail",
+  "place": "outer",
+  "shape": "outer",
+  "parts": {
+    "mail": "faetouched:mail",
+    "rust": "faetouched:rust"
+  },
+  "attributes": {
+    "minecraft:generic.armor": 2
+  },
+  "against": {
+    "#minecraft:is_projectile": 0.1
+  },
+  "out_with": "minecraft:flint",
+  "sound": "minecraft:item.armor.equip_chain"
+}

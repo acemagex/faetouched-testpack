@@ -13,16 +13,20 @@
 		"value": 10
 	},
 	"enableDoors": {
-		"//": "When enables, the mod works with double doors.",
+		"//": "When enabled, the mod works with double doors.",
 		"value": true
 	},
 	"enableFenceGates": {
-		"//": "When enables, the mod works with double fence gates.",
+		"//": "When enabled, the mod works with double fence gates.",
 		"value": false
 	},
 	"enableTrapdoors": {
-		"//": "When enables, the mod works with double trapdoors.",
+		"//": "When enabled, the mod works with double trapdoors.",
 		"value": false
+	},
+	"enableRedstoneOpening": {
+		"//": "Whether buttons, levers and pressure plates also open the partner doors of the door they power.",
+		"value": true
 	},
 	"doorBlockBlacklist": {
 		"//": "A comma separated list of block ids the mod ignores, so they keep opening one at a time. Works for doors, trapdoors and fence gates. For example 'create:andesite_door,supplementaries:gold_door'.",

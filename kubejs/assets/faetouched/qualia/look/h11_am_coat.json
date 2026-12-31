@@ -1,6 +1,0 @@
-{
-  "format": 1,
-  "quale": "faetouched:h11_coat",
-  "on": { "entities": ["alexsmobs:kangaroo", "alexsmobs:tiger"] },
-  "tint": [ { "when": { "has": "silver" }, "colour": "#E040C0" } ]
-}

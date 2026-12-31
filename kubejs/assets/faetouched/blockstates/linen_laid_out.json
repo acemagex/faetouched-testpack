@@ -1,0 +1,79 @@
+{
+  "variants": {
+    "layers=0": {
+      "model": "faetouched:block/linen_laid_out"
+    },
+    "layers=1,stands=too_little": {
+      "model": "faetouched:block/linen_laid_out_1"
+    },
+    "layers=1,stands=right": {
+      "model": "faetouched:block/linen_laid_out_white_1"
+    },
+    "layers=1,stands=too_much": {
+      "model": "faetouched:block/linen_laid_out_1"
+    },
+    "layers=2,stands=too_little": {
+      "model": "faetouched:block/linen_laid_out_2"
+    },
+    "layers=2,stands=right": {
+      "model": "faetouched:block/linen_laid_out_white_2"
+    },
+    "layers=2,stands=too_much": {
+      "model": "faetouched:block/linen_laid_out_2"
+    },
+    "layers=3,stands=too_little": {
+      "model": "faetouched:block/linen_laid_out_3"
+    },
+    "layers=3,stands=right": {
+      "model": "faetouched:block/linen_laid_out_white_3"
+    },
+    "layers=3,stands=too_much": {
+      "model": "faetouched:block/linen_laid_out_3"
+    },
+    "layers=4,stands=too_little": {
+      "model": "faetouched:block/linen_laid_out_4"
+    },
+    "layers=4,stands=right": {
+      "model": "faetouched:block/linen_laid_out_white_4"
+    },
+    "layers=4,stands=too_much": {
+      "model": "faetouched:block/linen_laid_out_4"
+    },
+    "layers=5,stands=too_little": {
+      "model": "faetouched:block/linen_laid_out_5"
+    },
+    "layers=5,stands=right": {
+      "model": "faetouched:block/linen_laid_out_white_5"
+    },
+    "layers=5,stands=too_much": {
+      "model": "faetouched:block/linen_laid_out_5"
+    },
+    "layers=6,stands=too_little": {
+      "model": "faetouched:block/linen_laid_out_6"
+    },
+    "layers=6,stands=right": {
+      "model": "faetouched:block/linen_laid_out_white_6"
+    },
+    "layers=6,stands=too_much": {
+      "model": "faetouched:block/linen_laid_out_6"
+    },
+    "layers=7,stands=too_little": {
+      "model": "faetouched:block/linen_laid_out_7"
+    },
+    "layers=7,stands=right": {
+      "model": "faetouched:block/linen_laid_out_white_7"
+    },
+    "layers=7,stands=too_much": {
+      "model": "faetouched:block/linen_laid_out_7"
+    },
+    "layers=8,stands=too_little": {
+      "model": "faetouched:block/linen_laid_out_8"
+    },
+    "layers=8,stands=right": {
+      "model": "faetouched:block/linen_laid_out_white_8"
+    },
+    "layers=8,stands=too_much": {
+      "model": "faetouched:block/linen_laid_out_8"
+    }
+  }
+}

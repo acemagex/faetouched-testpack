@@ -1,13 +1,13 @@
 name = "Easy Model Entities"
-filename = "easy_model_entities-neoforge-1.21.1-2.7.0.jar"
+filename = "easy_model_entities-neoforge-1.21.1-2.8.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ngLoLP1P/versions/vfsy0lQw/easy_model_entities-neoforge-1.21.1-2.7.0.jar"
+url = "https://cdn.modrinth.com/data/ngLoLP1P/versions/CR5edmdb/easy_model_entities-neoforge-1.21.1-2.8.0.jar"
 hash-format = "sha512"
-hash = "b93292396b0946f76dc0793b6c816d27ba52ac51aa5e290a831ecc41756d85cb8d386f93072ef92de6a10455fb7a7cf95b04fc88c9a2a513d331287d710732b7"
+hash = "e75babd9d832c534324a073d1eccd8ee523830217d695d7b4809787efb713abcc91f96b449c1026939b061b24ef1db63f178c920a9897deb884ae2b6aef0b8b1"
 
 [update]
 [update.modrinth]
 mod-id = "ngLoLP1P"
-version = "vfsy0lQw"
+version = "CR5edmdb"

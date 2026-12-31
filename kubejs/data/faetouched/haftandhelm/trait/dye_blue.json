@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "name": "haft.faetouched.trait.dye_blue",
+  "when": {
+    "type": "qualia:quale_is",
+    "quale": "faetouched:haft_dye",
+    "has": "blue",
+    "carrier": "item"
+  },
+  "attributes": {
+    "minecraft:generic.oxygen_bonus": 1,
+    "minecraft:generic.water_movement_efficiency": {
+      "type": "curve",
+      "input": {
+        "type": "qualia:quale",
+        "quale": "faetouched:haft_cloth",
+        "carrier": "item"
+      },
+      "points": [
+        [
+          1,
+          0.1
+        ],
+        [
+          3,
+          0.3
+        ]
+      ]
+    }
+  }
+}

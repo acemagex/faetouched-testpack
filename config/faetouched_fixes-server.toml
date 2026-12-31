@@ -1,0 +1,44 @@
+#Flight on open wings: Icarus' wings, the elytra and whatever else glides. Speeds are blocks a second.
+#For a small player every number is as much smaller as they fall more slowly.
+#A change holds at once, for everybody. Operators change the first four with /faetouched_flight as well.
+[flight]
+	#How fast Icarus' wings fly while they hold their height, forward held. The whole flight follows, since gravity and every push
+	#are cut alike: looking straight ahead one glides 1.6 times as fast, and an elytra 1.2 times.
+	#25.2 leaves flight as it is without this, but for the limits below.
+	# Default: 12.6
+	# Range: 1.0 ~ 25.2
+	speed = 12.6
+	#The most ahead, in level flight and on every slant. This is what bounds how fast new land must be made.
+	#1000 is as good as no limit, here and below.
+	# Default: 20.0
+	# Range: 1.0 ~ 1000.0
+	level = 20.0
+	#The most straight down.
+	# Default: 30.0
+	# Range: 1.0 ~ 1000.0
+	dive = 30.0
+	#The most straight up.
+	# Default: 8.0
+	# Range: 1.0 ~ 1000.0
+	climb = 8.0
+	#From which share of the limit the air begins to hold. Nearer to 1 it is felt later and harder.
+	# Default: 0.75
+	# Range: 0.0 ~ 0.99
+	begins = 0.75
+	#Which share of what is over the limit goes in each tick, after a dive or with wings opened in a fall.
+	#0.05 halves it in 0.7 seconds.
+	# Default: 0.05
+	# Range: 0.001 ~ 1.0
+	loses = 0.05
+
+#What a server does about a player whose own game holds to other numbers: it sets them back, as the game does with
+#whoever moves too quickly. Whoever opened their own world to others is trusted.
+[server]
+	#How many seconds of flight at the limit may arrive at once, after a connection has stood still.
+	# Default: 5.0
+	# Range: 1.0 ~ 60.0
+	patience = 5.0
+	#How much faster than the limit somebody may be for good, as a factor.
+	# Default: 1.1
+	# Range: 1.0 ~ 10.0
+	spare = 1.1

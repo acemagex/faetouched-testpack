@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_pickaxe_head",
+  "place": "head",
+  "shape": "pick",
+  "parts": {
+    "edge": "faetouched:edge"
+  },
+  "sound": "minecraft:block.chain.place"
+}

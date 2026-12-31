@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "particles": [
+    {
+      "particle": {
+        "type": "minecraft:crit"
+      },
+      "count": 30,
+      "spread": 0.4,
+      "speed": 0.3
+    },
+    {
+      "particle": {
+        "type": "minecraft:flash"
+      },
+      "count": 1,
+      "spread": 0,
+      "speed": 0
+    }
+  ]
+}

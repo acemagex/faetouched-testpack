@@ -1,0 +1,150 @@
+{
+  "format": 1,
+  "at": [
+    "faetouched:spinning_wheel"
+  ],
+  "takes": "faetouched:flax_tow",
+  "stages": [
+    {
+      "name": "loose",
+      "doses": [
+        {
+          "name": "twist",
+          "gains": [
+            {
+              "add": 1,
+              "when": {
+                "spin": "any"
+              }
+            }
+          ],
+          "right": {
+            "min": 80
+          }
+        }
+      ],
+      "goes": {
+        "right": "coarse"
+      }
+    },
+    {
+      "name": "coarse",
+      "doses": [
+        {
+          "name": "twist",
+          "gains": [
+            {
+              "add": 1,
+              "when": {
+                "spin": "any"
+              }
+            }
+          ],
+          "right": {
+            "min": 80
+          }
+        }
+      ],
+      "goes": {
+        "right": "snapped"
+      },
+      "lift": {
+        "too_little": {
+          "item": "faetouched:linen_thread",
+          "run": {
+            "type": "sequence",
+            "outcomes": [
+              {
+                "type": "qualia:set_quale_from_number",
+                "quale": "faetouched:textile_grade",
+                "carrier": "item",
+                "number": {
+                  "type": "qualia:quale",
+                  "quale": "faetouched:textile_grade",
+                  "carrier": "item"
+                }
+              },
+              {
+                "type": "qualia:set_quale_from_number",
+                "quale": "faetouched:textile_quality",
+                "carrier": "item",
+                "number": {
+                  "type": "qualia:quale",
+                  "quale": "faetouched:textile_quality",
+                  "carrier": "item"
+                }
+              },
+              {
+                "type": "qualia:set_quale",
+                "quale": "faetouched:textile_grain",
+                "value": "coarse"
+              }
+            ]
+          }
+        },
+        "right": {
+          "item": "faetouched:linen_thread",
+          "run": {
+            "type": "sequence",
+            "outcomes": [
+              {
+                "type": "qualia:set_quale_from_number",
+                "quale": "faetouched:textile_grade",
+                "carrier": "item",
+                "number": {
+                  "type": "qualia:quale",
+                  "quale": "faetouched:textile_grade",
+                  "carrier": "item"
+                }
+              },
+              {
+                "type": "qualia:set_quale_from_number",
+                "quale": "faetouched:textile_quality",
+                "carrier": "item",
+                "number": {
+                  "type": "qualia:quale",
+                  "quale": "faetouched:textile_quality",
+                  "carrier": "item"
+                }
+              },
+              {
+                "type": "qualia:set_quale",
+                "quale": "faetouched:textile_grain",
+                "value": "coarse"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "snapped",
+      "shows": "too_much",
+      "lift": {
+        "right": {
+          "item": "faetouched:flax_tow",
+          "run": {
+            "type": "sequence",
+            "outcomes": [
+              {
+                "type": "qualia:set_quale_from_number",
+                "quale": "faetouched:textile_grade",
+                "carrier": "item",
+                "number": {
+                  "type": "qualia:quale",
+                  "quale": "faetouched:textile_grade",
+                  "carrier": "item"
+                }
+              },
+              {
+                "type": "qualia:set_quale",
+                "quale": "faetouched:textile_quality",
+                "value": "poor"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

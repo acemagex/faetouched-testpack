@@ -2,7 +2,8 @@
 // release. It checks from the log what no eye needs to judge: that client scripts get the read-only Qualia object (L1),
 // and what it reads on H11's mobs. A session reads the lines afterwards in minecraft/logs/latest.log ("[H11 client]").
 // It writes nothing and draws nothing: every 40 ticks it looks at the loaded entities and logs, once per entity per launch,
-// what the read-only object answers for each mob carrying an H11 value (at most 16 lines).
+// what the read-only object answers for each mob carrying an H11 value (at most 16 lines). Only in the test world's lab, where
+// H11 places its mobs: in any other world it would ask about every loaded entity every two seconds and never be done.
 var H11_SEEN = {}
 var h11Lines = 0
 var h11Ticks = 0
@@ -13,7 +14,7 @@ ClientEvents.tick(function (event) {
   if (typeof Qualia === 'undefined' || h11Lines >= 16) return
   if (++h11Ticks % 40 != 0) return
   var level = Client.level
-  if (!level || !Client.player) return
+  if (!level || !Client.player || String(level.getDimension()) != 'faetouched:testlab') return
   var it = level.entitiesForRendering().iterator()
   while (it.hasNext() && h11Lines < 16) {
     var e = it.next()

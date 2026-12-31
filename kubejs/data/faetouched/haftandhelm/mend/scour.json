@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "name": "Scouring",
+  "where": "hand",
+  "parts": "faetouched:rust",
+  "with": "faetouched:haft_rag",
+  "to": "bright",
+  "takes": 60,
+  "sound": "minecraft:item.brush.brushing.generic"
+}

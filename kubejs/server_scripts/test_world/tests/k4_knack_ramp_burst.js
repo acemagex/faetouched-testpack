@@ -108,6 +108,9 @@ TEST_WORLD_TESTS['K4'] = {
     var BURST = id('faetouched:k_burst')
     var stone = Blocks.STONE.defaultBlockState()
     var near = new BlockPos(72, 150, 0)
+    // what the stand-in mines: a real block, as a client never begins at air, and since Knack 0.4.3 a block that breaks at
+    // once (air does) is one tick of mining. Its swing needs no posting: a stand-in's count of ticks since one stays at 0
+    var rock = new BlockPos(72, 150, 1)
     var tick = 300000
 
     // a clean start for a stand-in: a posted death ends its runs, clears its data (Knack) and forgets its streaks (the
@@ -120,7 +123,8 @@ TEST_WORLD_TESTS['K4'] = {
       fake.setItemInHand(InteractionHand.MAIN_HAND, ItemStack.EMPTY)
       NeoForge.EVENT_BUS.post(new PlayerTickPost(fake))
     }
-    K4_END = function () { clean(rampPlayer); clean(burstPlayer) }
+    K4_END = function () { clean(rampPlayer); clean(burstPlayer); level.setBlock(rock, Blocks.AIR.defaultBlockState(), 3) }
+    level.setBlock(rock, stone, 3)
     rampPlayer.setPos(72.5, 150, 2.5)
     burstPlayer.setPos(76.5, 150, 2.5)
     clean(rampPlayer)
@@ -182,14 +186,14 @@ TEST_WORLD_TESTS['K4'] = {
       var fake = rampPlayer
       hold(fake, grant('faetouched:k_ramp'))
       postTick(fake)
-      click(fake, Action.START, near)
+      click(fake, Action.START, rock)
       ticks(fake, 6, null, function () {
-        click(fake, Action.ABORT, near)
+        click(fake, Action.ABORT, rock)
         var barAtRelease = clientBar(fake, RAMP)
         ticks(fake, 18, null, function () {
           var held = serverStep(fake, RAMP)
           var barHeld = clientBar(fake, RAMP)
-          click(fake, Action.START, near)
+          click(fake, Action.START, rock)
           ticks(fake, 8, null, function () {
             check('ramp stalls', function () {
               var s = serverStep(fake, RAMP)
@@ -197,7 +201,7 @@ TEST_WORLD_TESTS['K4'] = {
               return close(held, 1) && close(s, 1.5) && barAtRelease > 0 && barHeld == barAtRelease && bar > barHeld
                 ? true : 'after 6 ticks mined and 18 not: ' + held + ', after 8 more mined: ' + s + ', bar ' + barAtRelease + ', ' + barHeld + ', ' + bar
             }, 'nothing builds while not mining (24 ticks passed, 10 needed for a step), and mining goes on from where it was')
-            click(fake, Action.ABORT, near)
+            click(fake, Action.ABORT, rock)
             bonusRow()
           })
         })
@@ -233,12 +237,12 @@ TEST_WORLD_TESTS['K4'] = {
       postTick(fake)
       var base = fake.getDigSpeed(stone, near)
       check('ramp skips a cancelled press', function () {
-        var ev = new LeftClick(fake, near, Direction.UP, Action.START)
+        var ev = new LeftClick(fake, rock, Direction.UP, Action.START)
         ev.setCanceled(true)
         NeoForge.EVENT_BUS.post(ev)
         return RampMining.streak(fake, RAMP).isEmpty() ? true : 'a streak began from a cancelled press'
       }, 'a START another listener cancelled (as a timed input\'s suppression does) starts no streak')
-      click(fake, Action.START, near)
+      click(fake, Action.START, rock)
       ticks(fake, 24, null, function () {
         check('ramp rises', function () {
           var s = serverStep(fake, RAMP)
@@ -270,8 +274,8 @@ TEST_WORLD_TESTS['K4'] = {
 
     function rampFall(fake, pick, base) {
       // back to the block, then let go: the grace window runs from the last tick mined, not from a late release (B-181)
-      click(fake, Action.START, near)
-      click(fake, Action.ABORT, near)
+      click(fake, Action.START, rock)
+      click(fake, Action.ABORT, rock)
       var fellAt = -1
       var atFall = null
       ticks(fake, 50, function (i) {
@@ -293,7 +297,7 @@ TEST_WORLD_TESTS['K4'] = {
     function rampWorn(fake) {
       var pick = hold(fake, grant('faetouched:k_ramp'))
       postTick(fake)
-      click(fake, Action.START, near)
+      click(fake, Action.START, rock)
       ticks(fake, 24, null, function () {
         var top = serverStep(fake, RAMP)
         pick.setDamageValue(pick.getMaxDamage() - 2)
@@ -319,7 +323,7 @@ TEST_WORLD_TESTS['K4'] = {
             fake.gameMode.changeGameModeForPlayer(GameType.SURVIVAL)
             return before > 1 && after == 0 ? true : 'modifier ' + before + ' in survival, ' + after + ' at the next tick in creative'
           }, 'a change to creative takes every Knack modifier off at the next tick, with no margin (the client allows none outside survival)')
-          click(fake, Action.ABORT, near)
+          click(fake, Action.ABORT, rock)
           // B-181: a bar saved with no streak behind it (a logout, a restart) is cleared at the next tick
           clean(fake)
           hold(fake, grant('faetouched:k_ramp'))

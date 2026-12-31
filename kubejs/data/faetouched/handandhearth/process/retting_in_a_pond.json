@@ -1,0 +1,182 @@
+{
+  "format": 1,
+  "at": [
+    "faetouched:retting_frame"
+  ],
+  "takes": "supplementaries:flax",
+  "away": "waits",
+  "stages": [
+    {
+      "name": "wetting",
+      "doses": [
+        {
+          "name": "soaked",
+          "gains": [
+            {
+              "add": 1,
+              "when": {
+                "water": "any"
+              }
+            }
+          ],
+          "right": {
+            "min": 200
+          }
+        }
+      ],
+      "goes": {
+        "right": "retting"
+      }
+    },
+    {
+      "name": "retting",
+      "doses": [
+        {
+          "name": "retted",
+          "gains": [
+            {
+              "add": 1,
+              "when": {
+                "water": "any"
+              }
+            }
+          ],
+          "right": {
+            "min": 24000
+          }
+        },
+        {
+          "name": "miasma",
+          "gains": [
+            {
+              "add": 0.025,
+              "when": {
+                "water": "any"
+              }
+            }
+          ],
+          "right": {
+            "max": 400
+          },
+          "gives_off": "faetouched:bog_miasma"
+        }
+      ],
+      "goes": {
+        "right": "loosened",
+        "too_much": "fouled"
+      },
+      "lift": {
+        "too_little": "refused",
+        "right": "refused",
+        "too_much": "refused"
+      },
+      "falls": [
+        {
+          "item": "faetouched:rotten_stalks"
+        }
+      ]
+    },
+    {
+      "name": "loosened",
+      "doses": [
+        {
+          "name": "rested",
+          "gains": [
+            {
+              "add": 1,
+              "when": {
+                "water": "any"
+              }
+            }
+          ],
+          "right": {
+            "min": 6000
+          }
+        }
+      ],
+      "goes": {
+        "right": "supple"
+      },
+      "lift": {
+        "too_little": {
+          "item": "faetouched:retted_flax",
+          "run": {
+            "type": "qualia:set_quale",
+            "quale": "faetouched:textile_grade",
+            "value": "plain"
+          }
+        },
+        "right": {
+          "item": "faetouched:retted_flax",
+          "run": {
+            "type": "qualia:set_quale",
+            "quale": "faetouched:textile_grade",
+            "value": "plain"
+          }
+        }
+      }
+    },
+    {
+      "name": "supple",
+      "doses": [
+        {
+          "name": "rested",
+          "gains": [
+            {
+              "add": 1,
+              "when": {
+                "water": "any"
+              }
+            }
+          ],
+          "right": {
+            "min": 6000
+          }
+        }
+      ],
+      "goes": {
+        "right": "slack"
+      },
+      "lift": {
+        "too_little": {
+          "item": "faetouched:retted_flax",
+          "run": {
+            "type": "qualia:set_quale",
+            "quale": "faetouched:textile_grade",
+            "value": "fine"
+          }
+        },
+        "right": {
+          "item": "faetouched:retted_flax",
+          "run": {
+            "type": "qualia:set_quale",
+            "quale": "faetouched:textile_grade",
+            "value": "fine"
+          }
+        }
+      }
+    },
+    {
+      "name": "slack",
+      "lift": {
+        "right": {
+          "item": "faetouched:retted_flax",
+          "run": {
+            "type": "qualia:set_quale",
+            "quale": "faetouched:textile_grade",
+            "value": "poor"
+          }
+        }
+      }
+    },
+    {
+      "name": "fouled",
+      "shows": "too_much",
+      "lift": {
+        "right": {
+          "item": "faetouched:rotten_stalks"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "note": "What the Leshy's clips and paces are, from assets/faetouched/gait/leshy.json (tools/test-leshy-moves.js holds the two together). Its boxes are those of startup_scripts/faetouched_leshy.js; steep is a flight it would outrun its own fall on at a sprint. The gore's ticks and marks count the 2 it is blended in for, those of the grab, its miss and the throw the 3; the gore carries at the sprint's pace. front is where its two legs are, seen from before it: hounds that it howls for come up behind one of them. way is what it does on a way of its own: the leap and the climb say what its script (server_scripts/faetouched_leshy_leap.js) offers, and from three blocks it would land hard.",
+  "paces": { "still": 0, "walk": 0.045297, "jog": 0.157572, "sprint": 0.350217 },
+  "boxes": { "upright": [1.9, 4.95], "hunched": [1.9, 4.5], "all_fours": [1.9, 3.4] },
+  "front": [0.25, 0.625],
+  "way": {
+    "drop": 2,
+    "leap": { "near": 8, "far": 16, "up": 5, "down": 8, "run": 1.2, "high": 4.95, "level": 2.9, "carried": 2.8, "gravity": 0.055, "ticks": 60, "ticks_a_block": 1.5 },
+    "climb": { "up": 3, "ticks": 70, "high": 4.95, "level": 3, "whole": 0.1 }
+  },
+  "steep": { "rise": 6, "within": 8, "level": 2, "ahead": 12 },
+  "clips": {
+    "land_feet": { "ticks": 32, "marks": {} },
+    "gore": { "ticks": 36, "marks": { "hook": 18, "hook_end": 22 }, "carries": 0.350217 },
+    "grab": { "ticks": 29, "marks": { "shut": 14, "up": 25 } },
+    "grab_miss": { "ticks": 20, "marks": {} },
+    "throw": { "ticks": 42, "marks": { "let_go": 19 } }
+  }
+}

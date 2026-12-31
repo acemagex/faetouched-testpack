@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_sword",
+  "parts": {
+    "edge": "faetouched:edge",
+    "hilt": "faetouched:hilt",
+    "finish": "faetouched:finish"
+  },
+  "abilities": [
+    "sword_dig",
+    "sword_sweep"
+  ]
+}

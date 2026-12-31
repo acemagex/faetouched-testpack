@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 2,
+  "difficulty": 5,
+  "plot": 6,
+  "water": 50,
+  "growth": 30,
+  "hardiness": 2,
+  "fertility": 60,
+  "mana": 8,
+  "wilt": 45,
+  "model": "moonbell"
+}

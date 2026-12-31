@@ -1,4 +1,4 @@
-// Spike B4, the small half left after the code reads (knowledge/proposals/systems-suite-spike.md, "Tier B, cut by the three
+// Spike B4, the small half left after the code reads (knowledge/archive/proposals/systems-suite-spike.md, "Tier B, cut by the three
 // rules"; prototypes/suite-spike/tier-b.md): can a server script read a data component type that a mod registers, by its
 // ID? KubeJS converts a string where a DataComponentType is expected (DataComponentWrapper.wrapType, a registry lookup);
 // what was never run is the call itself.

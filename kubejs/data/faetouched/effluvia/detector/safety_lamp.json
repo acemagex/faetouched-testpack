@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "item": "faetouched:safety_lamp",
+  "signals": {
+    "faetouched:firedamp": "blue",
+    "faetouched:carbon_dioxide": "gutter"
+  }
+}

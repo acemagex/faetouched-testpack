@@ -1,4 +1,4 @@
-// Spike A3 (knowledge/proposals/systems-suite-spike.md; prototypes/suite-spike/README.md; B-119 rerun with real
+// Spike A3 (knowledge/archive/proposals/systems-suite-spike.md; prototypes/suite-spike/README.md; B-119 rerun with real
 // qualia): does an ordinary recipe (with no carry rule) take raw iron carrying a real quale value (faetouched:a_purity)
 // and give a plain result?
 //   furnace: the real check, one furnace smelting one graded raw iron;

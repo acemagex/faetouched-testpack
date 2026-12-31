@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "name": "Hilt",
+  "states": [
+    {
+      "id": "tight",
+      "name": "tight",
+      "from": 0
+    },
+    {
+      "id": "loose",
+      "name": "loose",
+      "from": 120,
+      "fault": true,
+      "symptoms": {
+        "damage": 0.8,
+        "rattle": "minecraft:block.chain.step",
+        "sound": "minecraft:block.chain.place"
+      }
+    }
+  ],
+  "most": 160
+}

@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "name": "Gluing it again",
+  "where": "bench",
+  "parts": "faetouched:glue",
+  "with": "minecraft:slime_ball",
+  "to": "tight",
+  "takes": 3,
+  "uses": 1,
+  "sound": "minecraft:block.slime_block.place"
+}

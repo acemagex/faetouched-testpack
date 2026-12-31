@@ -2,7 +2,7 @@
 // pack script calls them, through KubeJS's own conversions ([x, y, z] to a position, a name to an enum constant, text
 // to an ID). Most IDs are passed as ResourceLocation objects, and one call in each of two rows (actions,
 // playerData) as text: the ID guard reads the main folder's dumps, so the text calls were written by a Node script once the IDs were confirmed on the branch
-// (knowledge/playbooks/knowledge-tools.md, "The ID guard"). The rows act through a stand-in player of
+// (knowledge/maintainer/knowledge-tools.md, "ID Guard & Command Checks"). The rows act through a stand-in player of
 // their own (the runner interleaves tests). The PlayerData row needs -Dheddle.test=true, which registers the
 // PlayerData test_data; without it that row says skipped.
 //   actions        Heddle.actions.mayTouch passes (an ID object and an ID as text); breakBlock with options collects

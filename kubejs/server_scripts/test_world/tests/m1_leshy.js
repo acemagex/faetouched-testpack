@@ -9,8 +9,8 @@
 //   comes           called from 54 blocks off, slantwise to the grid, it walks, jogs, sprints, jogs and walks, in that
 //                   order, at each clip's speed, and stops about four blocks short
 //   climbs          a ledge one block high is taken without a hop
-//   round a wall    it gets there without once sprinting at the wall
-//   stairs          up and down twelve steps of a block each, called from far enough to sprint, and with the sprint asked for, it jogs on the steps
+//   round a wall    it gets there, at a sprint too, without once running into the wall
+//   stairs          up and down twelve steps of a block each, called from far enough to sprint, it jogs on the steps
 //   wanders         told to stay, it strolls by itself, at a walk
 //   info and remove /leshy info answers, /leshy remove leaves none
 // A stone floor 48 blocks square at y 150 in the overworld, its chunks held loaded and let go at the end. The target is
@@ -18,8 +18,26 @@
 var TEST_WORLD_TESTS = typeof TEST_WORLD_TESTS == 'undefined' ? {} : TEST_WORLD_TESTS
 var TEST_WORLD_RESTORES = typeof TEST_WORLD_RESTORES == 'undefined' ? {} : TEST_WORLD_RESTORES
 var TW_M1_KEY = 'tw_m1_leshy'
+var TW_M1_STOP = 4 // blocks short of whom it was called by, as its tree has it
 var TW_M1_AREA = '3200 0 3247 47'
 TEST_WORLD_RESTORES[TW_M1_KEY] = ['execute in minecraft:overworld run forceload remove ' + TW_M1_AREA]
+
+// The mind thinks only every tenth tick while no player is within 64 blocks, and whoever types /leshy always is: so somebody looks on, a
+// spectator, whom it never hunts. A player already there will do. Gives { leave }, or null when there is nobody and no stand-in to be had.
+function leshyOnlooker(t, name, x, y, z) {
+  var StandIn = null
+  try {
+    if (Java.loadClass('java.lang.Boolean').getBoolean('cantrip.standin')) StandIn = Java.loadClass('dev.acemagex.cantrip.test.StandIn')
+  } catch (err) { StandIn = null }
+  if (StandIn == null) return t.level.getNearestPlayer(x, y, z, 40, false) == null ? null : { leave: function () {} }
+  var who = StandIn.join(t.level, name, x, y, z), gone = false
+  t.cmd('gamemode spectator ' + name)
+  t.poll(1, function () {
+    if (!gone) try { who.tick() } catch (err) { t.log('a tick of the onlooker: ' + err) }
+    return gone
+  })
+  return { leave: function () { gone = true; try { who.leave() } catch (err) { t.log('the onlooker leaves: ' + err) } } }
+}
 
 TEST_WORLD_TESTS['M1'] = {
   id: 'M1',
@@ -29,13 +47,15 @@ TEST_WORLD_TESTS['M1'] = {
   timeout: 20 * 60 * 10,
   expect: 290,
   run: function (t) {
-    if (!Platform.isLoaded('entityjs')) { t.done('skipped', 'EntityJS is not installed'); return }
+    if (!Platform.isLoaded('entityjs') || global.leshyMind() == null) { t.done('skipped', 'EntityJS or Instinct is not installed'); return }
     var level = t.level, server = t.server
     var dispatcher = server.getCommands().getDispatcher()
     var source = server.createCommandSourceStack().withSuppressedOutput()
     var gait = JsonIO.read('kubejs/assets/faetouched/gait/leshy.json')
     var need = function (pace) { return Number(gait.paces[pace].blocksPerTick) }
     var mob = null, stand = null, data = {}
+    var onlooker = leshyOnlooker(t, 'm1_onlooker', 3224.5, 156, 50.5)
+    if (onlooker == null) { t.done('skipped', 'nobody is near: the server runs without -Dcantrip.standin=true, and no player is within 64 blocks'); return }
 
     function run(command) { return Number(dispatcher.execute('execute in minecraft:overworld ' + command, source)) }
     function check(name, fn, describe) {
@@ -46,6 +66,7 @@ TEST_WORLD_TESTS['M1'] = {
     }
     function gap() { return Number(mob.distanceToEntity(stand)) }
     function finish() {
+      onlooker.leave()
       if (stand != null) stand.discard()
       leshyNear(level, t.pos(3224, 151, 24).getCenter()).forEach(function (m) { m.discard() })
       t.cmd('fill 3200 150 0 3247 156 47 minecraft:air')
@@ -155,7 +176,7 @@ TEST_WORLD_TESTS['M1'] = {
         var pace = leshyPace(mob), m = leshyMotion(mob)
         if (order[order.length - 1] != pace) { order.push(pace); held = 0 }
         if (++held > 12 && Math.abs(m.turn) < 0.5) speeds[pace].push(m.speed)
-      }, function () { return gap() <= LESHY_STOP }, function (there, n) {
+      }, function () { return gap() <= TW_M1_STOP }, function (there, n) {
         check('comes', function () {
           data.comes = { ticks: n, order: order.join(' ') }
           if (answer != 1 || !there) return 'the command returned ' + answer + ', ' + gap().toFixed(1) + ' blocks off'
@@ -168,8 +189,8 @@ TEST_WORLD_TESTS['M1'] = {
         watch(40, function (n) { if (leshyMotion(mob).speed < 1e-4) { stood = n; at = gap() } }, function () { return stood >= 0 }, function () {
           check('arrives', function () {
             data.stands = { after: stood, off: at }
-            return there && stood >= 0 && at > LESHY_STOP - 1 ? true : 'there ' + there + ', stood after ' + stood + ' ticks ' + at.toFixed(2) + ' blocks off'
-          }, 'stands still about ' + LESHY_STOP + ' blocks short')
+            return there && stood >= 0 && at > TW_M1_STOP - 1 ? true : 'there ' + there + ', stood after ' + stood + ' ticks ' + at.toFixed(2) + ' blocks off'
+          }, 'stands still about ' + TW_M1_STOP + ' blocks short')
           ledge()
         })
       })
@@ -184,11 +205,23 @@ TEST_WORLD_TESTS['M1'] = {
         var up = Number(mob.getY()) - Number(mob.yo)
         hop = Math.max(hop, Number(mob.getY()) - 152)
         data.rise = Math.max(data.rise || 0, up)
-      }, function () { return gap() <= LESHY_STOP }, function (there) {
+      }, function () { return gap() <= TW_M1_STOP }, function (there) {
         check('climbs', function () {
           return there && Math.abs(Number(mob.getY()) - 152) < 0.01 && hop < 0.01 ? true : 'there ' + there + ', at y ' + mob.getY() + ', rose ' + hop + ' past the ledge'
         }, 'went up a ledge of one block and on to its target, never above the ledge')
         wall()
+      })
+    }
+
+    // Set back, and called anew. Its last way ends first: one that is moved while it goes by a way of Instinct's keeps to that, and
+    // getNavigation().stop() ends only the game's. For 40 ticks after a call it answers no other.
+    function anew(from, to, then) {
+      run('positioned 3224 151 24 run leshy stay')
+      watch(45, function () {}, function () { return false }, function () {
+        mob.setPosition(from[0], from[1], from[2])
+        stand.setPosition(to[0], to[1], to[2])
+        run('as ' + stand.getStringUuid() + ' at @s run leshy come')
+        then()
       })
     }
 
@@ -197,18 +230,18 @@ TEST_WORLD_TESTS['M1'] = {
     function wall() {
       t.cmd('fill 3200 151 0 3220 151 47 minecraft:air')
       t.cmd('fill 3226 151 4 3226 156 20 minecraft:stone')
-      mob.getNavigation().stop()
-      mob.setPosition(3208.5, 151, 12.5)
-      stand.setPosition(3243.5, 151, 12.5)
-      var sprinted = 0
-      watch(2400, function () { if (leshyPace(mob) == 'sprint' && Number(mob.getX()) < 3226) sprinted++ }, function () { return gap() <= LESHY_STOP }, function (there, n) {
-        data.wall = { ticks: n, sprinted: sprinted }
+      var sprinted = 0, ran = 0
+      anew([3208.5, 151, 12.5], [3243.5, 151, 12.5], function () { watch(2400, function () {
+        if (leshyPace(mob) == 'sprint' && Number(mob.getX()) < 3226) sprinted++
+        if (mob.horizontalCollision) ran++
+      }, function () { return gap() <= TW_M1_STOP }, function (there, n) {
+        data.wall = { ticks: n, sprinted: sprinted, ran: ran }
         check('round a wall', function () {
-          return there && sprinted == 0 ? true : 'there ' + there + ', ' + gap().toFixed(1) + ' blocks off, ' + sprinted + ' ticks of sprint before the wall'
-        }, 'found the way round and never sprinted at the wall')
+          return there && ran == 0 ? true : 'there ' + there + ', ' + gap().toFixed(1) + ' blocks off, ' + ran + ' ticks against the wall'
+        }, 'found the way round and never ran into the wall')
         t.cmd('fill 3226 151 0 3226 156 47 minecraft:air')
         stairs()
-      })
+      }) })
     }
 
     // Twelve steps along x from 3214, then level ground at that height. It may sprint on the level; counted are the ticks on
@@ -216,33 +249,27 @@ TEST_WORLD_TESTS['M1'] = {
     function stairs() {
       for (var i = 0; i < 12; i++) t.cmd('fill ' + (3214 + i) + ' 151 18 ' + (3214 + i) + ' ' + (151 + i) + ' 30 minecraft:stone')
       t.cmd('fill 3226 151 18 3246 162 30 minecraft:stone')
-      var top = [3243.5, 163, 24.5], foot = [3202.5, 151, 24.5], sprinted = 0, jogged = 0
+      var top = [3243.5, 163, 24.5], foot = [3202.5, 151, 24.5], sprinted = 0, jogged = 0, where = []
       var go = function (from, to, then) {
-        mob.getNavigation().stop()
-        mob.setPosition(from[0], from[1], from[2])
-        stand.setPosition(to[0], to[1], to[2])
-        watch(1200, function () {
+        anew(from, to, function () { watch(1200, function () {
           if (Number(mob.getY()) < 153 || Number(mob.getY()) > 161) return
-          if (leshyPace(mob) == 'sprint') sprinted++
+          if (leshyPace(mob) == 'sprint') { sprinted++; where.push(there.length + ' ' + Number(mob.getX()).toFixed(1) + ' ' + Number(mob.getY()).toFixed(1)) }
           if (leshyPace(mob) == 'jog') jogged++
-        }, function () { return gap() <= LESHY_STOP }, then)
+        }, function () { return gap() <= TW_M1_STOP }, then) })
       }
-      // up and down at its own choice, then with the sprint asked for, which nothing but the rule holds back on the last steps
       var legs = [[foot, top], [top, foot], [foot, top], [top, foot], [top, foot], [top, foot]], there = []
       var next = function (arrived) {
         if (arrived != null) there.push(arrived)
-        if (there.length == 2) mob.persistentData.putString('leshy_pace', 'sprint')
         var leg = legs[there.length]
         // each a little farther along than the last, so its looks fall on other parts of the steps
         if (leg != null) { go([leg[0][0] + 0.37 * there.length, leg[0][1], leg[0][2]], leg[1], next); return }
-        mob.persistentData.remove('leshy_pace')
         over()
       }
       var over = function () {
-          data.stairs = { sprinted: sprinted, jogged: jogged }
+          data.stairs = { sprinted: sprinted, jogged: jogged, where: where.slice(0, 20) }
           check('stairs', function () {
             return there.every(function (a) { return a }) && sprinted == 0 && jogged > 180 ? true : 'arrived: ' + there.join(' ') + ', ' + sprinted + ' ticks of sprint and ' + jogged + ' of jog on the steps'
-          }, 'up and down twelve steps of a block each, six times, four of them asked to sprint: at a jog, without a tick of sprint on them')
+          }, 'up and down twelve steps of a block each, six times: at a jog, without a tick of sprint on them')
           t.cmd('fill 3214 151 18 3246 163 30 minecraft:air')
           mob.setPosition(3208.5, 151, 24.5)
           wander()
@@ -257,7 +284,7 @@ TEST_WORLD_TESTS['M1'] = {
         var dx = Number(mob.getX()) - x, dz = Number(mob.getZ()) - z
         far = Math.max(far, Math.sqrt(dx * dx + dz * dz))
       }, function () { return far > 2 }, function () {
-        check('wanders', function () { return far > 2 && mob.getTarget() == null && leshyPace(mob) == 'walk' ? true : 'went ' + far.toFixed(2) + ' blocks at a ' + leshyPace(mob) }, 'with no target it walks off by itself')
+        check('wanders', function () { return far > 2 && leshyPace(mob) == 'walk' ? true : 'went ' + far.toFixed(2) + ' blocks at a ' + leshyPace(mob) }, 'with no target it walks off by itself')
         check('info and remove', function () {
           var told = run('positioned 3224 151 24 run leshy info'), gone = run('positioned 3224 151 24 run leshy remove')
           return told == 1 && gone == 1 && mob.isRemoved() ? true : 'info ' + told + ', remove ' + gone

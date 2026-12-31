@@ -1,4 +1,4 @@
-// Faetouched Fixes, citadel_tick_rate (B-158; knowledge/playbooks/faetouched-fixes.md): does the game's own /tick rate
+// Faetouched Fixes, citadel_tick_rate (B-158; fixes/docs/runtime-and-ui.md): does the game's own /tick rate
 // hold beside Citadel 2.7.1, and does Citadel's own global time control still work?
 // Without the fix, Citadel's CitadelEvents.onServerTick (ServerTickEvent.Pre) calls resetGlobalTickLengthMs() on every
 // tick while it has no global modifier, which sets the rate back to 20: row "held" fails (the control).

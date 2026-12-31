@@ -299,6 +299,7 @@ function visExportAll(server) {
   })
   meta.add('sections', secs)
   visWrite('meta.json', meta)
+  visFallback = {}   // only this one export reads it: without this every recipe's JSON stays in memory until the world closes
   console.info('[visualizer] export done: ' + VIS_DIR + 'meta.json')
 }
 

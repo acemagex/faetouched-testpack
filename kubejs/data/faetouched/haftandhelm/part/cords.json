@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "name": "Points",
+  "states": [
+    {
+      "id": "tied",
+      "name": "tied",
+      "from": 0
+    },
+    {
+      "id": "slack",
+      "name": "slack",
+      "from": 40,
+      "fault": true,
+      "symptoms": {
+        "rattle": "minecraft:item.armor.equip_leather",
+        "slips": {
+          "chance": 0.05,
+          "to": "undone"
+        }
+      }
+    },
+    {
+      "id": "undone",
+      "name": "undone",
+      "from": 90,
+      "fault": true,
+      "symptoms": {
+        "gap": {
+          "chance": 0.5,
+          "sound": "minecraft:item.armor.equip_leather"
+        }
+      }
+    }
+  ],
+  "most": 90
+}

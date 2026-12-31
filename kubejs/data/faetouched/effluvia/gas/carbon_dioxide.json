@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "cloud": "faetouched:carbon_dioxide_cloud",
+  "fluid": "faetouched:carbon_dioxide",
+  "density": 1500,
+  "interval": 2,
+  "effects": [
+    {
+      "effect": "minecraft:slowness",
+      "seconds": 6,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:weakness",
+      "seconds": 6,
+      "amplifier": 0
+    }
+  ]
+}

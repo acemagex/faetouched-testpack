@@ -1,0 +1,11 @@
+{
+  "owners": [
+    "faetouched:sheerie"
+  ],
+  "width_increment": 0,
+  "height_increment": 0,
+  "light_level": 12,
+  "fish_index": 0,
+  "animation": "floating",
+  "tick_mode": "client"
+}

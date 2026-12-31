@@ -21,7 +21,7 @@ fortificationShieldIndicatorInCreative = false
 #Set this to a lower number if experiencing poor performance, set to 0 to turn it off
 # Default: -1
 # Range: > -1
-cloudBlockPrecipitationDistance = -1
+cloudBlockPrecipitationDistance = 0
 #List of player UUIDs whose skins the Giants should use. Leave the list empty to use the skin of the player viewing them.
 giantSkinUUIDs = []
 #Defines which biomes the aurora shader effect will appear in. Leave the list empty to disable the effect.

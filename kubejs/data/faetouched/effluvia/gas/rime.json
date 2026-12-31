@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "cloud": "faetouched:rime_cloud",
+  "fluid": "faetouched:rime",
+  "density": 2200,
+  "interval": 2,
+  "effects": [
+    {
+      "effect": "minecraft:slowness",
+      "seconds": 6,
+      "amplifier": 0
+    }
+  ]
+}

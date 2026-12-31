@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "tier": 9,
+  "difficulty": 8,
+  "plot": 10,
+  "water": 55,
+  "growth": 40,
+  "hardiness": 4,
+  "fertility": 90,
+  "mana": 12,
+  "wilt": 30,
+  "model": "ashblossom"
+}

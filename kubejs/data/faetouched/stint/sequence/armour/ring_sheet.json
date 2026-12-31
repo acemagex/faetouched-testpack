@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "harvest": false,
+  "steps": [
+    {
+      "id": "link",
+      "type": "stint:link",
+      "settings": {
+        "rings": "faetouched:armour_loose_rings",
+        "sheet": "faetouched:armour_mail_sheet",
+        "columns": 12,
+        "rows": 12,
+        "width": 0.8,
+        "open_model": "faetouched:heddle_prop/armour_ring_open",
+        "closed_model": "faetouched:heddle_prop/armour_ring_closed",
+        "link_sound": "faetouched:armour.ring_link",
+        "done_sound": "faetouched:armour.sheet_done"
+      }
+    }
+  ]
+}

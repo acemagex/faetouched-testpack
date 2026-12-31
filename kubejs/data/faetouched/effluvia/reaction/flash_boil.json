@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "order": 280,
+  "gas": "faetouched:condensate",
+  "with": [
+    {
+      "fluid": "#minecraft:lava"
+    }
+  ],
+  "consume": "all",
+  "result": {
+    "gas": "faetouched:steam",
+    "ratio": 2
+  },
+  "rig": {
+    "fluid": "minecraft:lava"
+  }
+}

@@ -1,13 +1,13 @@
 name = "StreamsReflowing"
-filename = "StreamsReflowing-1.21.1-neoforge-2.17.5.jar"
+filename = "StreamsReflowing-1.21.1-neoforge-3.0.0-pre218.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/oLS8HdJ1/versions/9Phpmmh2/StreamsReflowing-1.21.1-neoforge-2.17.5.jar"
+url = "https://cdn.modrinth.com/data/oLS8HdJ1/versions/qAtzf8W8/StreamsReflowing-1.21.1-neoforge-3.0.0-pre218.jar"
 hash-format = "sha512"
-hash = "ba616f7195649b796cfbfe5f2e276110e5c21cc6de36298daed2a07585804874b0707c87cc7e3598eb38ccb94e1f92495ba92ba49035ac682d67290c0b482745"
+hash = "44b2dd3f40d66b6b08372f8891dcde7c9f234ef3ade81bc558a992d22aef094a4d1a33fb1caaabdcccb45e9d37b930d48ef2325e3cbb186a833ada6d76d04d96"
 
 [update]
 [update.modrinth]
 mod-id = "oLS8HdJ1"
-version = "9Phpmmh2"
+version = "qAtzf8W8"

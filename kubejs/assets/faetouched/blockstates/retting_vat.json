@@ -1,0 +1,88 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "faetouched:block/retting_vat"
+      }
+    },
+    {
+      "when": {
+        "fill": "1"
+      },
+      "apply": {
+        "model": "faetouched:block/retting_vat_fill_1"
+      }
+    },
+    {
+      "when": {
+        "fill": "2"
+      },
+      "apply": {
+        "model": "faetouched:block/retting_vat_fill_2"
+      }
+    },
+    {
+      "when": {
+        "fill": "3"
+      },
+      "apply": {
+        "model": "faetouched:block/retting_vat_fill_3"
+      }
+    },
+    {
+      "when": {
+        "fill": "4"
+      },
+      "apply": {
+        "model": "faetouched:block/retting_vat_fill_4"
+      }
+    },
+    {
+      "when": {
+        "lid": "true"
+      },
+      "apply": {
+        "model": "faetouched:block/retting_vat_shut"
+      }
+    },
+    {
+      "when": {
+        "lid": "false",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "faetouched:block/retting_vat_open"
+      }
+    },
+    {
+      "when": {
+        "lid": "false",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "faetouched:block/retting_vat_open",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "lid": "false",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "faetouched:block/retting_vat_open",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "lid": "false",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "faetouched:block/retting_vat_open",
+        "y": 270
+      }
+    }
+  ]
+}

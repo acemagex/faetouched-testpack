@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "name": "Whetting",
+  "where": "hand",
+  "parts": "faetouched:edge",
+  "with": "faetouched:haft_whetstone",
+  "to": "worn",
+  "takes": 40,
+  "dulls": 1,
+  "sound": "minecraft:block.grindstone.use"
+}

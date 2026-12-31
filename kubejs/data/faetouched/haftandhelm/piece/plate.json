@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "items": "faetouched:haft_plate",
+  "place": "outer",
+  "shape": "outer",
+  "parts": {
+    "plate": "faetouched:plate",
+    "rust": "faetouched:rust"
+  },
+  "attributes": {
+    "minecraft:generic.armor": 3,
+    "minecraft:generic.armor_toughness": 1,
+    "minecraft:generic.movement_speed": -0.003
+  },
+  "out_with": "minecraft:flint",
+  "sound": "minecraft:item.armor.equip_iron"
+}

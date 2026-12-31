@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "cloud": "faetouched:vermilion_condensate_cloud",
+  "fluid": "faetouched:vermilion_condensate",
+  "density": 9000,
+  "interval": 1,
+  "settles": {
+    "into": "faetouched:vermilion",
+    "after": 20
+  }
+}
