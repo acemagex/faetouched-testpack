@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "target": "faetouched:bow_stave",
+  "carry": [
+    {
+      "quale": "pollard:soundness",
+      "from": [
+        "#minecraft:logs"
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "nock:bow_stave"
+      ]
+    }
+  ]
+}

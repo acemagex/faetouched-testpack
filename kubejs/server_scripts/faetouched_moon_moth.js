@@ -53,9 +53,7 @@ function moonFrameUnder(level, mob) {
 function moonMothLays(level, mob, count) {
   var pos = moonFrameUnder(level, mob), frame = pos == null ? null : moonItemsOf(level, pos)
   if (frame == null) return 0
-  var eggs = Item.of('faetouched:moon_moth_egg', count)
-  if (typeof Qualia !== 'undefined') Qualia.set(eggs, 'faetouched:textile_grade', MoonMoths.moon[Number(level.getMoonPhase())])
-  var laid = count - Number(MoonItems.insertItemStacked(frame, eggs, false).getCount())
+  var laid = count - Number(MoonItems.insertItemStacked(frame, Item.of('faetouched:moon_moth_egg', count), false).getCount())
   if (laid > 0) level[MOON_SOUND](null, pos, 'minecraft:entity.turtle.lay_egg', 'neutral', 0.5, 1.4)
   return laid
 }

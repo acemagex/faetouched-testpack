@@ -1,6 +1,9 @@
 {
   "format": 1,
-  "items": "faetouched:haft_sea_silk",
+  "items": [
+    "faetouched:haft_sea_silk",
+    "faetouched:sea_silk"
+  ],
   "place": "lining",
   "shape": "lining",
   "parts": {

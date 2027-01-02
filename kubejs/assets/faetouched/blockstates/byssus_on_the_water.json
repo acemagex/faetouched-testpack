@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "faetouched:block/byssus_poor"
+    },
+    "age=1": {
+      "model": "faetouched:block/byssus_poor"
+    },
+    "age=2": {
+      "model": "faetouched:block/byssus_plain"
+    },
+    "age=3": {
+      "model": "faetouched:block/byssus_fine"
+    }
+  }
+}

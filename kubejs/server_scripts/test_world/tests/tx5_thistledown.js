@@ -1,8 +1,8 @@
 // Thistledown, from the seed to the silk (knowledge/gameplay/textiles.md; faetouched_thistledown.js, the thistle in the startup script
 // faetouched_textiles.js). The plants' own random ticks grow them; real fans, a collector, a spout and a press do the rest.
 // Every good end has a bad one beside it.
-//   files      the gas, the recipe and the seeds' way into the grass are there
-//   grass      short grass gives seeds now and then, and none to shears
+//   files      the gas and the recipe are there
+//   wild       every land of the tag grows wild thistles; one stands on grass, falls with it, and gives one or two seeds; grass gives none
 //   grows      in still air it ripens, and turns silver only after that; dry farmland under it stays farmland
 //   withers    in the wind it never grows: it withers; with the fan gone, on the same spot, it grows
 //   bone meal  one stage in still air, and death in the wind
@@ -92,17 +92,33 @@ TEST_WORLD_TESTS['TX5'] = {
       return seeds
     }
 
-    check('files', 'the gas, the recipe and the way into the grass are there', function (ok) {
+    check('files', 'the gas and the recipe are there', function (ok) {
       ok(String(Effluvia.gasOf(GAS)) == GAS && Effluvia.rises(GAS), 'Effluvia does not run the gas, or it sinks')
       ok(t.server.getRecipeManager().byKey(RL.parse('faetouched:weave_thistledown_silk')).isPresent(), 'no recipe for the silk')
       ok(level(down(1000, 'fine'), GRADE) == 'fine', 'the down can not be fine')
     })
 
-    check('grass', 'seeds now and then, and none to shears', function (ok) {
-      // one in forty: of 4,000 about 100, and fewer than 50 or more than 160 as good as never
-      var by_hand = drops('minecraft:short_grass', null, 'minecraft:stick', 4000), shorn = drops('minecraft:short_grass', null, 'minecraft:shears', 400)
-      ok(by_hand > 50 && by_hand < 160, '4,000 tufts gave ' + by_hand)
-      ok(shorn == 0, 'shears got ' + shorn)
+    check('wild', 'they grow in their lands, stand on soil alone, and give the seeds', function (ok) {
+      var keys = Java.loadClass('net.minecraft.core.registries.Registries'), lands = [], without = []
+      var Tag = Java.loadClass('net.minecraft.tags.TagKey'), tag = Tag.create(keys.BIOME, RL.parse('faetouched:wild_thistle_lands'))
+      var all = t.level.registryAccess().registryOrThrow(keys.BIOME)
+      all.getTagOrEmpty(tag).forEach(function (land) {
+        var name = String(land.unwrapKey().get().location()), grows = false
+        land.value().getGenerationSettings().features().forEach(function (step) {
+          step.forEach(function (f) { if (f.unwrapKey().isPresent() && String(f.unwrapKey().get().location()) == 'faetouched:wild_thistle') grows = true })
+        })
+        lands.push(name)
+        if (!grows) without.push(name)
+      })
+      ok(lands.length >= 2 && !without.length, 'of ' + lands.length + ' lands these have none: ' + without.join(', '))
+      t.setblock(X + 10, Y, Z + 13, 'minecraft:grass_block')
+      t.setblock(X + 10, Y + 1, Z + 13, 'faetouched:wild_thistle')
+      var seeds = drops(null, t.level.getBlockState(t.pos(X + 10, Y + 1, Z + 13)), 'minecraft:air', 100)
+      ok(seeds >= 120 && seeds <= 180, 'a hundred gave ' + seeds + ' seeds')
+      t.setblock(X + 10, Y, Z + 13, 'minecraft:stone')
+      ok(t.blockId(X + 10, Y + 1, Z + 13) == 'minecraft:air', 'on stone it stays')
+      var grass = drops('minecraft:short_grass', null, 'minecraft:stick', 2000)
+      ok(grass == 0, '2,000 tufts of grass gave ' + grass)
     })
 
     // ---- still air, at the far side of the plot

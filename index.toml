@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = ".cache/justenoughstructures/loot-index/30ee0fb48cdf10f66d88f1900b74b238653b62c03e0e48834259ad45ec2e4b93.bin"
+hash = "817cdf529574f545e7fc5ef3434456f2404fa8ca095896627169bf15abef4abf"
+
+[[files]]
+file = ".cache/justenoughstructures/loot-index/odds-1aa54f04bb16eb3346abab534e6be27a786c611f338ab57036c8373374e96f74.odds"
+hash = "b4208a96a259d4c4c99fef202609ee34021a90a94b05de9cf0a40ddc38a6cc35"
+
+[[files]]
 file = "config/CoroUtil/General.toml"
 hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
 
@@ -1833,7 +1841,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "5289222933afae932c11558c510e69b273a5712093573cdb89353ac178d0a7f2"
+hash = "30580a51cb0c91a6adf909a2eac97bc279abe8c4646391656323bfa789b3d6bd"
 preserve = true
 
 [[files]]
@@ -2353,7 +2361,7 @@ hash = "ed5ad4291d01ebeac341d75a5e24f1e2d5eaff8913a63018c4b5068f99bd8975"
 
 [[files]]
 file = "config/stint-server.toml"
-hash = "a34bd98780177efed0c66238174a6fc2226c2c7b5b42637cbe38cc96a7a15c6e"
+hash = "433e94bdf1ebf0a812fa04a139dce2046ed34034365787f68b59cca5be23fafe"
 
 [[files]]
 file = "config/stonezone-common.toml"
@@ -2596,6 +2604,14 @@ file = "config/whitenoise-client.toml"
 hash = "00c6e34f0adbb41db954d296fd7c55dc3412463a38038dc836626433dd7f6d92"
 
 [[files]]
+file = "config/wicket-client.toml"
+hash = "588209bbef47538c92582a070beb8b193423703c0e9b6ac09d9d7ff11b463ae1"
+
+[[files]]
+file = "config/wicket/castles/crescent.zip"
+hash = "179b7085fb6587046bc63155cc6cdc076d7e24f00da3698815a070fdcb820ad3"
+
+[[files]]
 file = "config/world_preview/config.json"
 hash = "c5807eb74376c55c7fc905d9bffda18883a72c9550f420394e999733b6fcfed0"
 preserve = true
@@ -2659,7 +2675,7 @@ hash = "247dfe5bf4e6c33acadbc90e91a28d74ea25f0c1471264de2ddc0ca1a6ee7bbd"
 
 [[files]]
 file = "kubejs/AGENTS.md"
-hash = "ce6f80675c70d6eb83c3104c3a40f2281c87afda15942b628fdea219a3c62394"
+hash = "47dece8f26628388ebacc45742301dc6f5705c4e8c3f4d1ade4f4b438494d199"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -2866,8 +2882,16 @@ file = "kubejs/assets/faetouched/blockstates/bamboo_frame.json"
 hash = "ffe15bf43d5979e059ce23b45b5d938c06b572e38d7977a4bfc9aed49cce5a73"
 
 [[files]]
+file = "kubejs/assets/faetouched/blockstates/blackened_silt.json"
+hash = "b3d0b4dd2b98007224ae4ca8d7eb2815f99329b4dd180b7158a629d349aee134"
+
+[[files]]
 file = "kubejs/assets/faetouched/blockstates/bog_miasma_cloud.json"
 hash = "e60dbfef02863b604da9127f87d9e59e2c7cf6541bde31c1785dd803be943adf"
+
+[[files]]
+file = "kubejs/assets/faetouched/blockstates/byssus_on_the_water.json"
+hash = "5ca37c41e5b62cdec79b04522c86a37269dd37d2f29845cdce67ee84af8955b0"
 
 [[files]]
 file = "kubejs/assets/faetouched/blockstates/cantrip_attuning_stone.json"
@@ -2894,10 +2918,6 @@ file = "kubejs/assets/faetouched/blockstates/cantrip_tracing_table.json"
 hash = "82b57b1c200879e4da9a27ebf6eba45a81f2a711490b92fcb712f62d68d36885"
 
 [[files]]
-file = "kubejs/assets/faetouched/blockstates/cantrip_workstation.json"
-hash = "b55cce04bf5e6adf38ef530e0493a0a494438f3327a456000eefe231121be4a9"
-
-[[files]]
 file = "kubejs/assets/faetouched/blockstates/carbon_dioxide_cloud.json"
 hash = "e60dbfef02863b604da9127f87d9e59e2c7cf6541bde31c1785dd803be943adf"
 
@@ -2918,8 +2938,8 @@ file = "kubejs/assets/faetouched/blockstates/effluvia_sinking_cloud.json"
 hash = "e60dbfef02863b604da9127f87d9e59e2c7cf6541bde31c1785dd803be943adf"
 
 [[files]]
-file = "kubejs/assets/faetouched/blockstates/firedamp_cloud.json"
-hash = "eff501ab0591ba38065298a3497fa572bba3cde8f25de6d8d7a8ba8e73767d3c"
+file = "kubejs/assets/faetouched/blockstates/fae_clam.json"
+hash = "450e1244a9cb46721a9b331f6a134acb10e4ddda0ba009efc5fb06550050c09a"
 
 [[files]]
 file = "kubejs/assets/faetouched/blockstates/gas_collector.json"
@@ -2942,16 +2962,16 @@ file = "kubejs/assets/faetouched/blockstates/linen_laid_out.json"
 hash = "3be61009771dbfc2d2023d6e2fb689c9c27080f523803727f70d80c927da6739"
 
 [[files]]
+file = "kubejs/assets/faetouched/blockstates/methane_cloud.json"
+hash = "eff501ab0591ba38065298a3497fa572bba3cde8f25de6d8d7a8ba8e73767d3c"
+
+[[files]]
 file = "kubejs/assets/faetouched/blockstates/moonwater_condensate_cloud.json"
 hash = "2e82dfc44a1c5e4d5eb24f1896bc6b7d051c79882508e5422f5ef7bc5c1efbbe"
 
 [[files]]
 file = "kubejs/assets/faetouched/blockstates/quicksilver_condensate_cloud.json"
 hash = "a0c54f4f997946f03b1a6bfe158381fcdc95f77e719a347b517684f5b87a59fa"
-
-[[files]]
-file = "kubejs/assets/faetouched/blockstates/reek_cloud.json"
-hash = "e60dbfef02863b604da9127f87d9e59e2c7cf6541bde31c1785dd803be943adf"
 
 [[files]]
 file = "kubejs/assets/faetouched/blockstates/retting_vat.json"
@@ -2962,12 +2982,36 @@ file = "kubejs/assets/faetouched/blockstates/rime_cloud.json"
 hash = "e60dbfef02863b604da9127f87d9e59e2c7cf6541bde31c1785dd803be943adf"
 
 [[files]]
+file = "kubejs/assets/faetouched/blockstates/rotting_wrack.json"
+hash = "87a9fdbfe76173d4ca0f4ca03cd8f9188bfcf6e47044b074ff9ea0893452e227"
+
+[[files]]
 file = "kubejs/assets/faetouched/blockstates/scalding_steam_cloud.json"
 hash = "eff501ab0591ba38065298a3497fa572bba3cde8f25de6d8d7a8ba8e73767d3c"
 
 [[files]]
+file = "kubejs/assets/faetouched/blockstates/sea_silk_strand.json"
+hash = "364811e93f5e1ad94c9a2e4a7c3708dac3182a0146f6b68a439b24aa8d136ed2"
+
+[[files]]
+file = "kubejs/assets/faetouched/blockstates/seeping_silt.json"
+hash = "b1e319dcb8e365e4404575f610fb4dd78b4a8c5bc92d0a0be9de33857f959fc5"
+
+[[files]]
+file = "kubejs/assets/faetouched/blockstates/spent_wrack.json"
+hash = "2efec09c8acee7c489c5d6683f282e5cd9b43f093cffed78a59ef6b48c55a786"
+
+[[files]]
 file = "kubejs/assets/faetouched/blockstates/steam_cloud.json"
 hash = "eff501ab0591ba38065298a3497fa572bba3cde8f25de6d8d7a8ba8e73767d3c"
+
+[[files]]
+file = "kubejs/assets/faetouched/blockstates/sulfur_dioxide_cloud.json"
+hash = "e60dbfef02863b604da9127f87d9e59e2c7cf6541bde31c1785dd803be943adf"
+
+[[files]]
+file = "kubejs/assets/faetouched/blockstates/sulfuric_acid_mist_cloud.json"
+hash = "97dee1a71f630c1d39bea36e7bbd13e09d2178bf527a125878474f8c7b7f1ca2"
 
 [[files]]
 file = "kubejs/assets/faetouched/blockstates/thistledown_cloud.json"
@@ -2978,8 +3022,12 @@ file = "kubejs/assets/faetouched/blockstates/vermilion_condensate_cloud.json"
 hash = "733b8d6e98fa1af93899a583993b953d06ad31f76005772011e36adbe9a69674"
 
 [[files]]
-file = "kubejs/assets/faetouched/blockstates/vitriol_condensate_cloud.json"
-hash = "62100e7f399ca43be6ea747e168f52bf8189e79e6a20b824a2463377528e1af9"
+file = "kubejs/assets/faetouched/blockstates/wasting_wrack.json"
+hash = "c4dbe580febe16d32667004fbf9a0c5e3d568afbc37642d3ff62828cc052b59a"
+
+[[files]]
+file = "kubejs/assets/faetouched/blockstates/wild_thistle.json"
+hash = "5c9fc8e7d317bc3697808e4c6c47403508b0508126aa626149236d343b7baf2c"
 
 [[files]]
 file = "kubejs/assets/faetouched/blockstates/withered_thistle.json"
@@ -3063,7 +3111,7 @@ hash = "b1c82732a166873b1f8d44e347a1e3a3911f888d50b933735d3b94c32e5b8435"
 
 [[files]]
 file = "kubejs/assets/faetouched/lang/en_us.json"
-hash = "9288011cea3780e6519a3606b5b797c26d0b4d4d6531f240eca9b2db75fef3c1"
+hash = "f06e6caf9df1b0f5f4a89ae8d0d1dd3bfdbe2c1f15df3c35675cbe46f7254a74"
 
 [[files]]
 file = "kubejs/assets/faetouched/models/block/armour_ring_board.json"
@@ -3074,8 +3122,24 @@ file = "kubejs/assets/faetouched/models/block/bamboo_frame.json"
 hash = "1aa641038d6dd47781061e9a698cf8957ef48d2cf7ac60af30c902789063d62b"
 
 [[files]]
+file = "kubejs/assets/faetouched/models/block/blackened_silt.json"
+hash = "067ee8510d77c48b49e19632c1e16dce7945e3d7ca9f8ad31f1dbdbae41bcbaa"
+
+[[files]]
 file = "kubejs/assets/faetouched/models/block/bog_ore.json"
 hash = "b3fbdb4e8cd460258370062f95090ec7de35713508b6a8bcca70dc95e95e67d1"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/byssus_fine.json"
+hash = "e76966e8c54934023dc2338e5ccc221914873ca06357c952845a36d59dfc96c8"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/byssus_plain.json"
+hash = "7772deefe049b7a4ba416c0d6d41010f663ee0050d4adb108e1be28e898919a7"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/byssus_poor.json"
+hash = "8e69b8ca5803fa2b65875b7a78f124ad8e8a57f367d2fcb866ad96553cd801c4"
 
 [[files]]
 file = "kubejs/assets/faetouched/models/block/cantrip_attuning_stone.json"
@@ -3100,10 +3164,6 @@ hash = "f731c75914dfa27aad8ff201d11dcc96a9085a3c6e841ff9c2c52f685a38aae7"
 [[files]]
 file = "kubejs/assets/faetouched/models/block/cantrip_tracing_table.json"
 hash = "09483f5f174977ce2d4e9181ba6312d16e8a8a4684969f757a5ea29d9f4eabb2"
-
-[[files]]
-file = "kubejs/assets/faetouched/models/block/cantrip_workstation.json"
-hash = "1845ca4244c47c427063945d41cf080d6989619aef536fac4c3773590596135c"
 
 [[files]]
 file = "kubejs/assets/faetouched/models/block/cinnabar_ore.json"
@@ -3172,6 +3232,14 @@ hash = "6395653c058b7d9cc5d7b69cd7c31268e96a36fd516cb4d9e65e08e9273004b2"
 [[files]]
 file = "kubejs/assets/faetouched/models/block/deepslate_tin_vein.json"
 hash = "1ee62c4eb867be1d5232f95a8c3068090e28c4cc91e3c141a3835a77c73818d9"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/fae_clam.json"
+hash = "99edf9f4486182b0c976740cf1e038f8c17bc1fb4ad26523a6565e2deae9fd88"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/fae_clam_open.json"
+hash = "580ed581176663dbb1c6257a7240319cddec64e545ae51bb69a542e2017f5401"
 
 [[files]]
 file = "kubejs/assets/faetouched/models/block/galena_ore.json"
@@ -3390,12 +3458,60 @@ file = "kubejs/assets/faetouched/models/block/retting_vat_shut.json"
 hash = "c01849aa23be98b81969331dbd6225e4429728a8edc42128185eaa62413e96f8"
 
 [[files]]
+file = "kubejs/assets/faetouched/models/block/rotting_wrack.json"
+hash = "b1fafe5dfa37110d7a092e7178536af4045bb03bfb1c2121e45038a621784279"
+
+[[files]]
 file = "kubejs/assets/faetouched/models/block/scutcher.json"
 hash = "9b3e48867ac33d5266feac9e76d6f1b4031dd9ccababe5d95b2b02416f033e2a"
 
 [[files]]
+file = "kubejs/assets/faetouched/models/block/sea_silk_strand.json"
+hash = "e78cb1ece4305e0dbfef00f18e4032684f47ba7b2f85a03d0dd0ce7982a4ea98"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/seeping_silt.json"
+hash = "737c337ac39b514a575512ce0318dfc2ccbbea49a1ccd9ae479c825cfe676cfd"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/spent_wrack.json"
+hash = "2a222704f77d6400ef002fd3684ef394c35cc71fdbbcbecad25d9306f0226468"
+
+[[files]]
 file = "kubejs/assets/faetouched/models/block/stibnite_ore.json"
 hash = "fef0500d76d96087aa97e755c9a05c8cd9ec043af0c1d40228a41e3d81dd86b6"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/sulfuric_acid_mist_layer_down_1.json"
+hash = "90cf27be73bc728536aa99bee07a2b8744193e50eb20802fa544c953edfae561"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/sulfuric_acid_mist_layer_down_2.json"
+hash = "3b032779b5d3abb4032a24743f1f517c895255e728ecfd2843ee3821a4d5da03"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/sulfuric_acid_mist_layer_down_3.json"
+hash = "c4f3911cd834d81dcaf1ff593a1420d73b8cef4eab7cb0044aed8fbbf0923612"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/sulfuric_acid_mist_layer_down_4.json"
+hash = "e2a20c9c91f00836289d02a06ac4caa5e2b76347fca6d8151e602301522d1474"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/sulfuric_acid_mist_layer_down_5.json"
+hash = "88cac789b5f8393a7ae18cae771e0b004cf54b6677acf1adc7bdb54739daa89a"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/sulfuric_acid_mist_layer_down_6.json"
+hash = "de909b76100fc7284aa712f94bb1d51e5900294dd4e5dc3548d8480fa4392883"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/sulfuric_acid_mist_layer_down_7.json"
+hash = "be5dabb2c70bc89a358ba507f166e7cb3cf08746552bc4a5a8c2c4ad160d1826"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/block/sulfuric_acid_mist_layer_down_8.json"
+hash = "5c4a134805839bb96fa130fea279fce796907b091937533d0c2f2b3d1f260021"
 
 [[files]]
 file = "kubejs/assets/faetouched/models/block/textile_drum.json"
@@ -3446,36 +3562,12 @@ file = "kubejs/assets/faetouched/models/block/vermilion_condensate_layer_down_8.
 hash = "afb88585870b7fa26a5ffbf259d4bee748be1b454f8bddb525b9ae7567b4209b"
 
 [[files]]
-file = "kubejs/assets/faetouched/models/block/vitriol_condensate_layer_down_1.json"
-hash = "90cf27be73bc728536aa99bee07a2b8744193e50eb20802fa544c953edfae561"
+file = "kubejs/assets/faetouched/models/block/wasting_wrack.json"
+hash = "2b87b2ee8f71a6bc148b14da9b71f12f27d9b70a3864196c16601ba7f180dbfc"
 
 [[files]]
-file = "kubejs/assets/faetouched/models/block/vitriol_condensate_layer_down_2.json"
-hash = "3b032779b5d3abb4032a24743f1f517c895255e728ecfd2843ee3821a4d5da03"
-
-[[files]]
-file = "kubejs/assets/faetouched/models/block/vitriol_condensate_layer_down_3.json"
-hash = "c4f3911cd834d81dcaf1ff593a1420d73b8cef4eab7cb0044aed8fbbf0923612"
-
-[[files]]
-file = "kubejs/assets/faetouched/models/block/vitriol_condensate_layer_down_4.json"
-hash = "e2a20c9c91f00836289d02a06ac4caa5e2b76347fca6d8151e602301522d1474"
-
-[[files]]
-file = "kubejs/assets/faetouched/models/block/vitriol_condensate_layer_down_5.json"
-hash = "88cac789b5f8393a7ae18cae771e0b004cf54b6677acf1adc7bdb54739daa89a"
-
-[[files]]
-file = "kubejs/assets/faetouched/models/block/vitriol_condensate_layer_down_6.json"
-hash = "de909b76100fc7284aa712f94bb1d51e5900294dd4e5dc3548d8480fa4392883"
-
-[[files]]
-file = "kubejs/assets/faetouched/models/block/vitriol_condensate_layer_down_7.json"
-hash = "be5dabb2c70bc89a358ba507f166e7cb3cf08746552bc4a5a8c2c4ad160d1826"
-
-[[files]]
-file = "kubejs/assets/faetouched/models/block/vitriol_condensate_layer_down_8.json"
-hash = "5c4a134805839bb96fa130fea279fce796907b091937533d0c2f2b3d1f260021"
+file = "kubejs/assets/faetouched/models/block/wild_thistle.json"
+hash = "1867bb503f9d4c0d4db4bd915289c6e7cac6cbf163583e2eecc6be5ef0496fde"
 
 [[files]]
 file = "kubejs/assets/faetouched/models/block/withered_thistle.json"
@@ -3614,6 +3706,10 @@ file = "kubejs/assets/faetouched/models/item/armour_ring_board.json"
 hash = "65ce157402101790520359d3a09af1ca76277b87d937cb4eec598cd7f8a1774d"
 
 [[files]]
+file = "kubejs/assets/faetouched/models/item/blackened_silt.json"
+hash = "f18a3f1f05c103e50dd26f0025e619168084a2a254358f6fd79fc9b6ec3c67ca"
+
+[[files]]
 file = "kubejs/assets/faetouched/models/item/cantrip_attuning_stone.json"
 hash = "8ee287aa2ca4dca5dad3c6d1845259c8f35db50d03a74d1441954438b697d3dd"
 
@@ -3716,10 +3812,6 @@ hash = "3db6bc494050e469ce9b27c5eaa1e5b26dff1823a1cb651bb35badb51d89cad3"
 [[files]]
 file = "kubejs/assets/faetouched/models/item/cantrip_tracing_table.json"
 hash = "c58634a05b9db43141e2922dbaa5b430b28c6ff628dca0640d0a9d88c2f27a65"
-
-[[files]]
-file = "kubejs/assets/faetouched/models/item/cantrip_workstation.json"
-hash = "f048b49d6087fb1d02760fc1401bf6a86d8f249d79df2264ce9c8b665919b219"
 
 [[files]]
 file = "kubejs/assets/faetouched/models/item/gas_collector.json"
@@ -3890,12 +3982,28 @@ file = "kubejs/assets/faetouched/models/item/haft_whetstone.json"
 hash = "da1e805892fd7a3b93a2342ee57bfbe6347386fa38749f6fb86cff66558866ba"
 
 [[files]]
+file = "kubejs/assets/faetouched/models/item/pattern_axe_head.json"
+hash = "5b8e17d9982310a2dd3d4a6167ed4054ff8a410ac7d38c1bb0a0774037af4dd5"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/item/pattern_pickaxe_head.json"
+hash = "98a64a6e13560dd58c8409f5c24f5d17f7796f5b7814ca9424f77b42d60eedc8"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/item/rotting_wrack.json"
+hash = "f96e75e38c949ffc7b4b317899c8b8b373430b6e3ca988b6bf4730c118b8d222"
+
+[[files]]
 file = "kubejs/assets/faetouched/models/item/safety_lamp.json"
 hash = "e38726455e6159b6446a227410b1ca63b2cfecd682bc334839516df7b6570fb7"
 
 [[files]]
 file = "kubejs/assets/faetouched/models/item/safety_lamp_blue.json"
 hash = "1fb69ee7bc04d8aa523bd7929e5a26a580f09245c4f507dfc8fa2b7b33ec54a0"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/item/seeping_silt.json"
+hash = "84c3a8650d8e99b44fdc7b27b234be8b8a3faeea58c1e22607e4a5a602bcc815"
 
 [[files]]
 file = "kubejs/assets/faetouched/models/item/showcase_annealed_blade.json"
@@ -3920,6 +4028,14 @@ hash = "a0aae8c641269dd0c777a922e6387e5628b1cda35cf75c040439316f850bb2d4"
 [[files]]
 file = "kubejs/assets/faetouched/models/item/silver_ingot.json"
 hash = "ba4e15300859980b12b88ee49dd47a21c05068ea354cf1e65943db2daae9ebb4"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/item/spent_wrack.json"
+hash = "c9e77c3276b021caeb775c9e77b45819eab101a1689a9cb26ae81876555fe487"
+
+[[files]]
+file = "kubejs/assets/faetouched/models/item/wasting_wrack.json"
+hash = "4bb3d7638b55a1b7dac7c9c9a6aacfcaa61188e91f07963ea2bbb146aa908dec"
 
 [[files]]
 file = "kubejs/assets/faetouched/qualia/look/cantrip_test.json"
@@ -3978,6 +4094,10 @@ file = "kubejs/assets/faetouched/qualia/look/showcase_sheep.json"
 hash = "559d16fa3c4d341f1e990ee9664b18346543050aade4464430c01fec4f06ab50"
 
 [[files]]
+file = "kubejs/assets/faetouched/qualia/look/textile_fleece.json"
+hash = "438ab97ea371fc6d9bac4d1f0c3a93f71bfc4526317cbdddbd914909127a9c31"
+
+[[files]]
 file = "kubejs/assets/faetouched/sounds.json"
 hash = "62fd0112b0301bdbc9a522ebba764543f50907019360cf0986ba9f487a00e689"
 
@@ -4026,12 +4146,28 @@ file = "kubejs/assets/faetouched/textures/block/bell_bronze_block.png"
 hash = "9c7eb7f13e2d35dc4d557f0e492cf5d44915aa52ee4841a7b305013203f69a09"
 
 [[files]]
+file = "kubejs/assets/faetouched/textures/block/blackened_silt.png"
+hash = "0253842563bb85b4e27cdefe3b34bc0d518b0a2df5f1f018f2d9cd362e9c7584"
+
+[[files]]
 file = "kubejs/assets/faetouched/textures/block/bog_ore_overlay.png"
 hash = "5cdf1da7996b5a2ef28bbc793dcf8db784636706f40af949c7261ad7f1a7367a"
 
 [[files]]
 file = "kubejs/assets/faetouched/textures/block/bronze_block.png"
 hash = "51d061c91b2a60f041868c490df11ba3a620be8b39ed6ec5b9031401ef559ac7"
+
+[[files]]
+file = "kubejs/assets/faetouched/textures/block/byssus_fine.png"
+hash = "72d0d2570d79cf887d9362d73d449bdafdb02e15da2c23c3a0b0f931fcbb3629"
+
+[[files]]
+file = "kubejs/assets/faetouched/textures/block/byssus_plain.png"
+hash = "b90c08527575fedbe4396c301c79f1e5197e02f04ee6d2e20629e0b08ccb8741"
+
+[[files]]
+file = "kubejs/assets/faetouched/textures/block/byssus_poor.png"
+hash = "d82e4df08b89a01ac6b5975c93dac0be12484ae06070532759ff5e67e28077da"
 
 [[files]]
 file = "kubejs/assets/faetouched/textures/block/cantrip_attuning_stone.png"
@@ -4050,10 +4186,6 @@ file = "kubejs/assets/faetouched/textures/block/cantrip_staff_stand.png"
 hash = "f6851203d0e135912de64bfdeaf6d542ebad30e86a5cc0eaf1b0eb575c5a5c6b"
 
 [[files]]
-file = "kubejs/assets/faetouched/textures/block/cantrip_workstation.png"
-hash = "f6851203d0e135912de64bfdeaf6d542ebad30e86a5cc0eaf1b0eb575c5a5c6b"
-
-[[files]]
 file = "kubejs/assets/faetouched/textures/block/cinnabar_ore_overlay.png"
 hash = "2a1ddfdd2f90735cf252ea93f61a5b223d6b2925e9110d9f87de18f9f94733aa"
 
@@ -4068,6 +4200,14 @@ hash = "2c1b4a60702e1515f6b1af0f808a4be48edb24d67e8d200b01760c2e8f16e2ce"
 [[files]]
 file = "kubejs/assets/faetouched/textures/block/electrum_block.png"
 hash = "45b4d5b69e3d69e4e2804aab65ef652af76ce6341c53ce573e8a9785319b7f97"
+
+[[files]]
+file = "kubejs/assets/faetouched/textures/block/fae_clam.png"
+hash = "5c763970fbee94f120e35cd4026b2f1eb5aaba4304216f306df4e4a04078aaf7"
+
+[[files]]
+file = "kubejs/assets/faetouched/textures/block/fae_clam_flesh.png"
+hash = "afddbb9ccdf00bdd54f072792cb9db957679aa1c681a1c8575cd58382fea12f6"
 
 [[files]]
 file = "kubejs/assets/faetouched/textures/block/flax_heap.png"
@@ -4142,12 +4282,24 @@ file = "kubejs/assets/faetouched/textures/block/retting_vat.png"
 hash = "1fd8e889cf6f87ac19bcc6497ce300dd2c697dd3643ab91450bef8d020d532d6"
 
 [[files]]
+file = "kubejs/assets/faetouched/textures/block/rotting_wrack.png"
+hash = "9befead37a089a0c6261c111d0c1ffe6e9e96ef2f5c206dc8d19beb70aa715aa"
+
+[[files]]
 file = "kubejs/assets/faetouched/textures/block/scutcher.png"
 hash = "c162e3f27d7ac8853bed05b5b299fc7323aa862f3a5bc025f8c75d53fecec07d"
 
 [[files]]
 file = "kubejs/assets/faetouched/textures/block/scutching_board.png"
 hash = "1753554c3206bea1a167a1eb9c10a2d2aa5467464044a5fbafe7f11e9732d209"
+
+[[files]]
+file = "kubejs/assets/faetouched/textures/block/sea_silk_strand.png"
+hash = "8324a38970d03c823920442431cd1effd3d6f256900f4dadfbcc9d6fd266b616"
+
+[[files]]
+file = "kubejs/assets/faetouched/textures/block/seeping_silt.png"
+hash = "58e0e4446cfc2df0e11620397ae605296b747c551af23ae2c51726c878bfc6ca"
 
 [[files]]
 file = "kubejs/assets/faetouched/textures/block/silver_block.png"
@@ -4160,6 +4312,10 @@ hash = "b22fef9c0cd26e9ca627dde3cf1956f7d6c7ab85e8f2b0dc5c2f02a0253ca394"
 [[files]]
 file = "kubejs/assets/faetouched/textures/block/silver_thistle/1.png"
 hash = "b22fef9c0cd26e9ca627dde3cf1956f7d6c7ab85e8f2b0dc5c2f02a0253ca394"
+
+[[files]]
+file = "kubejs/assets/faetouched/textures/block/spent_wrack.png"
+hash = "2132c64a34b01f20fef69efc80d6c7f803629c0fb88c3a9b47616e0b8ac8fa21"
 
 [[files]]
 file = "kubejs/assets/faetouched/textures/block/spinning_wheel.png"
@@ -4212,6 +4368,10 @@ hash = "984a8f5a9bbb7f35fd301376456e249052af1f710545b7852201269647de8bfe"
 [[files]]
 file = "kubejs/assets/faetouched/textures/block/ward.png"
 hash = "301ae7b6faf5ae2b709693223a14960efa39591ba964da0e68a4fd3607c0dbac"
+
+[[files]]
+file = "kubejs/assets/faetouched/textures/block/wasting_wrack.png"
+hash = "565e651e37a6112b54914db3b919fd9e0847e0e44288bd3f0352a08c52cbe11d"
 
 [[files]]
 file = "kubejs/assets/faetouched/textures/block/withered_thistle.png"
@@ -4426,6 +4586,10 @@ file = "kubejs/assets/faetouched/textures/item/bronze_sheet.png"
 hash = "0af6d8ae80774cfc4c45b5f2d288c7ef2d0ece087ebdf229193586bea7b09714"
 
 [[files]]
+file = "kubejs/assets/faetouched/textures/item/byssus.png"
+hash = "864ec7891f257aeaa3ae31106399077d6b9bea68bf4abf99c0487ee09f708322"
+
+[[files]]
 file = "kubejs/assets/faetouched/textures/item/cantrip_gem_j1.png"
 hash = "225bac2a728b4530245ae88170853b38fed17bba63ba73c2b83ec3dce50b8177"
 
@@ -4512,6 +4676,10 @@ hash = "7f142552db385b685d74e9ea252b446fe2ad3b93df98a942b53109fa475a566f"
 [[files]]
 file = "kubejs/assets/faetouched/textures/item/cobalt_nugget.png"
 hash = "77548a17bd96778fec9c5619be9624154380ba814bd56b624e7ba1590f2aa13e"
+
+[[files]]
+file = "kubejs/assets/faetouched/textures/item/combed_byssus.png"
+hash = "d59c62eb81914bd18393f0bcdfd59d31b4f38904c63542bb7945a7653521c27d"
 
 [[files]]
 file = "kubejs/assets/faetouched/textures/item/combed_wool.png"
@@ -4738,6 +4906,14 @@ file = "kubejs/assets/faetouched/textures/item/nickel_nugget.png"
 hash = "5cb8c67c0777ee879b58af88c0e6076b8c3b2ec306272ffa8779ddcebd4c3610"
 
 [[files]]
+file = "kubejs/assets/faetouched/textures/item/pattern_axe_head.png"
+hash = "df8b44ee5ecaa95efb53119bf8a057d42b8db0e9fd7b80950e45f467283a3635"
+
+[[files]]
+file = "kubejs/assets/faetouched/textures/item/pattern_pickaxe_head.png"
+hash = "9cdfa972dd27ffd4e039948e016d171342a02536ebd8c2b0ed364b702ccd6cb0"
+
+[[files]]
 file = "kubejs/assets/faetouched/textures/item/pewter_ingot.png"
 hash = "b3cbb7089ce2491aea0bd1f82d5f88d1b24330ca4b6d784b833b4008e9c12602"
 
@@ -4784,6 +4960,18 @@ hash = "9c49216b3bbad7a5d34f12b569e8cdc090c2512e8ec6adb0ba645a4a9229a86a"
 [[files]]
 file = "kubejs/assets/faetouched/textures/item/scutched_flax.png"
 hash = "93d9da507206648a5df9b33efa70c704daaeb05f3f5b25ed479d0ca059de8d3c"
+
+[[files]]
+file = "kubejs/assets/faetouched/textures/item/sea_silk.png"
+hash = "9c7a4a1c2dc95a535e57d887bb0ff286fd7841000ed96e81d2a3e9a5d9025d0c"
+
+[[files]]
+file = "kubejs/assets/faetouched/textures/item/sea_silk_on_the_loom.png"
+hash = "c5f88a63a9bef54cd768a4e40b8184181c94fb4b0c03ec40c1dfdf56bc746e6c"
+
+[[files]]
+file = "kubejs/assets/faetouched/textures/item/sea_silk_thread.png"
+hash = "4d54b9859144b27f5c23734d5ad1568086dd4a4c1e5be3010b1d57c953b3144d"
 
 [[files]]
 file = "kubejs/assets/faetouched/textures/item/sidhe_silver_ingot.png"
@@ -4974,6 +5162,10 @@ file = "kubejs/assets/oilcanister/models/item/small_gas_canister.json"
 hash = "857a9eed732b26bc8c013cdfeaeae18ca48505008373ced3c912837a8e548836"
 
 [[files]]
+file = "kubejs/assets/pollard/lang/en_us.json"
+hash = "ddf345d10ea18ebfb8f5cce6ebe15c4cb2e83be01f4dd52639c13189f4c3439a"
+
+[[files]]
 file = "kubejs/assets/ponderjs_generated/lang/en_us.json"
 hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
@@ -5023,7 +5215,7 @@ hash = "b82bd706a8abcb3e9245e2c71c1ee8d0849d0133fe22190adcd85feb6a558e8b"
 
 [[files]]
 file = "kubejs/client_scripts/faetouched_factory_guide.js"
-hash = "1886632263b692aaa486667f1fbd07dad65c479f102bd096e6fbbe9f9aef630d"
+hash = "3f8337b79adfa13bb7b0e73636f46f88ceca747f458f0c359d624e1859113875"
 
 [[files]]
 file = "kubejs/client_scripts/faetouched_sheerie_jar.js"
@@ -5031,11 +5223,11 @@ hash = "cb762677f701002790b3723f83e7038c104a38cc3388016582cc5e8d960ab865"
 
 [[files]]
 file = "kubejs/client_scripts/faetouched_staff_making.js"
-hash = "59a5928ac991d4bfd3ca4f20dd3cc647d7f12e2a66157a2ef7fac001fcbe44a1"
+hash = "10057d8f29cc907848e959247feee40a674d7381ea2b71ab9010932d160cc9c6"
 
 [[files]]
 file = "kubejs/client_scripts/faetouched_textiles.js"
-hash = "84620c4dd88231f1c73ce034bb281d6f7b5333629fed77364a71a638ea9ac25e"
+hash = "36c3e04b6c596758440437b7e13ff89275892d39b121bab090affaa4a87856ce"
 
 [[files]]
 file = "kubejs/client_scripts/faetouched_twilight_hidden.js"
@@ -5160,6 +5352,14 @@ hash = "f138885706d53db29327ccb9a572d95490afcb007dc81ff74059bc4e177bfa26"
 [[files]]
 file = "kubejs/data/faetouched/anneal/work/armour_knee.json"
 hash = "f6f1d5f910e31c10b75e05b69af6bfe64cab35bba8c1b26f24210f0587620014"
+
+[[files]]
+file = "kubejs/data/faetouched/anneal/work/axe_head.json"
+hash = "19ea9a425978dc15d91924b4c54552442c76c7e1a79eab602733812e43a281ca"
+
+[[files]]
+file = "kubejs/data/faetouched/anneal/work/pickaxe_head.json"
+hash = "3b51a1d7bdfa127905a41e7fa0e517ef4d8021dc7a2373e1674978eb413e45b3"
 
 [[files]]
 file = "kubejs/data/faetouched/cantrip/break_display/test.json"
@@ -5543,7 +5743,15 @@ hash = "9e2fa146e9ffb4a0881706074c1af85d46e41a9a143b90bb2c1d60192d50b5df"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/detector/safety_lamp.json"
-hash = "e0451ec963ee20264ce0820bc5ba70f245bcc2b875764257749dfa8681a1c15e"
+hash = "3600c319e4eb932168b9b99d30f9fbdca24dbe05c8fbbdae2b08bf63fcc3ec0a"
+
+[[files]]
+file = "kubejs/data/faetouched/effluvia/emission/rotting_wrack.json"
+hash = "581986a41ec5c16df98ad7740d6d7940773f36fb863455c07489be830514390b"
+
+[[files]]
+file = "kubejs/data/faetouched/effluvia/emission/wasting_wrack.json"
+hash = "101d44fe066698bc0f279f18ff3503cbf8deb350beb97b4066374a99d6d51af8"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/gas/argent.json"
@@ -5566,10 +5774,6 @@ file = "kubejs/data/faetouched/effluvia/gas/condensate.json"
 hash = "43bfbeac7accee607c385fb9cf8089d68ba4d0f6aed3d2379a67d7f9128e1a58"
 
 [[files]]
-file = "kubejs/data/faetouched/effluvia/gas/firedamp.json"
-hash = "132de0de37aabd9d6c7fddf81a3cccaefa29f12fa39dc7cb24ea05c6ed07167b"
-
-[[files]]
 file = "kubejs/data/faetouched/effluvia/gas/glimmermist.json"
 hash = "6b441234b008211c6f086e7fd469465738e5becc14a73adcd80509c2d7dc2af1"
 
@@ -5578,16 +5782,16 @@ file = "kubejs/data/faetouched/effluvia/gas/hydrogen.json"
 hash = "fd6a32d66632b5ebe4114ea1878ad03f847bb0cb4ac4ae9309f6f81a282c4c81"
 
 [[files]]
+file = "kubejs/data/faetouched/effluvia/gas/methane.json"
+hash = "bad97aa7e9b87aad8f47757928a5654c7d549ec4f9f9f1cc9c8d4af33dec4f44"
+
+[[files]]
 file = "kubejs/data/faetouched/effluvia/gas/moonwater_condensate.json"
 hash = "e9d02ad1c408d2b46fe9a2715bd18097b7695dca3716d99d89dc4322ec66298f"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/gas/quicksilver_condensate.json"
 hash = "71ed2acecf9d6bd474b71fa25823aac5109d10afe59c5dc01542a8eeee182fcc"
-
-[[files]]
-file = "kubejs/data/faetouched/effluvia/gas/reek.json"
-hash = "76ae5e23985ac628d977aa1b0217b36690d31abc3919bc745848c911a6197160"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/gas/rime.json"
@@ -5602,16 +5806,20 @@ file = "kubejs/data/faetouched/effluvia/gas/steam.json"
 hash = "82b3977832a9d8f6efa6b89c81a3f32014cbdb68c5673ceb67ed968ba7fa9b66"
 
 [[files]]
+file = "kubejs/data/faetouched/effluvia/gas/sulfur_dioxide.json"
+hash = "03020ce70ac7783c21dc796cf0dc70848d460180ef024c8654bb8b5e9bf0d404"
+
+[[files]]
+file = "kubejs/data/faetouched/effluvia/gas/sulfuric_acid_mist.json"
+hash = "20aada08fc911cc8cefd435dfcd0ecb4f0e9cf7652d2cbb4314a8447556963d9"
+
+[[files]]
 file = "kubejs/data/faetouched/effluvia/gas/thistledown.json"
 hash = "537f04b46383d36809a18e6ac8ecea84b73c77eb07edfd551960fb046544dc5c"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/gas/vermilion_condensate.json"
 hash = "d537c951a59b42672d3191594e8c91b88c41e86e1fb3a3a508dac5b90e3e4915"
-
-[[files]]
-file = "kubejs/data/faetouched/effluvia/gas/vitriol_condensate.json"
-hash = "25fc7ab83efddac97ec11499584fb16906a0745fb4c18c9aa07911ccc65f1ec2"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/gas/zephyr.json"
@@ -5631,11 +5839,15 @@ hash = "ad0df343db3f9ef994762c45b38875f0d45ed217fb3cf9e561e56a7547efca40"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/reaction/acid_mist.json"
-hash = "24908ea604b7f27cd58326ef330d7cb4f3693b36d2589b4ff9b859fc77c19914"
+hash = "312b863400500e8375913b3c9b2bba6d26828650f3715e1a091e70a0eac8577e"
+
+[[files]]
+file = "kubejs/data/faetouched/effluvia/reaction/acid_scrub.json"
+hash = "9373f3a8286731575f882a85315fb3e7ba6aae7decb713a1b1d05478d42fd7dd"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/reaction/afterdamp.json"
-hash = "5ff438ee2e9af3b6ffe8cf55f33ab0af4ae5c70b117bde8a2256d0799fe832ed"
+hash = "ecf75fdbcc3ca938386245ef249f2e6dbb69d1d450e14301f01ccbab4742bb62"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/reaction/annihilation.json"
@@ -5679,7 +5891,7 @@ hash = "1c8e79fb9b2c0d5c52ea45e246c2bda5c4b543504c520ca9abe132f4daa22522"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/reaction/fouling.json"
-hash = "4c667dfbc0054ece4a15a78c226974a567f253a417f60b25ccf4f0b37e917d63"
+hash = "913973b79dbd23fd949fc520c649a704517c778f3bdd02fe14b6bb88c18d9a18"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/reaction/freezing.json"
@@ -5695,7 +5907,7 @@ hash = "2fef216fd55a32003f2a00bd1c810711cb3dabcd39e32b99673b742585a9cb59"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/reaction/hepar.json"
-hash = "7736c4dbdd2192f6ad0b3b54fffd2cc26f29bd06a3214a9ec219640664e7c91c"
+hash = "febbf8a10e33ccc37adc8a87222ff1ad5818b84ea44b1a68f387ff92a13fda19"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/reaction/ice_formation.json"
@@ -5731,7 +5943,7 @@ hash = "0fbe4a54aeeedb17c636533d0b48b1b9f5efba676ec50a3abcb7afba2a309fa9"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/reaction/recombination.json"
-hash = "3950cbfcdda550b7505f654f1da3defa79ef771d27e4146e41099057c82e12b3"
+hash = "264ec3bc310ea0820cb048cabab5fc61978aa710490c1a5c1bb7d96590c5e414"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/reaction/scorching.json"
@@ -5754,8 +5966,8 @@ file = "kubejs/data/faetouched/effluvia/reaction/souring.json"
 hash = "9c2dc8c9b7c642b43e77db8e279df05359f2c3e437f9ec8f2f90a370a2b62e78"
 
 [[files]]
-file = "kubejs/data/faetouched/effluvia/reaction/souring_reek.json"
-hash = "fc019ec31a11a27512a4a1b49e09a00fa60494d4383d88db57acb505535d0902"
+file = "kubejs/data/faetouched/effluvia/reaction/souring_sulfur_dioxide.json"
+hash = "d4fc8578dffeb31dfdbbde9024442186dee5fc7f43f76aa1e2d5e0829064d49c"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/reaction/sublimate.json"
@@ -5779,15 +5991,11 @@ hash = "25a74da77b16dfad7f45a07dfe4c2c580bc967e889e92c657d5460f944d52152"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/reaction/thunder_flash.json"
-hash = "34ce883b04fc6dffaccc812ce71dffb867212be166cc706113d1d9b6327eb814"
+hash = "d0bf191a0a92d3600a71f288aca82a0ca40d89d0098e5dfa89e316a1aa10d61d"
 
 [[files]]
 file = "kubejs/data/faetouched/effluvia/reaction/ventilation.json"
-hash = "a7cce9b1597498d567ccc854b1d37c6e75fa7695c662f49bc094fcd20a635d34"
-
-[[files]]
-file = "kubejs/data/faetouched/effluvia/reaction/vitriol_scrub.json"
-hash = "ecb11942636442c3e8b3f9ca59410d7ef32e9111c6489544b0cf9ce5bae1c328"
+hash = "60e5e18868dbeb4ebbfc56370450fb5f66469958eb06e3b3805f9b224430502b"
 
 [[files]]
 file = "kubejs/data/faetouched/factories.json"
@@ -5802,12 +6010,20 @@ file = "kubejs/data/faetouched/function/try/garden.mcfunction"
 hash = "1e7991908fecc6fa66be4f52e9abf3d5c7258582821ab31aadb69ecc3adfe87e"
 
 [[files]]
+file = "kubejs/data/faetouched/function/try/grades.mcfunction"
+hash = "ffd30d8ed8b9c2160a45d19c70c317ea5ac062eac0965c2a57c43d1f38ec9f7e"
+
+[[files]]
 file = "kubejs/data/faetouched/function/try/moon_moths.mcfunction"
-hash = "52dee6bf89c8e9733759aac965ede8d866f3adcefdc2d40ca0bedfaef8fd801b"
+hash = "d9269abf9c6a1ad047e808928464e30657c19803ac31b02e10a0d4b3e5e8fddc"
+
+[[files]]
+file = "kubejs/data/faetouched/function/try/patterns.mcfunction"
+hash = "aa7c7314eba972dc3338633058682f179016f5ab62d900ecf35824382352d63e"
 
 [[files]]
 file = "kubejs/data/faetouched/function/try/staff.mcfunction"
-hash = "4d4411324f2dea439dc11aab888ba8d9ebe03cef903e4e94ff01793e4cc492a1"
+hash = "b1292f8199d3956e185c07fcb9c95de49cd0a3dc742b854726baaf336f0b7f86"
 
 [[files]]
 file = "kubejs/data/faetouched/function/try/textiles.mcfunction"
@@ -5816,6 +6032,10 @@ hash = "243c6a39cdff8b1a9ecad85f1f8be61b5d46f2e877fae9593e7d944e90e85f63"
 [[files]]
 file = "kubejs/data/faetouched/function/try/thistledown.mcfunction"
 hash = "8e46b5a456ae364edec72f8dfa73c31e4032a2e454863a2caf887a22b59d7140"
+
+[[files]]
+file = "kubejs/data/faetouched/function/try/tree_to_staff.mcfunction"
+hash = "52c58b12f2f4c2ac6614165e6c631e8b77a87500dc402228c74162e929ea15a8"
 
 [[files]]
 file = "kubejs/data/faetouched/function/try/workshop.mcfunction"
@@ -6035,7 +6255,7 @@ hash = "4dfb9af0008396863f4f281cca99fe7c80b478ebab691fbf678360289022590b"
 
 [[files]]
 file = "kubejs/data/faetouched/haftandhelm/piece/lining_sea_silk.json"
-hash = "4c6de96a8a820dfb97a4bd5e6ac8adb0e0f6acf837c4c7c76f20e3d175e1d431"
+hash = "8cdd057414ad2513d1351cb8076ddf05d9609fa64a6d37fc8c01a7f16a0661e9"
 
 [[files]]
 file = "kubejs/data/faetouched/haftandhelm/piece/lining_thistledown_silk.json"
@@ -6079,7 +6299,7 @@ hash = "fbea0e8a11e67fb5807076f314e88766765d96a1721ebe0dbe58dd981fad0e39"
 
 [[files]]
 file = "kubejs/data/faetouched/haftandhelm/piece/sword_blade.json"
-hash = "b36bfe9de357bf66a6268919265952a70f02f7022359ff3d078b4dced9b367b8"
+hash = "3f4161bf8aa7eef9e83fde8136aea224e5f6692a6555bc639290859b60f935ae"
 
 [[files]]
 file = "kubejs/data/faetouched/haftandhelm/piece/sword_hilt.json"
@@ -6126,12 +6346,64 @@ file = "kubejs/data/faetouched/haftandhelm/trait/dye_red.json"
 hash = "200a642d811c68776a988caeb162e82f9d593a164d90f46b80e6a75e0243864e"
 
 [[files]]
+file = "kubejs/data/faetouched/haftandhelm/trait/forged_finely.json"
+hash = "a7fab6e6c3ff997cd2be53f57b37b82efc654da059d26b511dc39620397af9c1"
+
+[[files]]
+file = "kubejs/data/faetouched/haftandhelm/trait/forged_plain.json"
+hash = "5cf636613d2c681652d0eec14e0469613321ecaaf3bdb4957138ef6d65495279"
+
+[[files]]
+file = "kubejs/data/faetouched/haftandhelm/trait/forged_rough.json"
+hash = "2b3bf04b8c171ce22eb653444da46617ca75405bc2ac5f4feccf1b7d97bd7d10"
+
+[[files]]
+file = "kubejs/data/faetouched/haftandhelm/trait/forged_well.json"
+hash = "5211f306b4a27f1bdfcc1c4b68af9dcb8e17af7c0f8bbb54f0541999f9373075"
+
+[[files]]
+file = "kubejs/data/faetouched/haftandhelm/trait/temper_blue_blade.json"
+hash = "a2d6399b4db9db6942cfdaca1b7f29a47627105b5455032d0ddc3d92e8ff1b5c"
+
+[[files]]
+file = "kubejs/data/faetouched/haftandhelm/trait/temper_blue_head.json"
+hash = "d30d66dab60e96f7268c870ad4458f5ed7d69231379e7b474fd48dd7675f56c7"
+
+[[files]]
+file = "kubejs/data/faetouched/haftandhelm/trait/temper_bronze_blade.json"
+hash = "b2d99cb64ff8ab3da1632f40662f2c7b4b44f26fe5872ceedb0719549123dbdd"
+
+[[files]]
+file = "kubejs/data/faetouched/haftandhelm/trait/temper_bronze_head.json"
+hash = "a6c7c1fd8c7e9427e6a1c2f664be62004146bee1f81f8bdced3e82ede946bcdc"
+
+[[files]]
+file = "kubejs/data/faetouched/haftandhelm/trait/temper_none_blade.json"
+hash = "b399457e9fcd4374fcc0971ab522c091d7d12b3b3581b2b92fa565ef0c07e1cc"
+
+[[files]]
+file = "kubejs/data/faetouched/haftandhelm/trait/temper_none_head.json"
+hash = "8c6ddfe2946d0c18fa1a2dc77498b5282c34300f2d7a57cb938d80fae0236d9b"
+
+[[files]]
+file = "kubejs/data/faetouched/haftandhelm/trait/temper_straw_blade.json"
+hash = "49cd1d8573103053f65df6c619e59c5c2baa3173b02223f04a5af70674c2a46a"
+
+[[files]]
+file = "kubejs/data/faetouched/haftandhelm/trait/temper_straw_head.json"
+hash = "7a767e7aad960b268dda4b3451bbe1d7d5071e229a181833b035cd31b0dd32e1"
+
+[[files]]
 file = "kubejs/data/faetouched/handandhearth/process/bleaching_linen.json"
-hash = "05154d1496a56c537016e383e8190b5d59ff76a35835507cd444b12ea1161481"
+hash = "6dd5faf38fa5962a940a156d3383dcc47a415ef85ee19f999e2191fc9765ae82"
 
 [[files]]
 file = "kubejs/data/faetouched/handandhearth/process/bleaching_wool_cloth.json"
-hash = "fc2457b8988121642f042d8ca5a52d5e5790d1739c2f2ad1c740ffc1236d7e56"
+hash = "c5a2d76eb4ca2b69dbac602e8042656f5ac2fe610cd9fd9d736fd44cf124d81c"
+
+[[files]]
+file = "kubejs/data/faetouched/handandhearth/process/combing_byssus.json"
+hash = "dbd708bbe6188cbd0aa49d885eb4d573b4db8619898c6d3934cda01d9a745570"
 
 [[files]]
 file = "kubejs/data/faetouched/handandhearth/process/combing_wool.json"
@@ -6171,7 +6443,7 @@ hash = "43619c7c8fb1a07e2e8ae945ff5d7d890828015e404d63c96a33b6d9db53f56a"
 
 [[files]]
 file = "kubejs/data/faetouched/handandhearth/process/raising_moon_silkworms.json"
-hash = "b3d5fdcba2d1a26ef6f46e5025a8c79252aa7b1839b9a76169881529417da23d"
+hash = "eb5788ab8b39ec3de2890632c8f13a7cfd285cfd631f81d9ff0af4d7234cdec7"
 
 [[files]]
 file = "kubejs/data/faetouched/handandhearth/process/retting_in_a_pond.json"
@@ -6192,6 +6464,10 @@ hash = "d5fb63c7e9f3000a945237a7e64915d26c5b790b532c430c248c1a1e27665917"
 [[files]]
 file = "kubejs/data/faetouched/handandhearth/process/spinning_noils.json"
 hash = "8150e966408723b29d24a79817c1849932784c463fa18614d50bea329d18b552"
+
+[[files]]
+file = "kubejs/data/faetouched/handandhearth/process/spinning_sea_silk.json"
+hash = "c021fd90c029243dc0bb10fd3c438e95b2106727df0b3b1434454dac5449255c"
 
 [[files]]
 file = "kubejs/data/faetouched/handandhearth/process/spinning_tow.json"
@@ -6215,7 +6491,7 @@ hash = "a5b41015dcb34cb2a47182f1584784ea25d3e41b3737ee97f3e7c8f3c764c30e"
 
 [[files]]
 file = "kubejs/data/faetouched/handandhearth/station/linen_laid_out.json"
-hash = "e6276fecab70eb1ba155a3aef742438cec732a15242cba8ac7e19a8c61d531dc"
+hash = "d863d6bf68bfabde721cf2c4eb95138ee961be0f050314ba63f357939b18c97e"
 
 [[files]]
 file = "kubejs/data/faetouched/handandhearth/station/retting_frame.json"
@@ -6235,7 +6511,7 @@ hash = "8a809ec4387d8348813a0f854ab77791feb53f582b2bb9599b90ff58f8c41416"
 
 [[files]]
 file = "kubejs/data/faetouched/handandhearth/station/wool_cloth_laid_out.json"
-hash = "e6276fecab70eb1ba155a3aef742438cec732a15242cba8ac7e19a8c61d531dc"
+hash = "26337499dd5c6d23e61d7e057dc467469f3ab3412fdc44a4ec1cf55e2e1ce3dc"
 
 [[files]]
 file = "kubejs/data/faetouched/handandhearth/station/wool_heap.json"
@@ -6263,7 +6539,7 @@ hash = "9f5d8bcf143300194adc4a3b3309dbb59e536c8f69efaa95a407959cdc5621f5"
 
 [[files]]
 file = "kubejs/data/faetouched/instinct/leshy.guardian.json"
-hash = "889565de109bc85c932c1f932d1d492d0a180e1183da00b7cce6b82d59f13e7d"
+hash = "2ba56739b237d8e04c47d5f06ac05f6a365878a0fb3072ec1ef13c080c0921ff"
 
 [[files]]
 file = "kubejs/data/faetouched/instinct/leshy.tree.json"
@@ -7442,16 +7718,16 @@ file = "kubejs/data/faetouched/lode/vein/tin.json"
 hash = "3682a4315c0fd9ebad03966322004ef8e1469e474337a214aa79a901bd828967"
 
 [[files]]
-file = "kubejs/data/faetouched/loot_modifiers/thistle_seeds_in_grass.json"
-hash = "2b5f28e3f3230abc991ccd2b6def0e008d5d0a0393935731f8fbe8c8ab7616b4"
-
-[[files]]
 file = "kubejs/data/faetouched/loot_table/armour_rings_kit.json"
 hash = "066a38608d243d08469a7f3b32b634e9c8f440f294097290aef9cb848ab9aa7f"
 
 [[files]]
 file = "kubejs/data/faetouched/loot_table/blocks/armour_ring_board.json"
 hash = "ef1a3fa4efe4619addba57caa3e2fd832f40a113d201cf722f2c6bbadc7cc356"
+
+[[files]]
+file = "kubejs/data/faetouched/loot_table/blocks/blackened_silt.json"
+hash = "37997a38dd02eb294cab30c8ef1c31f5e7814cd465c9e49e941229ca40be124a"
 
 [[files]]
 file = "kubejs/data/faetouched/loot_table/blocks/bog_ore.json"
@@ -7480,10 +7756,6 @@ hash = "47d18ce2ae98fed57904e2dba2b92794e2b439ecc0d6f1cf5041bcc3dc5c5ae3"
 [[files]]
 file = "kubejs/data/faetouched/loot_table/blocks/cantrip_tracing_table.json"
 hash = "9d4cbce4f6bdd2ef591925ed88c7a215b5804c5111a8c8f7fec9f06fbfa8dcfe"
-
-[[files]]
-file = "kubejs/data/faetouched/loot_table/blocks/cantrip_workstation.json"
-hash = "204a3008583788fb4dd39ad0651245e9bf10a02fb88e45f18db8f4c5b6b40fae"
 
 [[files]]
 file = "kubejs/data/faetouched/loot_table/blocks/cinnabar_ore.json"
@@ -7542,6 +7814,14 @@ file = "kubejs/data/faetouched/loot_table/blocks/nickel_ore.json"
 hash = "bf6bf21ff63d361ce82b41f74cc16a7dd6e37487ce6141c1cf3c1f0e23a32816"
 
 [[files]]
+file = "kubejs/data/faetouched/loot_table/blocks/rotting_wrack.json"
+hash = "0118a38a4b73df3b56b1c62949c304f715fd2fe4c6993714879a8c2be6081937"
+
+[[files]]
+file = "kubejs/data/faetouched/loot_table/blocks/seeping_silt.json"
+hash = "0ae7367d0903475a5e7739278b604415268c6f728d47f7effb1c1009f5f1763f"
+
+[[files]]
 file = "kubejs/data/faetouched/loot_table/blocks/silver_thistle.json"
 hash = "71d7ed00dc987507b5d81ebab1235df58a7857cb180fbbaef3de3da51a447469"
 
@@ -7560,6 +7840,14 @@ hash = "fd7c21eacd32e7396762c6abf7e1846f9968b678a81faf896fd35faa7b8ee862"
 [[files]]
 file = "kubejs/data/faetouched/loot_table/blocks/tin_vein.json"
 hash = "db71bf19e14682bab59df1d7ea921c9ff917bb71f93b7649d4c00c6dad720cfe"
+
+[[files]]
+file = "kubejs/data/faetouched/loot_table/blocks/wasting_wrack.json"
+hash = "631d3849c62bd4bcc476571f327c1dbf4191c71863fc881e89bf7bcabee424a7"
+
+[[files]]
+file = "kubejs/data/faetouched/loot_table/blocks/wild_thistle.json"
+hash = "6cdc4a1a9dc653dacfd8dfa924818f62f342a85f976686f02d25e1a37e5d186d"
 
 [[files]]
 file = "kubejs/data/faetouched/loot_table/factories/bone_works_schematic.json"
@@ -7582,6 +7870,10 @@ file = "kubejs/data/faetouched/loot_table/haft_cloth.json"
 hash = "76055fa28275308e84302d03279c8307cd913d76c0717e819e1fe350fe05c341"
 
 [[files]]
+file = "kubejs/data/faetouched/loot_table/haft_graded.json"
+hash = "76e2b4721ebde856bb3474101a6339ac4b00af07b884182dee75afa7b1e63ced"
+
+[[files]]
 file = "kubejs/data/faetouched/loot_table/haft_kit.json"
 hash = "8a3686cdee7467ab1136801646ececde866ede43134fff31c93fc99dc1878ff6"
 
@@ -7598,12 +7890,12 @@ file = "kubejs/data/faetouched/loot_table/showcase_sentinel_loot.json"
 hash = "0fc3d66e1e20c1bb032d079293548bbccf2e15609e4b752624f74e6c8180ce81"
 
 [[files]]
-file = "kubejs/data/faetouched/loot_table/thistle_seeds_in_grass.json"
-hash = "4c0436c683de40c692607b4bceac55e516cc6e983c51c5f4819864d0010e84ff"
+file = "kubejs/data/faetouched/moon_moth.json"
+hash = "bbb28f335f3b1ab66c2b4179297dcad244b90c723fe4048b6334114a13d0f2ec"
 
 [[files]]
-file = "kubejs/data/faetouched/moon_moth.json"
-hash = "6e716e7c06ae2da0b7f0515c7a1015d71b5fff5336c430e06f30b9f5f521f7dd"
+file = "kubejs/data/faetouched/neoforge/biome_modifier/add_methane_pocket.json"
+hash = "5c38d759e525affc7a2256f7333fcce992f52a7df0f8eedc5856f924779a0551"
 
 [[files]]
 file = "kubejs/data/faetouched/neoforge/biome_modifier/add_ore_bog_iron_river.json"
@@ -7640,6 +7932,10 @@ hash = "c589840882cce17c6317ca689857bb18328bc48eadc436c19a3b5a70f585d683"
 [[files]]
 file = "kubejs/data/faetouched/neoforge/biome_modifier/add_ore_tin.json"
 hash = "d9f7c9c7f2a8fb1653f441cda47b94bb37ce28e606dfc8258f2d57cc0e954bb6"
+
+[[files]]
+file = "kubejs/data/faetouched/neoforge/biome_modifier/add_wild_thistle.json"
+hash = "50cbe833f53bf3916918ec224921932ccc572969a24babb0efdd71137545b44f"
 
 [[files]]
 file = "kubejs/data/faetouched/neoforge/biome_modifier/remove_coal_and_iron.json"
@@ -7692,6 +7988,10 @@ hash = "3cf4e89f1ec591a3b1d740518bf22caac231a843dd5d45e7ca3dec09fd4453f6"
 [[files]]
 file = "kubejs/data/faetouched/qualia/carry/boil_moon_cocoon.json"
 hash = "e0b15e6f733dcf8ac4b0eb14e0e7261bc3dd1b1b7c10561b0993d9e7a033149f"
+
+[[files]]
+file = "kubejs/data/faetouched/qualia/carry/bow_stave.json"
+hash = "d7a4e3a0537792f8868cecc5d6004f6e81d334bd4b6dfbb13a2385936945d53d"
 
 [[files]]
 file = "kubejs/data/faetouched/qualia/carry/h12_block.json"
@@ -7788,6 +8088,10 @@ hash = "e0927936b53d0fd6bcd363a1ea92c8a903b5b26a1c3eed6983dd601715d29174"
 [[files]]
 file = "kubejs/data/faetouched/qualia/carry/weave_moon_silk.json"
 hash = "a1415f695000facd01e4b37c72229d56f2548025691e79836c01ae8a790b1203"
+
+[[files]]
+file = "kubejs/data/faetouched/qualia/carry/weave_sea_silk.json"
+hash = "96a2161f3d553c6092f5b308aae2077a40bf372092c0f628b68bee223dfb9dd4"
 
 [[files]]
 file = "kubejs/data/faetouched/qualia/carry/weave_thistledown_silk.json"
@@ -8086,12 +8390,20 @@ file = "kubejs/data/faetouched/qualia/spawn/showcase_quarry.json"
 hash = "ac5d6815fd6097294b218937885810d99a1a551fd2338f54285bba0352ad7785"
 
 [[files]]
+file = "kubejs/data/faetouched/qualia/spawn/textile_fleece.json"
+hash = "d0be0d233a4c3d35ea22b1213dc5b21f1d581042e059e3ca3509677ffee1785c"
+
+[[files]]
 file = "kubejs/data/faetouched/recipe/h12_json_smelt.json"
 hash = "a405c6467485f3b83fa5211d49cb951866b376a20bebaa6881da2a4e98f6f057"
 
 [[files]]
 file = "kubejs/data/faetouched/recipe/h12_json_tag.json"
 hash = "6aeff19e814214bab2a2ed855a6d29f6f551cdd1db455ae79565c5f95b708de3"
+
+[[files]]
+file = "kubejs/data/faetouched/sea_silk.json"
+hash = "589ad1115cdc794c03ce2de648d98fb73b09f9b1188ba0e43c590eb976f64db8"
 
 [[files]]
 file = "kubejs/data/faetouched/sheerie.json"
@@ -8104,6 +8416,10 @@ hash = "de32bf2e589ff7082b39ce79429107637c9d2f71619425e17e359f7a99999a0b"
 [[files]]
 file = "kubejs/data/faetouched/stint/pattern/stave_2.json"
 hash = "a4d9fc84c2e349047ec908a7e3b7e5f821dd4a6aadb9603b3e99cf08f41f082b"
+
+[[files]]
+file = "kubejs/data/faetouched/stint/piece/staff/staff.json"
+hash = "3b49a18e1b2c260874940a9d13366c1ad6b250efee726aaf74727f460c5b5b0e"
 
 [[files]]
 file = "kubejs/data/faetouched/stint/sequence/armour/ring_sheet.json"
@@ -8120,6 +8436,10 @@ hash = "50687a6d0071d89beeceeae27049568a097956e0d2fcfae32af51abe8ab42a1d"
 [[files]]
 file = "kubejs/data/faetouched/stint/sequence/staff/study.json"
 hash = "c975cb4ecfd187b69991a330b13f8c9b033bb9b52d5f5f7f8565f7006451b4f5"
+
+[[files]]
+file = "kubejs/data/faetouched/stint/sequence/staff/table_glyph.json"
+hash = "e1dd8cd754fea5053fc958dbb7bbbb82606eeb88a9903f1d56cd80d50363a928"
 
 [[files]]
 file = "kubejs/data/faetouched/stint/sequence/vein/deep_by_ear.json"
@@ -8159,7 +8479,7 @@ hash = "3f587bafd0ff38bc1331a76750aad156f6600a8b3cad26e218e85d9405bc8361"
 
 [[files]]
 file = "kubejs/data/faetouched/stint/target/staff/carve.json"
-hash = "0c87ac34e0afaeb13ac76a894e53fabc30f306c16877a5dc9a32e7a4daf4dcc4"
+hash = "10956c85e8819a89c8631bf2d94bfe711b8398fb6c3bab9b6cc78ab671fbe323"
 
 [[files]]
 file = "kubejs/data/faetouched/stint/target/staff/glyph.json"
@@ -8168,6 +8488,10 @@ hash = "453382a5a61a82af24eb2428575a0af5a81488b01227f88a22a34f3403b84b0d"
 [[files]]
 file = "kubejs/data/faetouched/stint/target/staff/study.json"
 hash = "2bce7ed29b9208be8bdc4ed9201c3d37304aa9d106d185a8fc822ecc45d9def7"
+
+[[files]]
+file = "kubejs/data/faetouched/stint/target/staff/table_glyph.json"
+hash = "fcc18d88812169e6f057a09593763db95802af63e08d4696863313fce0d27d4c"
 
 [[files]]
 file = "kubejs/data/faetouched/stint/target/vein/deepslate_tin.json"
@@ -8311,7 +8635,7 @@ hash = "bab876cd341207c5970b5a63d1962ff5386a81e97f82b92f9619f3dab712ddc2"
 
 [[files]]
 file = "kubejs/data/faetouched/tags/fluid/gases.json"
-hash = "db3abfbbc96bba287fec7f8fa2a8598d226359d7db70512d4de7d6383b54d113"
+hash = "86bcfd144922486f95d829c5d58792cac00d599c10057a2fb53fa271c7061339"
 
 [[files]]
 file = "kubejs/data/faetouched/tags/item/h12_empty.json"
@@ -8323,7 +8647,7 @@ hash = "bce6e4f77586be60f9edf9576a451327d7ee5c34cb66a6ecb4574c571a77208a"
 
 [[files]]
 file = "kubejs/data/faetouched/tags/item/haft_never_soaks.json"
-hash = "181b89b48983c0f7a51d295d0cb78f1b7399b4c08153cd2dfd29a1bcf006afbc"
+hash = "3d2691403a7e02adf534bc9911ab7ad049e2ba9b6166a81350e4bd531276ba7c"
 
 [[files]]
 file = "kubejs/data/faetouched/tags/item/moon_moth_leaves.json"
@@ -8338,8 +8662,16 @@ file = "kubejs/data/faetouched/tags/item/showcase_silver_ores.json"
 hash = "e350c5e170c1702b12e61c70c8e784d404265ea41a8999870864b9cd58dc1e3e"
 
 [[files]]
+file = "kubejs/data/faetouched/tags/item/smith_blades.json"
+hash = "040731d178a2b47038b58124cc7d6138dfc103be8f76913d734f60dbcca0b313"
+
+[[files]]
 file = "kubejs/data/faetouched/tags/item/textile_cloth.json"
-hash = "70e765f600ed597047010b167d3348368512c0731e4a001687f682187a899fc2"
+hash = "e9972869383062aadc70135db2b2fc2a5bf53a60a4bf03c6a923c087a010a375"
+
+[[files]]
+file = "kubejs/data/faetouched/tags/worldgen/biome/clam_seas.json"
+hash = "e3105772b0b3c57b8a8ab4b30683df8065a7ebea6698b7970134e4fa62cbbb24"
 
 [[files]]
 file = "kubejs/data/faetouched/tags/worldgen/biome/moon_moth_woods.json"
@@ -8350,12 +8682,16 @@ file = "kubejs/data/faetouched/tags/worldgen/biome/sheerie_bogs.json"
 hash = "f6e1e91d856a2c9dad39de783dfaed802424e8f0cc855c91a24c6cd415140df1"
 
 [[files]]
+file = "kubejs/data/faetouched/tags/worldgen/biome/wild_thistle_lands.json"
+hash = "54e45cb6fdd59b63e9d0582da2d07a9e85a6b3ce03a75b8bcfe20879a52d2cbc"
+
+[[files]]
 file = "kubejs/data/faetouched/tags/worldgen/structure/sheerie_finds.json"
 hash = "0f18e26ed64ab3ebab8c748fd296aaa9e352b30bdf00f5b08922f497257ba797"
 
 [[files]]
 file = "kubejs/data/faetouched/textile_machines.json"
-hash = "f6302d4412e36a12398e39ec0e65c4718fd46055d4142a9eedadb68011f50943"
+hash = "40bc3989983b73f7418b295d9d0f2d7e7e92a0cc18a7757ec9142f8ebd6aee58"
 
 [[files]]
 file = "kubejs/data/faetouched/thistledown.json"
@@ -8546,6 +8882,10 @@ file = "kubejs/data/faetouched/wards.json"
 hash = "e2a03efce9af4e0b1c37f0ce77a9e873f90ff2588ffb79ccaf21f7034ba426bd"
 
 [[files]]
+file = "kubejs/data/faetouched/worldgen/configured_feature/methane_pocket.json"
+hash = "518f16560f2c4818bdfac890f1fb924bf516ab7326d42b10c88daa731a5d8abb"
+
+[[files]]
 file = "kubejs/data/faetouched/worldgen/configured_feature/ore_bog_iron.json"
 hash = "56f08c0da8fce8ed754013be983da13beb7fc0f562ad9086898f79011c0e97ba"
 
@@ -8572,6 +8912,10 @@ hash = "2ee2b05195eadedf3820daff3836e91b3dafa8f65aa877d21d04146489654b77"
 [[files]]
 file = "kubejs/data/faetouched/worldgen/configured_feature/ore_tin.json"
 hash = "b756ae10648c7382d59ba8c7f0483d6c685f1e4067fa4f192538899cb38e4bff"
+
+[[files]]
+file = "kubejs/data/faetouched/worldgen/configured_feature/wild_thistle.json"
+hash = "7cfade495ef731c560342b66f387fa8f1664d7ef3cadc703a759f5e2158157de"
 
 [[files]]
 file = "kubejs/data/faetouched/worldgen/density_function/cave_zone/pick.json"
@@ -8638,6 +8982,10 @@ file = "kubejs/data/faetouched/worldgen/noise/size_field.json"
 hash = "fccd79d515715c65d6f2cd6c616c20bc85f970b4b8a8ce4c524a6ebbaa138be2"
 
 [[files]]
+file = "kubejs/data/faetouched/worldgen/placed_feature/methane_pocket.json"
+hash = "2cb4aa07ebc7ff67322fedec65f80356a50e652b60a9b038e6fd4af2e8454a86"
+
+[[files]]
 file = "kubejs/data/faetouched/worldgen/placed_feature/ore_bog_iron_river.json"
 hash = "1bacd276ae4856163e777d1800f7f2158c15485cda8098e3dc3453a6448486b5"
 
@@ -8672,6 +9020,10 @@ hash = "79e3646130ade1af51d9d9d2af74ef6cdf58777fdda612acb0cd96c9a47c2e42"
 [[files]]
 file = "kubejs/data/faetouched/worldgen/placed_feature/ore_tin.json"
 hash = "44a224a025af5199624143dd1fed28e5fdb2940c4d826eebbf45d92bfc04460d"
+
+[[files]]
+file = "kubejs/data/faetouched/worldgen/placed_feature/wild_thistle.json"
+hash = "2c63508a3891141548199db628f846d4fa9e0f3c81ccaa34fb472fbd0e9fd99b"
 
 [[files]]
 file = "kubejs/data/faetouched/worldgen/structure/fae_treehouse_village.json"
@@ -8747,7 +9099,15 @@ hash = "06b720c3ebbbb59678344d0e36591fbfe92db91a6f63be3d7480243885b74dd5"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/block/mineable/axe.json"
-hash = "24b4447b3790e1d5121dbc103ac128dbaeb6f83e7c343f370a149c3467efd908"
+hash = "ae2dfbab707769f3376c642d1f46c7f9b8e18da28c0a58468539b5db94bb8e4e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/mineable/hoe.json"
+hash = "947e17f1bebe2b1e931885470bf7d506f929abaf3e5849e7835401f539aabe63"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/mineable/shovel.json"
+hash = "f78b7508785d4500c14c2a38abc1ba46e1e9e78faca33ea10a796b0336b8c0a5"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/entity_type/can_breathe_under_water.json"
@@ -8806,8 +9166,16 @@ file = "kubejs/data/neoforge/data_maps/item/furnace_fuels.json"
 hash = "4d8163df77aa092f1379f699287d2bf44c7c8296b3bc4109db212e069de5baaf"
 
 [[files]]
-file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
-hash = "df266c83eff99545acf3e7144788f26d38d44218fd520feb8e4c6e54107d303e"
+file = "kubejs/data/nock/stint/sequence/rough_bow.json"
+hash = "cbb4651b730265de01346d9fbb76b7142d95a9f8e73fa697be86e88a2cb4d01d"
+
+[[files]]
+file = "kubejs/data/pollard/stint/sequence/log.json"
+hash = "9faf359b58400c689f86f926dc6afac73db4ba4d706fe726d94017b5806eac37"
+
+[[files]]
+file = "kubejs/data/pollard/tags/item/keeps_soundness.json"
+hash = "ae030f8d20ee7e9cd33e661752e0b51348b53a042ec2cb57b12b7d2c47aba6eb"
 
 [[files]]
 file = "kubejs/data/supplementaries/tags/entity_type/jar_catchable.json"
@@ -8931,11 +9299,15 @@ hash = "9f45b6545ca0231181e60b454bd3bf30e6f6c3f73da05d7add4c1bc8b59f5d14"
 
 [[files]]
 file = "kubejs/placeholders-faetouched.md"
-hash = "1516742f9a965b99fd153df830b0e86ae9d642bed8e72dcf0df2c74c8e2745ab"
+hash = "b3ed6983ca540f2a0e570c87bda15a42b54abff365fa28ed235fd94430770486"
 
 [[files]]
 file = "kubejs/server_scripts/faetouched_better_machines.js"
 hash = "9eefc84854f331532cc6ec855cc1ae9947c83982a91600fc5b6e41942f337992"
+
+[[files]]
+file = "kubejs/server_scripts/faetouched_bow_wood.js"
+hash = "6f3aa060234bf79c7dac1e2e947c9e3f25da0eb45c2d226a27cfffbcf91b0741"
 
 [[files]]
 file = "kubejs/server_scripts/faetouched_dowsing.js"
@@ -8947,15 +9319,15 @@ hash = "fdddd64b8521991d4df2fa3278c89c7d51b9511f3bb140c478ec08d5086b4641"
 
 [[files]]
 file = "kubejs/server_scripts/faetouched_factories.js"
-hash = "2c227a6cd9960d2d716bd01dfef2ac4b27ac776636a8c4816ffc361668f3e69f"
+hash = "bf3a694d288c4e8deaa93a6d2b1b981c3b163597fbad3db93fe8479d98b863e4"
 
 [[files]]
 file = "kubejs/server_scripts/faetouched_factory_ghosts.js"
-hash = "afd7ae5f4d4bc2cb9a4891828f30f27a8bbd7625c9a5b873e145336175975013"
+hash = "ffc8e03855a90c6d600cf9125b861b5c5da5ca3f84901bb03cb621ba2f41e35e"
 
 [[files]]
 file = "kubejs/server_scripts/faetouched_garden_start.js"
-hash = "190446360e537222809500fdd5e9f48fc6e392e26d40bb851854485ede255efc"
+hash = "f21e05d5a135f406718fb7073301d297f6b2900d209deb66c554e58ec3e734c3"
 
 [[files]]
 file = "kubejs/server_scripts/faetouched_gas_fans.js"
@@ -8971,7 +9343,7 @@ hash = "fa5c7d32d2c10ae7e1507a30324dd262bb4760a59ed7ed74ceb152808d65d9c2"
 
 [[files]]
 file = "kubejs/server_scripts/faetouched_haft.js"
-hash = "a87bd4867d50e470477b4662f9c7eb3a251d3f3c0208df0f96dd06f72681a10c"
+hash = "1c1db749263c266fc1cae55c974c04e0c607567e1ad9c6893b96ec5237f38225"
 
 [[files]]
 file = "kubejs/server_scripts/faetouched_knack.js"
@@ -8995,7 +9367,7 @@ hash = "114793160719c4113800b0ae34f0098704bf85a91a9313564d1148227a1e1a2a"
 
 [[files]]
 file = "kubejs/server_scripts/faetouched_moon_moth.js"
-hash = "d373256c70e26e80bc67b67c7c71297d10920c16cf76b6c59427233852c2aa5b"
+hash = "01369fabe6754b6b51c86eb0ac8c6d848bb36c3f233cdb6bdfe56abb19cd9be8"
 
 [[files]]
 file = "kubejs/server_scripts/faetouched_ore_cut.js"
@@ -9006,6 +9378,10 @@ file = "kubejs/server_scripts/faetouched_ore_excavation.js"
 hash = "1a7d40563bc11422d4bd711155f273ead49feb15fbd8ba5dfb5abff741251e9f"
 
 [[files]]
+file = "kubejs/server_scripts/faetouched_sea_silk.js"
+hash = "d3b78f21dde91b2e355416b5b3b289f1d1067f017fdf645e0d536c723d883e8c"
+
+[[files]]
 file = "kubejs/server_scripts/faetouched_sheerie.js"
 hash = "a5dd75a6d84a13bedb2addbfa3b2965d325edfe2532c0bc48f804f6ef13c9bc0"
 
@@ -9014,12 +9390,16 @@ file = "kubejs/server_scripts/faetouched_sheerie_appears.js"
 hash = "7cabbf66e9749cf502a17db9826c011a71c0d1f40e1aeacd50e9cb1049a0b1b1"
 
 [[files]]
+file = "kubejs/server_scripts/faetouched_smithing.js"
+hash = "b034f486f0352af6a53134402d7bc93b8daee769e768da56c493897cae592b12"
+
+[[files]]
 file = "kubejs/server_scripts/faetouched_staff_making.js"
-hash = "e5ef9d49c4f1ea3ce079e971f76e013cf15ccbc3ff4d50284061c1650be6088b"
+hash = "6820995f044555422265167a06d96719caf5243e8ac64fe3ff1738b91f204fa0"
 
 [[files]]
 file = "kubejs/server_scripts/faetouched_textile_machines.js"
-hash = "d2929edc40a8104173bd493956caa65b967b81499eca3981ba8edb5d245050f7"
+hash = "9f4b51bae914a480539d178f10d5461d1df509d6b4fef9dafdcd1f53778466e0"
 
 [[files]]
 file = "kubejs/server_scripts/faetouched_textiles.js"
@@ -9042,6 +9422,10 @@ file = "kubejs/server_scripts/faetouched_wards.js"
 hash = "29f093e83ee2944fed7d682c4e2078b6a4801d33778ae337967fc0a19adaabe2"
 
 [[files]]
+file = "kubejs/server_scripts/faetouched_wild_sheep.js"
+hash = "76c836a94f3e72636455cd3dd44483acfd7295233385d8e3be2520f863c769e3"
+
+[[files]]
 file = "kubejs/server_scripts/main.js"
 hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
@@ -9051,7 +9435,7 @@ hash = "7d083a93ea93de3a1c340b47eb5143a091a17cc7b79e863b6e17373c2a1e675b"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/cantrip_pens.js"
-hash = "9c7d260bab37f4b359f0d429322f89206be5fd221ed27b019e07f04fc1c94677"
+hash = "035d005f55c46c3018172c3152284ac2226daf6ae27e69c2556d0b9216710412"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/h12_recipes.js"
@@ -9062,12 +9446,16 @@ file = "kubejs/server_scripts/test_world/h13_recipes.js"
 hash = "02b4a91fda7d1224e813bc8dfe6787a9cbefcad2f9758b3cdc0ce52c975a02ab"
 
 [[files]]
+file = "kubejs/server_scripts/test_world/h27_recipes.js"
+hash = "6cd7d9db98e154138c3e3f7b2855b2a57e20574ebbd751b5ce916a4dd2446a76"
+
+[[files]]
 file = "kubejs/server_scripts/test_world/h4_suite_test.js"
 hash = "14158556e724a9f46856cb27dd69bbecdb589296dceb7c76fc98ca4d0ea4b93b"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/modules.js"
-hash = "4e50a317cdec063773836090bfb19176894a28261c309edcdab09ce8a80b066f"
+hash = "307cbf0c42183988cc9d5db941a8f3d43065a12b9318a124c69a295f1b22960c"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/runner.js"
@@ -9135,15 +9523,23 @@ hash = "6d86aeb135ac571b47e9addc3df743a1a5be7c92ee0aeb2d84f0aa4b122e1025"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/c2_cantrip_building.js"
-hash = "5a9f43398704e301729b5ed036dd9c2994334759a99451dcf8b491008eb274a7"
+hash = "05b8962d97fb0274e9690986ca4e0db45ce8672478fa115944871dcd3b0dfb90"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/c3_cantrip_log_to_cast.js"
-hash = "3844e624b3c3baf8f8a6806cef93091018575ea046d723cd6a2eb23eb4c4e1c4"
+hash = "26c89cde757438674d5b5045dc9b8b8ce0dcfe8c0e4924f63b64ef64b223ea3c"
+
+[[files]]
+file = "kubejs/server_scripts/test_world/tests/c4_cantrip_tree_to_cast.js"
+hash = "f30c64ab0ccadb49de00436c49595272b176b3f726bf37b1da3fc2fe84360a1e"
+
+[[files]]
+file = "kubejs/server_scripts/test_world/tests/c5_stint_staff_on_table.js"
+hash = "3859dad703c736800ff741fb23895a6b9853c9d68c8778c1c2d58cbe05b95bad"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/e1_effluvia_clouds.js"
-hash = "9fa698dc5ff6413e405401df5270e079c8daafd33039217b97eaa40b4ce5ebc5"
+hash = "4b8e82d214a5ab1f0474a8f6c25940b3e0b3c1573a71a4f749a7b93718efb533"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/e2_effluvia_machines.js"
@@ -9151,7 +9547,7 @@ hash = "59dbdc1827bcc3e0c71d8349800f37d1383f6a629912ccbe0fbde95886814933"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/e3_effluvia_reactions.js"
-hash = "656da379caf1453303a938f639f1f5319b7c00c1a6dc4a3098b69eb7b9e3f615"
+hash = "f0b97d1aecc1f69ad0510707f50b05409bbb088b35e96ebc338f339b16bd69de"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/f1_citadel_tick_rate.js"
@@ -9171,7 +9567,7 @@ hash = "9ac39c7d20a60ff855c5096a159bf4f7e47079cd0bb9d709f325f94708fcdff3"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/g2_garden_start.js"
-hash = "9c7efc912d5f3f4f017bd0ff21fc1561d0032f028f3f8bd9fcbd749f0056433f"
+hash = "c143c872eba01a3a0494bbc9913f15231d413dd16be11189e515b307a32885f3"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/h10_qualia_effects.js"
@@ -9246,6 +9642,10 @@ file = "kubejs/server_scripts/test_world/tests/h26_heddle_faces_pick.js"
 hash = "20209a8d35c3c72248f5cd139ab22adb4fc46afb11a9a2e02a99e38da7d49780"
 
 [[files]]
+file = "kubejs/server_scripts/test_world/tests/h27_heddle_machine_rule.js"
+hash = "19a5d79f41c45878cbb475e55bdd9797908baf98f19b41db7fca7f7bf0eb7a71"
+
+[[files]]
 file = "kubejs/server_scripts/test_world/tests/h2_heddle_scripts.js"
 hash = "3deaaa9f55af8de2fdcf870ddbf6e35dd760e282f56129e900f07ebb422c0251"
 
@@ -9276,6 +9676,18 @@ hash = "72cd127ee16acbe017b68d23ec813fba469c2b95334d947f36c1c1392d5439db"
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/h9_qualia_entities_look.js"
 hash = "46616042ac2bab9365f0357daa155732727ddcc6dc2042cdbbd66d0761ef6638"
+
+[[files]]
+file = "kubejs/server_scripts/test_world/tests/hh1_metal_grades.js"
+hash = "433258fa8c8f258e9e8c817c2e3a9330e57320727085fdd251ef66ab1ff2bb67"
+
+[[files]]
+file = "kubejs/server_scripts/test_world/tests/hh2_patterns.js"
+hash = "a30daa96f038f4a4dcc0d145945b491b99eaa1f4381d51770bc72f6997b7537d"
+
+[[files]]
+file = "kubejs/server_scripts/test_world/tests/hh3_pattern_board.js"
+hash = "199a0c77d2be41c085690a0c0b7a32a46f9c6ecbfb481639db7d627c5d3673df"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/k1_knack_files.js"
@@ -9463,7 +9875,7 @@ hash = "2e47e4b04e111a9cd495cd3996492d8dfb72da98a0540e6a2114294958a616be"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/tx2_bleaching.js"
-hash = "2bd2ddbe4bd4c9b08516c4d84143bf1c2ceeafdf9822a5ce9f54e347ec384e76"
+hash = "a264ca5a5723cc606480ba7b1424b8614279a22d699cefcc1d2346ff57cb9e58"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/tx3_machines.js"
@@ -9471,15 +9883,19 @@ hash = "5ac9408dd102a6e36f01532dc4bd320dee65fd6e079d947431299a6350488f10"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/tx4_wool.js"
-hash = "2e28700870db8f462269639b90be7ad2ce74ad44596591e0b0273618f7dd888c"
+hash = "9d15c8936448b60674688d33395e03439aef3babb3d9167dccbb82bd7684272a"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/tx5_thistledown.js"
-hash = "c414021178add5ae867d15a4343e446fb5cb2a7c67a0c3769522ec331616a817"
+hash = "5450cbd5d7ca1f85bd087fb265c5e2e289b836d2e0723c6ebf575c9f21cfe6ef"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/tx6_moon_silk.js"
-hash = "4c3272fe240e41c7d49f6df399a8f78ce821cf65df7cfbdb84cf47084398631e"
+hash = "b7219081cfd39b3a0e42a51d9b1a2ae4cdc054c6224020e6537f7c34dca0e04d"
+
+[[files]]
+file = "kubejs/server_scripts/test_world/tests/tx7_sea_silk.js"
+hash = "84705a4a4596f05835112d1d7766c41c5e8db3924003291dce417f23d9fd9188"
 
 [[files]]
 file = "kubejs/server_scripts/test_world/tests/u1_stint_alone.js"
@@ -9551,7 +9967,7 @@ hash = "9ada11626366340996415d52576097da4b265e7c0cf78aad36be49edbbb91a77"
 
 [[files]]
 file = "kubejs/startup_scripts/faetouched_cantrip.js"
-hash = "9d603c6ff4df45a242222d7122cd962aa987f17be245e38034638f0d474de45e"
+hash = "fc567b6555579d7389b20d054617fec6daa8cb0722b1e5c77612a1aed1e66dc9"
 
 [[files]]
 file = "kubejs/startup_scripts/faetouched_factories.js"
@@ -9559,7 +9975,7 @@ hash = "a5282df782589e9f8eafcd11e521939330b84c82894a0020ccbdbee89a16ded3"
 
 [[files]]
 file = "kubejs/startup_scripts/faetouched_gases.js"
-hash = "472a78248adf1c0afaade0891c9f7eafa575ec0da3cb989e97ffcbfa7cc9cb79"
+hash = "aee0cd5c7cb2ed1323b181ea3978a217c3f0b932b991d8ee70e7c426265be4cf"
 
 [[files]]
 file = "kubejs/startup_scripts/faetouched_haft.js"
@@ -9583,11 +9999,19 @@ hash = "061d4693f0850e36794c0dcb6beab07c6784715353802de063220a3b13158b57"
 
 [[files]]
 file = "kubejs/startup_scripts/faetouched_moon_moth.js"
-hash = "a6b74b913ae0b95871bbbd0fcec695d5345febb8d91a7ac84420fdf0121343ea"
+hash = "066549382187557e456eb1c1ba3a34a17ab31f732c80164eef1b82e6fe37d00a"
+
+[[files]]
+file = "kubejs/startup_scripts/faetouched_sea_silk.js"
+hash = "40a951331c3770b595c93b2086a3db8ed1ae4e1d88484e1c5e51837ebd6c1296"
 
 [[files]]
 file = "kubejs/startup_scripts/faetouched_sheerie.js"
-hash = "9b7de26885e1fd6d3b577bee564773c02dd1637b07f36f333633f39acf2e35c1"
+hash = "d8509c0e039d59a1e32ec0091c3e80f0e7842a304ceb86c18daac35824b227e5"
+
+[[files]]
+file = "kubejs/startup_scripts/faetouched_smithing.js"
+hash = "cb1b258b10633e781094ec766e7617d21e2ae91bb372529bdfb73042b8cd630d"
 
 [[files]]
 file = "kubejs/startup_scripts/faetouched_staff_making.js"
@@ -9599,7 +10023,7 @@ hash = "4f565ed19afd089959e29329a65bad207e4a03e35fc3f1bbb012f4e61e05d006"
 
 [[files]]
 file = "kubejs/startup_scripts/faetouched_textiles.js"
-hash = "4c22799c5781f75999954e12b6d60e986878f07d01e785ae8f51d566257c30ca"
+hash = "1722917575197a965f75a6637d20c1060719e5f51e126eadf51316c6e54cfa23"
 
 [[files]]
 file = "kubejs/startup_scripts/faetouched_veins.js"
@@ -9730,8 +10154,8 @@ hash = "9efd2467725934e660f256346950d4e10ca44f034475ce8909a29fe0790dd5cc"
 metafile = true
 
 [[files]]
-file = "mods/anneal-0.2.1.jar"
-hash = "62dc60566bfa42497ecce8c5c2fa7ff78322630716f86a29b9f86e496e738e93"
+file = "mods/anneal-0.4.0.jar"
+hash = "e7df7eb7ab4afe8fe705ac07c33deb1e6b3488ddab53650de8ffb767028fce1c"
 
 [[files]]
 file = "mods/apothic-attributes.pw.toml"
@@ -9874,8 +10298,8 @@ hash = "992b0dca9683f225fc774d779762d18a009f2d82b9d051e7c0b55a33a95d9238"
 metafile = true
 
 [[files]]
-file = "mods/cantrip-0.26.0.jar"
-hash = "d7fcb2a7eaff0103165d2cfe9d47586e9c2c7590c6ffe7ccb24c80a0cf7b5423"
+file = "mods/cantrip-0.27.0.jar"
+hash = "20f741e0507a2b351941a6ae6291977644c9c4775b2edc70991223899f56121c"
 
 [[files]]
 file = "mods/chimes.pw.toml"
@@ -9983,8 +10407,8 @@ hash = "00d711d2a5b3f080d055d61917caf70fd1d06fe07f86dbe91edf7f802ae5e085"
 metafile = true
 
 [[files]]
-file = "mods/cotter-0.2.1.jar"
-hash = "7dd78bf2987c8c6c8a55354502975d2736ed1409ed083d6df92214a6d082ecb9"
+file = "mods/cotter-0.3.0.jar"
+hash = "90f19cf930288da941ad008cc232e14e0b2fe30872e25e0325277b1f29ce500a"
 
 [[files]]
 file = "mods/crafting-tweaks.pw.toml"
@@ -10117,8 +10541,8 @@ hash = "a732177dc10c768b4891628bc549db93dd99dd4e76b1f79088643eb4a2e6ae30"
 metafile = true
 
 [[files]]
-file = "mods/dwindle-0.6.1.jar"
-hash = "fd2345ffb9f500e0e936e2d9402139a6f5d5d6ec69fe1d25b6228b7ad6a60968"
+file = "mods/dwindle-0.13.0.jar"
+hash = "767f50ce4bd4bb5908bfb4611f7209fc00cf6f37c5e9e03e2f3ad91195a5eed0"
 
 [[files]]
 file = "mods/dynamic-trees-biomes-o-plenty.pw.toml"
@@ -10196,8 +10620,8 @@ hash = "97aa4d9afacc557538f09e0319418a44b3c98f4d5ea653136421afc28d2abb94"
 metafile = true
 
 [[files]]
-file = "mods/effluvia-0.0.2.jar"
-hash = "3ad5454365c7365dbefd07daddebc42e1e27ac41f7bc626cb89d33f2b0e80418"
+file = "mods/effluvia-0.1.0.jar"
+hash = "a46a4901bfefaddb3d6d739c2a3d1527dc09a9deaabd218fb061493d1838e7d1"
 
 [[files]]
 file = "mods/effortless-building.pw.toml"
@@ -10270,8 +10694,8 @@ hash = "05ee4ef705be6c27f547ac6b7c67ade7414b2bd3891b6a0d270ab06dcb761e01"
 metafile = true
 
 [[files]]
-file = "mods/faetouched_fixes-1.40.0.jar"
-hash = "229612d5ef68b252a3c294ca351f4c60f16c1206af6d5282d59bac2b2631772a"
+file = "mods/faetouched_fixes-1.45.0.jar"
+hash = "7e36fedc15077efa29723a4b249b0b713d167d7d7192f48275aad9c0d5c6cbf8"
 
 [[files]]
 file = "mods/fairy-lights-fabric.pw.toml"
@@ -10375,7 +10799,7 @@ metafile = true
 
 [[files]]
 file = "mods/gobo-0.1.0.jar"
-hash = "0c00ea00b34c01ea66ea6820ec808019049f82be385edf7363e6558c207b9e08"
+hash = "1500ae32f0a0fadab515e57927bb63aec52768f61a84c5a2fca061497d117165"
 
 [[files]]
 file = "mods/gravestone-mod.pw.toml"
@@ -10388,12 +10812,12 @@ hash = "fca7568bc3091a83e4521526db47470fdba120f8763639607147a9d57580150b"
 metafile = true
 
 [[files]]
-file = "mods/haftandhelm-0.6.0.jar"
-hash = "21cee66c2c0dd3626030c3c91a88b601fc934e57241e6ed1ed90525d467997b9"
+file = "mods/haftandhelm-0.7.0.jar"
+hash = "b84e1723083ddde2f7e9f81783dd2fbee52e78a572a87591907dca8a4f8b8f4c"
 
 [[files]]
-file = "mods/handandhearth-0.9.0.jar"
-hash = "98fcf9485451d469a0aba74e5c6a7f5856e5dcd29afe63f265116b4a5c912cbe"
+file = "mods/handandhearth-0.10.0.jar"
+hash = "6c47b096d9da39af62ce97f04e137a8dd08da4a6800945b565fa90055e92f2b9"
 
 [[files]]
 file = "mods/hang-glider.pw.toml"
@@ -10406,12 +10830,12 @@ hash = "1e5b320ad839b14df9754644d36a10bc745bf165da797b9b195136ee6b1f06a7"
 metafile = true
 
 [[files]]
-file = "mods/heddle-0.35.0.jar"
-hash = "1f9bae90f787fddcb16d9e94ddfbacbf88291afc41bcffb6a30f28e95e680a87"
+file = "mods/heddle-0.39.0.jar"
+hash = "b1cfaf414c5ae6e81810dc294d388600a615732dcb63bbebb767f1ad91c0d2e2"
 
 [[files]]
-file = "mods/helve-0.7.1.jar"
-hash = "d0a945af1a8a6acf688ad702a161bb14857f9f78d2123baf68365beee406a91e"
+file = "mods/helve-0.8.0.jar"
+hash = "7adca57e22737477b81c264a97164fd2b87c704da2532739b0eec64ced39e03d"
 
 [[files]]
 file = "mods/highlight.pw.toml"
@@ -10469,8 +10893,8 @@ hash = "d4454326c14a7e9812c3c0bea883f253664abcc02d278766b2bf3a5bc0926d42"
 metafile = true
 
 [[files]]
-file = "mods/instinct-0.40.0.jar"
-hash = "c5fbfc92e5c4e1c4c6343743c87991339a5b88620bc4ff276dd22dd1806891cb"
+file = "mods/instinct-0.41.0.jar"
+hash = "f754ece136dba1e6c5c8e4b2f0c967971b26b5bd392dcf57c6f35c2b5a8a305e"
 
 [[files]]
 file = "mods/inventory-essentials.pw.toml"
@@ -10529,7 +10953,7 @@ metafile = true
 
 [[files]]
 file = "mods/knack-0.4.4.jar"
-hash = "49500b4c626cc1fa81dc93b833d41a20b4668bf24dd1a7c70a1eac70b13fdf97"
+hash = "7c09ee5c631c6b9c83f0073acdd75e75e93372568053c327ba5066d9f6d7e5b0"
 
 [[files]]
 file = "mods/konkrete.pw.toml"
@@ -10603,7 +11027,7 @@ metafile = true
 
 [[files]]
 file = "mods/lode-0.2.3.jar"
-hash = "5b01990cf4f0ad313ccd5c860c610d9c70fa61ba5775690b9cbd5cc4b43b1d20"
+hash = "9b5128981a2ea204177a7f6b6554a5dfbe563b78b6070d8804fff659bdbd3cbd"
 
 [[files]]
 file = "mods/macaws-bridges.pw.toml"
@@ -10726,8 +11150,8 @@ hash = "4dee3327d619b61a7412d2063faed2c95606dbf3d0fa7b8de49720c6867f99b1"
 metafile = true
 
 [[files]]
-file = "mods/nock-0.7.1.jar"
-hash = "a7ea742cba9ff4da7ae352674fa1b6cca9e8c87b68de71e91ecd65244ce35118"
+file = "mods/nock-0.7.3.jar"
+hash = "d048d7bb879295352422337e08e8d77200b93f3c80f42c5f174fe019566c048c"
 
 [[files]]
 file = "mods/o123456789-backport.pw.toml"
@@ -10781,7 +11205,7 @@ metafile = true
 
 [[files]]
 file = "mods/pollard-0.8.0.jar"
-hash = "272291ffc9fa418d887eb9bca3d97e4c8efcc47b6023f6dc084668ff51ae6dc9"
+hash = "66dbfa1737f07fcd63c886335efee7c9714a1d665f8d6eb40a585395ab7c8080"
 
 [[files]]
 file = "mods/polymorph.pw.toml"
@@ -10809,8 +11233,8 @@ hash = "92e1e5d22e071ae1d5b17984905eae081809bd946ecf48614ff8312aa8308b69"
 metafile = true
 
 [[files]]
-file = "mods/qualia-0.11.3.jar"
-hash = "3dfb701ffcc42f65fcce68d8c4c88a0e20889cc9ba55ac1cb3fb2c1f461a4e65"
+file = "mods/qualia-0.15.0.jar"
+hash = "493c610ec5c36b9197e02489e2d8fded820fdf9ffbc4c2a71f4c114c3eeceb84"
 
 [[files]]
 file = "mods/regions-unexplored.pw.toml"
@@ -10863,18 +11287,13 @@ hash = "51c7fbbf6e1d09a29ad010ae0a9f11e966030b013e6d543965e74b7f5f78b339"
 metafile = true
 
 [[files]]
-file = "mods/smooth-loading-screen.pw.toml"
-hash = "dbef35313a16f71d2bc0c75a65bf3ccfe9121057e403e870474d1db5cacf6124"
-metafile = true
-
-[[files]]
 file = "mods/smooth-swapping.pw.toml"
 hash = "9a71368d46032de5bbc993121f9369c21616f5419d9e066413b0f033525c65e1"
 metafile = true
 
 [[files]]
 file = "mods/snag-0.1.1.jar"
-hash = "88ecd400fc7b9e7c1b15e86670be38d2a323d40b445aeb4a4f0ebdd9da525e38"
+hash = "db40406964d0de16b6ddb73cbeec8d248ef54ccf374a4d6fa382d44c8895c02d"
 
 [[files]]
 file = "mods/sodium.pw.toml"
@@ -10922,8 +11341,8 @@ hash = "3854df2953f76aa810f2934fac806b44c894a6dc746ccb15452649b28b9b2be7"
 metafile = true
 
 [[files]]
-file = "mods/stint-0.30.0.jar"
-hash = "49b826168119143b20c6d070ffa2c8ff11292b5e02bb407259b3c27ccf320e86"
+file = "mods/stint-0.33.0.jar"
+hash = "336a7188645cafbf6861c4d3e37181f9edd4cfcf85c8ddeb568ac44b693c76fd"
 
 [[files]]
 file = "mods/stony-cliffs-are-cool.pw.toml"
@@ -10967,7 +11386,7 @@ metafile = true
 
 [[files]]
 file = "mods/tendon-0.3.2.jar"
-hash = "7623200cf5018b849573c37dbd2b9f393ed7b6852258ae393be35392d2c56310"
+hash = "f9edc1cd54dd08b5b7e8bff6c2f96d8b7d216ecf87086faf14fb68e0bb0aa28d"
 
 [[files]]
 file = "mods/terrablender.pw.toml"
@@ -11005,8 +11424,8 @@ hash = "c1e0c805d5ccd49535a6820aa8a2461a516437f90312fcadd393f928e3ce7bf2"
 metafile = true
 
 [[files]]
-file = "mods/trellis-0.6.0.jar"
-hash = "2dc45ad661882eb0eba38c1f7783672271fb938bc0c4cc103f6c0172e8cd62a9"
+file = "mods/trellis-0.7.1.jar"
+hash = "ba9403101e3010f69c97e2430834350d229b509c0367dde445d6ecf976357cd3"
 
 [[files]]
 file = "mods/underground-rivers.pw.toml"
@@ -11034,8 +11453,8 @@ hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
 metafile = true
 
 [[files]]
-file = "mods/wicket-0.3.1.jar"
-hash = "b15d02c3af6b60d0a45486ee03b568cf9544c8e629802c9ebc7d373f6eac4525"
+file = "mods/wicket-0.20.0.jar"
+hash = "f00f1bd1c5bd52014996b4d8a4131c7b70d7a5a768f4ddc3f54cc622c4749f81"
 
 [[files]]
 file = "mods/wits.pw.toml"

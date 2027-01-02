@@ -2,7 +2,7 @@
   "format": 1,
   "item": "faetouched:safety_lamp",
   "signals": {
-    "faetouched:firedamp": "blue",
+    "faetouched:methane": "blue",
     "faetouched:carbon_dioxide": "gutter"
   }
 }

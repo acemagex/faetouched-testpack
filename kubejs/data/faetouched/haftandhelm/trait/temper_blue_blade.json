@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "name": "haft.faetouched.trait.temper_blue_blade",
+  "places": "blade",
+  "when": {
+    "type": "qualia:quale_is",
+    "quale": "anneal:temper",
+    "exactly": "blue",
+    "carrier": "item"
+  },
+  "lasts": {
+    "edge": 1.3333
+  },
+  "damage": 0.95
+}

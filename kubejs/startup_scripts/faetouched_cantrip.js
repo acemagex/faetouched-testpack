@@ -1,32 +1,18 @@
 // Cantrip's first playable staff (systems suite phase 2, B-212; suite/cantrip/docs/api-sketch-0.4.md, section 10): the pack's
 // staff and its five cut gems, of Cantrip's own item classes, and the test creatures of the pens. All placeholders with plain
 // names. The parts' files are written by prototypes/magic/pack-slice.js, the pens and the ready staves by
-// server_scripts/test_world/cantrip_pens.js, the textures by tools/placeholder-art.mjs. With 0.5.0 (B-220, api-sketch-0.5.md, section 9)
-// come the workstation, raw gems, the spellbook and seven test curios, and with 0.19.0 the staff workshop's blocks, worked by hand in the
-// world (knowledge/gameplay/diegetic-ui/staff-station.md).
+// server_scripts/test_world/cantrip_pens.js, the textures by tools/placeholder-art.mjs. Beside them raw gems, the spellbook, seven test
+// curios (B-220), and the staff workshop's blocks, worked by hand in the world (knowledge/gameplay/diegetic-ui/staff-station.md).
 
-// Cantrip before 0.4.0 has no staff to register: with one the pack loads as if none of this were here.
-var CantripStaff = null
+// Without Cantrip the pack loads as if none of this were here. One older than 0.25.0 stops the start: see the blocks.
 if (Platform.isLoaded('cantrip')) {
-  try { CantripStaff = Java.loadClass('dev.acemagex.cantrip.api.item.StaffItem') } catch (err) { CantripStaff = null }
-}
-// And before 0.5.0 no workstation.
-var CantripStation = null
-if (CantripStaff != null) {
-  try { CantripStation = Java.loadClass('dev.acemagex.cantrip.api.block.WorkstationBlock') } catch (err) { CantripStation = null }
-}
-// Before 0.19.0 no workshop: each of its blocks by its name here and the name of its class.
-var CantripWorkshop = {}
-if (CantripStation != null) {
+  var CantripStaff = Java.loadClass('dev.acemagex.cantrip.api.item.StaffItem')
+  // The workshop's blocks: each by its name here and the name of its class.
+  var CantripWorkshop = {}
   ;[['faetouched:cantrip_staff_stand', 'StaffStandBlock'], ['faetouched:cantrip_cutting_block', 'CuttingBlock'], ['faetouched:cantrip_attuning_stone', 'AttuningBlock'], ['faetouched:cantrip_reading_stand', 'ReadingBlock']].forEach(function (b) {
-    try { CantripWorkshop[b[0]] = Java.loadClass('dev.acemagex.cantrip.api.block.' + b[1]) } catch (err) { /* an older Cantrip */ }
+    CantripWorkshop[b[0]] = Java.loadClass('dev.acemagex.cantrip.api.block.' + b[1])
   })
-}
-// The old station goes only when the author has played the workshop and says so (staff-station.md, "Changing Over"). Switched on, its name
-// is one more name of the staff stand: a station in a world or a chest is a stand then, with all that lay in it. It can't be taken back.
-var OLD_STATION_GOES = false
-var cantripStationGone = false                                // set as the blocks are registered, which is before the items are
-if (CantripStaff != null) {
+
   StartupEvents.registry('item', function (event) {
     var Properties = Java.loadClass('net.minecraft.world.item.Item$Properties')
     var CutGemItem = Java.loadClass('dev.acemagex.cantrip.api.item.CutGemItem')
@@ -47,12 +33,10 @@ if (CantripStaff != null) {
     ;['faetouched:cantrip_gem_j1', 'faetouched:cantrip_gem_j2', 'faetouched:cantrip_gem_j3', 'faetouched:cantrip_gem_j4', 'faetouched:cantrip_gem_j5'].forEach(function (id) {
       event.createCustom(id, function () { return new CutGemItem(new Properties()) })
     })
-    if (CantripStation == null) return
     var SpellbookItem = Java.loadClass('dev.acemagex.cantrip.api.item.SpellbookItem')
     var BlockItem = Java.loadClass('net.minecraft.world.item.BlockItem')
     var Registries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
     var Location = Java.loadClass('net.minecraft.resources.ResourceLocation')
-    if (!cantripStationGone) event.createCustom('faetouched:cantrip_workstation', function () { return new BlockItem(Registries.BLOCK.get(Location.parse('faetouched:cantrip_workstation')), new Properties()) })
     Object.keys(CantripWorkshop).forEach(function (id) {
       event.createCustom(id, function () { return new BlockItem(Registries.BLOCK.get(Location.parse(id)), new Properties()) })
     })
@@ -65,25 +49,18 @@ if (CantripStaff != null) {
     })
   })
 
-  if (CantripStation != null) {
-    StartupEvents.registry('block', function (event) {
-      var BlockProperties = Java.loadClass('net.minecraft.world.level.block.state.BlockBehaviour$Properties')
-      var SoundType = Java.loadClass('net.minecraft.world.level.block.SoundType')
-      if (OLD_STATION_GOES) {
-        var Location = Java.loadClass('net.minecraft.resources.ResourceLocation')
-        try {
-          CantripWorkshop['faetouched:cantrip_staff_stand'].takesOver(Location.parse('faetouched:cantrip_workstation'), Location.parse('faetouched:cantrip_staff_stand'))
-          cantripStationGone = true
-        } catch (err) {                                       // before Cantrip 0.25.0 what lies in a station would be lost
-          console.warn('The old staff station stays: this Cantrip has no stand that can take its place. ' + err)
-        }
-      }
-      if (!cantripStationGone) event.createCustom('faetouched:cantrip_workstation', function () { return new CantripStation(BlockProperties.of().strength(2.5).sound(SoundType.WOOD)) })
-      Object.keys(CantripWorkshop).forEach(function (id) {
-        event.createCustom(id, function () { return new CantripWorkshop[id](BlockProperties.of().strength(2.5).sound(SoundType.WOOD).noOcclusion()) })
-      })
+  StartupEvents.registry('block', function (event) {
+    var BlockProperties = Java.loadClass('net.minecraft.world.level.block.state.BlockBehaviour$Properties')
+    var SoundType = Java.loadClass('net.minecraft.world.level.block.SoundType')
+    var Location = Java.loadClass('net.minecraft.resources.ResourceLocation')
+    Object.keys(CantripWorkshop).forEach(function (id) {
+      event.createCustom(id, function () { return new CantripWorkshop[id](BlockProperties.of().strength(2.5).sound(SoundType.WOOD).noOcclusion()) })
     })
-  }
+    // The staff station the pack had before its workshop: its name is one more name of the staff stand, so a station in a world or a
+    // chest is a stand, with its staff on it and what else lay in it at its foot. Nothing catches an error here on purpose: a Cantrip
+    // that cannot do this would empty the stations, and so the game stops before any world is open.
+    CantripWorkshop['faetouched:cantrip_staff_stand'].takesOver(Location.parse('faetouched:cantrip_workstation'), Location.parse('faetouched:cantrip_staff_stand'))
+  })
 
   if (Platform.isLoaded('entityjs')) {
     StartupEvents.registry('entity_type', function (event) {

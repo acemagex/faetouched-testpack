@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "block": "faetouched:rotting_wrack",
+  "gas": "faetouched:methane",
+  "chance": 0.5,
+  "turns_into": "faetouched:wasting_wrack",
+  "turn_chance": 0.019
+}

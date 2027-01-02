@@ -3,10 +3,9 @@
 //   /cantrip test pens again    the pens filled anew
 //   /cantrip test pens clear    the creatures gone, your game mode back
 //   /cantrip test staff 1|2|3   a ready staff in your hand: attuned, full; the third holds the two spells one holds the button for
-//   /cantrip test station       a workstation on the lane with both ready staves in it, raw gems, the curios and the spellbook for you,
-//                               and every cut known but S6 (B-220)
-//   /cantrip test workshop      two staff stands on the lane with a ready staff on each, the first one yours (0.19.0), and a cutting block
-//                               with raw gems (0.20.0), an attuning stone (0.21.0) and a reading stand (0.24.0) beside them
+//   /cantrip test workshop      two staff stands on the lane with a ready staff on each, the left one yours, and a cutting block with raw
+//                               gems, an attuning stone and a reading stand beside them; raw gems, the curios and the spellbook for you,
+//                               and every cut known but S6
 // Only in a world made as "Faetouched Test"; elsewhere each says so and does nothing.
 //
 // The pens stand in a row along x, 9 by 9 inside, walls of solid stone 3 high, a block of space between two. The lane runs
@@ -199,54 +198,22 @@ function cpStaff(ctx, which) {
   return 1
 }
 
-// The station of the second play stop: its two staves are made by the same commands as the ones in hand. A command run inside a
-// command is done only once that one has ended, so what needs the one before comes a few ticks later (C2 found it: the staves were
-// taken before they were made).
-function cpStation(ctx) {
-  var player = cpPlayer(ctx)
-  if (player == null) return 0
-  if (!Item.exists('faetouched:cantrip_workstation')) { cpTell(player, 'The old station is gone. /cantrip test workshop sets up the workshop.'); return 0 }
-  var server = ctx.source.getServer()
-  var name = String(player.getGameProfile().getName())
-  var wait = 0                                              // where the pens come up first, all of it waits until you stand there
-  if (!cpState(server).contains('on')) {
-    if (cpPens(ctx, 'up') == 0) return 0
-    wait = CP_ARRIVE
-  }
-  var x = CP_X + 20, y = CP_Y + 3, z = CP_Z - 4
-  twCmd(server, CP_LAB, 'setblock ' + x + ' ' + y + ' ' + z + ' faetouched:cantrip_workstation')
-  var station = null
-  // The staff just made goes from the hand into the station.
-  var take = function (place) {
-    var inv = player.getInventory()
-    station.stacks().setItem(place, inv.getItem(inv.selected))
-    inv.setItem(inv.selected, Item.of('minecraft:air'))
-  }
-  server.scheduleInTicks(wait + 2, function () {
-    station = twLevel(server, CP_LAB).getBlockEntity(new (Java.loadClass('net.minecraft.core.BlockPos'))(x, y, z))
-    if (station == null) { cpTell(player, 'No workstation could be put there: this needs Cantrip 0.5.0.'); return }
-    if (cpStaff(ctx, '2') == 0) station = null
-  })
-  server.scheduleInTicks(wait + 4, function () {
-    if (station == null) return
-    take(1)
-    if (cpStaff(ctx, '1') == 0) station = null
-  })
-  server.scheduleInTicks(wait + 6, function () {
-    if (station == null) return
-    take(0)
-    server.runCommandSilent('execute as ' + name + ' at @s run cantrip learn all')
-    server.runCommandSilent('execute as ' + name + ' at @s run cantrip forget faetouched:s6')
-    ;['faetouched:cantrip_raw_j1', 'faetouched:cantrip_raw_j2', 'faetouched:cantrip_raw_j3', 'faetouched:cantrip_raw_j4', 'faetouched:cantrip_raw_j5'].forEach(function (i) { player.give(Item.of(i, 8)) })
-    ;['faetouched:cantrip_spellbook', 'faetouched:cantrip_o1', 'faetouched:cantrip_o2', 'faetouched:cantrip_o3', 'faetouched:cantrip_r1', 'faetouched:cantrip_r2', 'faetouched:cantrip_r3', 'faetouched:cantrip_r4'].forEach(function (i) { player.give(Item.of(i)) })
-    twTeleport(server, name, { dim: CP_LAB, x: x + 0.5, y: y, z: z + 2.5, look: ' 180 35' })
-    cpTell(player, 'The workstation is in front of you, with both staves in it. The raw gems, the curios and the spellbook are in your bag.')
-  })
-  return 1
+// A press on a part of the workshop's, as Helve brings a player's: whether it was let through. `held`: kept down for as long as the part asks.
+function cpPress(player, kind, pos, owner, part, held) {
+  var Use = Java.loadClass('dev.acemagex.helve.api.Use')
+  var Phase = Java.loadClass('dev.acemagex.helve.api.Use$Phase')
+  var use = new Use(player, new (Java.loadClass('dev.acemagex.helve.api.SurfaceId'))(twRl(kind), pos), part, Phase.PRESS)
+  var yes = owner.mayUse(use).yes()
+  if (yes) owner.used(use)
+  if (yes && held) owner.used(use.at(Phase.HELD))
+  owner.used(use.at(Phase.END))
+  return yes
 }
 
-// The workshop: two stands near enough to be compared, and between them a cutting block, near enough to read the staves on both. Staff 1 is made last, so it is the one that is yours. A stand that is there
-// already keeps its place and gets the new staff for its old one.
+// The workshop: two stands near enough to be compared, and between them a cutting block, near enough to read the staves on both. Staff 1
+// is made last, so it is the one that is yours. A stand that is there already keeps its place and gets the new staff for its old one.
+// A command run inside a command is done only once that one has ended, so what needs the one before comes a few ticks later (C2 found
+// it: the staves were taken before they were made).
 function cpWorkshop(ctx) {
   var player = cpPlayer(ctx)
   if (player == null) return 0
@@ -284,13 +251,14 @@ function cpWorkshop(ctx) {
     if (made < 2) return
     server.runCommandSilent('execute as ' + name + ' at @s run cantrip learn all')
     server.runCommandSilent('execute as ' + name + ' at @s run cantrip forget faetouched:s6')
+    ;['faetouched:cantrip_spellbook', 'faetouched:cantrip_o1', 'faetouched:cantrip_o2', 'faetouched:cantrip_o3', 'faetouched:cantrip_r1', 'faetouched:cantrip_r2', 'faetouched:cantrip_r3', 'faetouched:cantrip_r4'].forEach(function (i) { player.give(Item.of(i)) })
     if (cuts) {
       ;['faetouched:cantrip_raw_j2', 'faetouched:cantrip_raw_j3', 'faetouched:cantrip_raw_j4', 'faetouched:cantrip_raw_j5'].forEach(function (i) { player.give(Item.of(i, 8)) })
       var block = twLevel(server, CP_LAB).getBlockEntity(new (Java.loadClass('net.minecraft.core.BlockPos'))(CP_X + 10, y, z))
       if (block != null && block.raw().isEmpty()) block.lay(Item.of('faetouched:cantrip_raw_j1', 8))
     }
     twTeleport(server, name, { dim: CP_LAB, x: CP_X + 10, y: y, z: z + 3, look: ' 180 20' })
-    cpTell(player, 'Two staff stands are in front of you. The staff on the left is yours; the gems on both can be taken off and set by hand.' + (cuts ? ' The cutting block between them has raw gems on it, and more are in your bag.' : ''))
+    cpTell(player, 'Two staff stands are in front of you. The staff on the left is yours; the gems on both can be taken off and set by hand.' + (cuts ? ' The cutting block between them has raw gems on it. More of them, the curios and the spellbook are in your bag.' : ''))
   })
   return 1
 }
@@ -302,7 +270,6 @@ ServerEvents.commandRegistry(function (event) {
     .then(TwCommands.literal('pens').executes(function (ctx) { return cpPens(ctx, 'up') })
       .then(TwCommands.literal('again').executes(function (ctx) { return cpPens(ctx, 'again') }))
       .then(TwCommands.literal('clear').executes(function (ctx) { return cpPens(ctx, 'clear') })))
-    .then(TwCommands.literal('station').executes(function (ctx) { return cpStation(ctx) }))
     .then(TwCommands.literal('workshop').executes(function (ctx) { return cpWorkshop(ctx) }))
     .then(TwCommands.literal('staff')
       .then(TwCommands.argument('which', CpNumber.integer(1, 3)).executes(function (ctx) { return cpStaff(ctx, String(CpNumber.getInteger(ctx, 'which'))) })))))

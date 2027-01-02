@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "items": "faetouched:cantrip_staff",
+  "pattern": "faetouched:stave_1",
+  "around": {
+    "width": 0.125,
+    "height": 1
+  }
+}

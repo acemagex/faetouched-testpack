@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#faetouched:wild_thistle_lands",
+  "features": "faetouched:wild_thistle",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "name": "haft.faetouched.trait.forged_finely",
+  "places": [
+    "blade",
+    "head"
+  ],
+  "when": {
+    "type": "qualia:quale_is",
+    "quale": "anneal:forging",
+    "at_least": 85,
+    "carrier": "item"
+  },
+  "lasts": {
+    "edge": {
+      "type": "curve",
+      "input": {
+        "type": "qualia:quale",
+        "quale": "anneal:forging",
+        "carrier": "item"
+      },
+      "points": [
+        [
+          0,
+          0.75
+        ],
+        [
+          100,
+          1.5
+        ]
+      ]
+    },
+    "head": {
+      "type": "curve",
+      "input": {
+        "type": "qualia:quale",
+        "quale": "anneal:forging",
+        "carrier": "item"
+      },
+      "points": [
+        [
+          0,
+          0.75
+        ],
+        [
+          100,
+          1.5
+        ]
+      ]
+    }
+  }
+}

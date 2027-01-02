@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "faetouched:blackened_silt",
+      "required": false
+    },
+    {
+      "id": "faetouched:seeping_silt",
+      "required": false
+    }
+  ]
+}

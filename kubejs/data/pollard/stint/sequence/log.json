@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "harvest": false,
+  "steps": [
+    {
+      "id": "limb",
+      "type": "pollard:limb",
+      "settings": {
+        "tool": "#minecraft:axes"
+      }
+    },
+    {
+      "id": "buck",
+      "type": "pollard:buck",
+      "settings": {
+        "tool": "#minecraft:axes",
+        "split": {
+          "wedge": "pollard:felling_wedge",
+          "into": "nock:bow_stave",
+          "count": 1,
+          "length": 2,
+          "radius": 4
+        }
+      }
+    }
+  ]
+}

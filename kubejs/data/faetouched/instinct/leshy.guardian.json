@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "says": "A Leshy in the middle of a large forest. Switched off until the author has played one set by command. All numbers are placeholders.",
+  "says": "A Leshy in the middle of a large forest. All numbers are placeholders.",
   "creature": "faetouched:leshy",
-  "appears": false,
+  "appears": true,
   "dimension": "minecraft:overworld",
   "biomes": [
     "#minecraft:is_forest"

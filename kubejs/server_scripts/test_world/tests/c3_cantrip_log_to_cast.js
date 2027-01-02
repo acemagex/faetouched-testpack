@@ -1,6 +1,6 @@
 // From a log to a cast in survival (issue 125, Cantrip 0.13.0 and Stint 0.21.0), worked by a stand-in player through what a real one
 // does: server_scripts/faetouched_staff_making.js and the stints data/faetouched/stint/sequence/staff/. All placeholders.
-//   the recipes        the six are there; a broken staff burns
+//   the recipes        they are there; a broken staff burns
 //   refused            a log that is not stripped stays a log, and so does one with no room above it; each says why beside itself
 //   a bare hand        it begins nothing and takes no chip of a stave, and the tool then takes that same one (the control)
 //   the stave          the carving tool used on a stripped log makes a stave two blocks high, and it can be carved at once
@@ -11,7 +11,7 @@
 //   on the table       the staff it took is seen above it, once, and a word says to follow the line
 //   the glyph          the line followed: a staff comes back with L1, the other has none, and none is seen above the table
 //   the study          the line followed: S1 is known; a second time it does not begin
-//   the workstation    the raw gem cut into S1, set on face 1, the staff attuned
+//   the workshop       the raw gem cut into S1 on the cutting block, set on face 1 at the staff stand, the staff attuned at the stone
 //   the cast           face 1 pressed at a cow, which it hurts
 // Needs -Dcantrip.standin=true, as C1. In the lab, 256 blocks past the pens, so it runs beside C1 and C2.
 
@@ -30,10 +30,6 @@ TEST_WORLD_TESTS['C3'] = {
     if (!testRun) { t.done('skipped', 'the server runs without -Dcantrip.standin=true'); return }
     var StandIn = Java.loadClass('dev.acemagex.cantrip.test.StandIn')
     var Items = Java.loadClass('dev.acemagex.cantrip.staff.CantripItems')
-    var Stations = Java.loadClass('dev.acemagex.cantrip.station.Stations')
-    var Request = Java.loadClass('dev.acemagex.cantrip.station.StationRequest')
-    var Act = Java.loadClass('dev.acemagex.cantrip.station.StationRequest$Act')
-    var Click = Java.loadClass('net.minecraft.world.inventory.ClickType')
     var StintMod = Java.loadClass('dev.acemagex.stint.Stint')
     var Workpiece = Java.loadClass('dev.acemagex.stint.work.Workpiece')
     var Patterns = Java.loadClass('dev.acemagex.stint.pattern.Patterns')
@@ -173,7 +169,7 @@ TEST_WORLD_TESTS['C3'] = {
 
     step(5, 'the recipes', function () {
       var manager = server.getRecipeManager()
-      var missing = ['carving_tool', 'tracing_table', 'study', 'workstation', 'raw_gem', 'sticks_from_broken_staff'].filter(function (p) { return !manager.byKey(twRl('faetouched:' + 'staff_making/' + p)).isPresent() })
+      var missing = ['carving_tool', 'tracing_table', 'study', 'cutting_block', 'staff_stand', 'attuning_stone', 'raw_gem', 'sticks_from_broken_staff'].filter(function (p) { return !manager.byKey(twRl('faetouched:' + 'staff_making/' + p)).isPresent() })
       var burns = Number(Item.of(BROKEN).getBurnTime(null))
       t.row('the recipes', missing.length == 0 && burns == 400 ? 'pass' : 'fail', 'missing: ' + (missing.join(', ') || 'none') + '; a broken staff burns ' + burns + ' ticks (wanted 400)')
       server.runCommandSilent('give ' + name + ' ' + TOOL)
@@ -335,29 +331,42 @@ TEST_WORLD_TESTS['C3'] = {
       t.row('the study', !seen.before && learned && !stands && seen.first == 'follow beside it' && seen.then == 'nothing' && said() == 'nothing' ? 'pass' : 'fail', 'S1 known before: ' + seen.before + ', after: ' + learned + '; it says ' + seen.first + ', then ' + seen.then + ', the second time ' + said() + ' (begun: ' + stands + '); ' + seen.said.slice(0, 60) + '; again: ' + again.slice(0, 160))
     })
 
-    // A slot of the bag as the menu numbers it: the three rows first, then the hotbar.
-    var place = function (i) { return Number(Stations.SLOT_INVENTORY) + (i < 9 ? 27 + i : i - 9) }
-    step(5, 'the workstation', function () {
-      put(14, 0, 'faetouched:cantrip_workstation')
-      stand(14)
-      server.runCommandSilent('give ' + name + ' faetouched:cantrip_raw_j1')
+    // The blocks' parts pressed as Helve hands a player's presses on.
+    var RAW = 'faetouched:cantrip_raw_j1', GEM = 'faetouched:cantrip_gem_j1'
+    var press = function (what, kind, x, owner, part, held) {
+      if (!cpPress(me.player, kind, pos(x), owner, part, held)) throw new Error(what + ' is refused')
+    }
+    var hands = function (x) { return lab.getBlockEntity(pos(x)).hands() }
+    step(5, 'the workshop', function () {
+      put(12, 0, 'faetouched:cantrip_cutting_block')
+      put(13, 0, 'faetouched:cantrip_staff_stand')
+      put(14, 0, 'faetouched:cantrip_attuning_stone')
+      stand(13)
+      server.runCommandSilent('give ' + name + ' ' + RAW)
     })
-    step(5, 'the workstation', function () {
-      Java.loadClass('com.lowdragmc.lowdraglib2.gui.factory.BlockUIMenuType').openUI(me.player, pos(14))
-      var menu = me.player.containerMenu
-      var stacks = function () { return lab.getBlockEntity(pos(14)).stacks() }
-      menu.clicked(place(bag(STAFF)), 0, Click.PICKUP, me.player)
-      menu.clicked(Number(Stations.SLOT_BENCH), 0, Click.PICKUP, me.player)
-      menu.clicked(place(bag('faetouched:cantrip_raw_j1')), 0, Click.QUICK_MOVE, me.player)
-      Stations.request(me.player, new Request(menu.containerId, Act.CHOOSE, Opt.of(twRl('faetouched:s1'))))
-      menu.clicked(Number(Stations.SLOT_CUT), 0, Click.PICKUP, me.player)
-      menu.clicked(Number(Stations.SLOT_FACES), 0, Click.PICKUP, me.player)
-      Stations.request(me.player, new Request(menu.containerId, Act.ATTUNE, Opt.empty()))
-      var now = String(StandIn.spells(stacks().getItem(0)))
-      menu.clicked(Number(Stations.SLOT_BENCH), 0, Click.QUICK_MOVE, me.player)
-      me.player.closeMenu()
-      t.row('the workstation', now.split(',')[0] == 's1' && bag(STAFF) >= 0 ? 'pass' : 'fail', 'the staff then holds ' + now + '; taken up: ' + (bag(STAFF) >= 0))
+    step(5, 'the workshop', function () {
+      hold(RAW)
+      press('the raw gem', 'cantrip:cutting_block', 12, hands(12), 'raw')
+    })
+    // The marks round the raw gem are this player's own, and come once it lies there.
+    step(10, 'the workshop', function () {
+      var marks = lab.getBlockEntity(pos(12)).arc(me.player).orElse(null)
+      if (marks == null) throw new Error('no marks round the raw gem for this player')
+      press('the cut', 'cantrip:cutting_block', 12, marks, String(marks.part(twRl('faetouched:s1')).orElse('no mark of S1')), true)
+      emptyHand()
+      press('the cut gem', 'cantrip:cutting_block', 12, hands(12), 'tray')
       hold(STAFF)
+      press('the staff, set down', 'cantrip:staff_stand', 13, hands(13), 'shaft')
+      hold(GEM)
+      press('face 1', 'cantrip:staff_stand', 13, hands(13), 'face_0')
+      emptyHand()
+      press('the staff, taken up', 'cantrip:staff_stand', 13, hands(13), 'shaft')
+      hold(STAFF)
+      var before = Items.CASTER.get(me.player).staff().isPresent()
+      press('the stone', 'cantrip:attuning_stone', 14, hands(14), 'stone', true)
+      var now = String(StandIn.spells(inv().getItem(bag(STAFF)))), own = Items.CASTER.get(me.player).staff().isPresent()
+      t.row('the workshop', now.split(',')[0] == 's1' && count(RAW) == 0 && count(GEM) == 0 && !before && own ? 'pass' : 'fail',
+        'the staff then holds ' + now + '; gems left in the bag ' + (count(RAW) + count(GEM)) + '; a staff was the player\'s own before: ' + before + ', after: ' + own)
       run('summon minecraft:cow ' + (X + 14.5) + ' ' + Y + ' ' + (Z + 11.5) + ' {NoAI:1b,Tags:["c3"]}')
     })
     step(20, 'the cast', function () {

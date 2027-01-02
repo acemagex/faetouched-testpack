@@ -8,10 +8,12 @@ var FACTORY_GHOSTS = {} // player UUID -> { machine, name, sent }
 var FACTORY_CELLS = {} // factory name -> its cells, read once from its schematic
 
 // Every cell of the frame, counted from the controller, facing north: where, and the state it wants (with only the
-// properties that matter), or null for a slot that any filler fits.
+// properties that matter), or null for a slot that any filler fits. None for a machine without a schematic, like the scutcher.
 function factoryCells(name) {
   if (FACTORY_CELLS[name]) return FACTORY_CELLS[name]
-  var nbt = NBTIO.read('schematics/uploaded/faetouched/' + name + '.nbt'), size = nbt.getList('size', 3)
+  var nbt = NBTIO.read('schematics/uploaded/faetouched/' + name + '.nbt')
+  if (nbt == null) return []
+  var size = nbt.getList('size', 3)
   var palette = nbt.getList('palette', 10), blocks = nbt.getList('blocks', 10), at = {}, home = null, cells = []
   for (var i = 0; i < blocks.size(); i++) {
     var block = blocks.getCompound(i), pos = block.getList('pos', 3), state = palette.getCompound(block.getInt('state'))

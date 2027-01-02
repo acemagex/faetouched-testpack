@@ -13,16 +13,102 @@
           "name": "bleached",
           "gains": [
             {
+              "add": 8,
+              "when": {
+                "glimmermist": "any",
+                "open_sky": "any",
+                "daylight": "any",
+                "layers": {
+                  "max": 1
+                }
+              }
+            },
+            {
+              "add": 4,
+              "when": {
+                "glimmermist": "any",
+                "open_sky": "any",
+                "daylight": "any",
+                "layers": {
+                  "min": 2,
+                  "max": 2
+                }
+              }
+            },
+            {
+              "add": 2.667,
+              "when": {
+                "glimmermist": "any",
+                "open_sky": "any",
+                "daylight": "any",
+                "layers": {
+                  "min": 3,
+                  "max": 3
+                }
+              }
+            },
+            {
+              "add": 2,
+              "when": {
+                "glimmermist": "any",
+                "open_sky": "any",
+                "daylight": "any",
+                "layers": {
+                  "min": 4,
+                  "max": 4
+                }
+              }
+            },
+            {
+              "add": 1.6,
+              "when": {
+                "glimmermist": "any",
+                "open_sky": "any",
+                "daylight": "any",
+                "layers": {
+                  "min": 5,
+                  "max": 5
+                }
+              }
+            },
+            {
+              "add": 1.333,
+              "when": {
+                "glimmermist": "any",
+                "open_sky": "any",
+                "daylight": "any",
+                "layers": {
+                  "min": 6,
+                  "max": 6
+                }
+              }
+            },
+            {
+              "add": 1.143,
+              "when": {
+                "glimmermist": "any",
+                "open_sky": "any",
+                "daylight": "any",
+                "layers": {
+                  "min": 7,
+                  "max": 7
+                }
+              }
+            },
+            {
               "add": 1,
               "when": {
                 "glimmermist": "any",
                 "open_sky": "any",
-                "daylight": "any"
+                "daylight": "any",
+                "layers": {
+                  "min": 8
+                }
               }
             }
           ],
           "right": {
-            "min": 6000
+            "min": 3840
           }
         }
       ],

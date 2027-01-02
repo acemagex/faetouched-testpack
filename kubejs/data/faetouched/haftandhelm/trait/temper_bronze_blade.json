@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "name": "haft.faetouched.trait.temper_bronze_blade",
+  "places": "blade",
+  "when": {
+    "type": "qualia:quale_is",
+    "quale": "anneal:temper",
+    "exactly": "bronze",
+    "carrier": "item"
+  },
+  "lasts": {
+    "edge": 0.875
+  },
+  "damage": 1.05
+}

@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "target": "faetouched:weave_sea_silk",
+  "carry": [
+    {
+      "quale": "faetouched:textile_grade",
+      "from": [
+        "faetouched:sea_silk_thread"
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "faetouched:sea_silk"
+      ]
+    },
+    {
+      "quale": "faetouched:textile_quality",
+      "from": [
+        "faetouched:sea_silk_thread"
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "faetouched:sea_silk"
+      ]
+    },
+    {
+      "quale": "faetouched:textile_grain",
+      "from": [
+        "faetouched:sea_silk_thread"
+      ],
+      "aggregate": "lowest",
+      "to": [
+        "faetouched:sea_silk"
+      ]
+    }
+  ]
+}

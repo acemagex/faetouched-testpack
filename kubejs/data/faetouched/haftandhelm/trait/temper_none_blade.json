@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "name": "haft.faetouched.trait.temper_none_blade",
+  "places": "blade",
+  "when": {
+    "type": "all",
+    "conditions": [
+      {
+        "type": "qualia:quale_is",
+        "quale": "anneal:forging",
+        "at_least": 1,
+        "carrier": "item"
+      },
+      {
+        "type": "qualia:quale_is",
+        "quale": "anneal:temper",
+        "exactly": "untempered",
+        "carrier": "item"
+      }
+    ]
+  },
+  "lasts": {
+    "edge": 0.5
+  },
+  "damage": 1.1
+}

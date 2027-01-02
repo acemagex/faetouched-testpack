@@ -7,7 +7,7 @@ var TEST_WORLD_TESTS = typeof TEST_WORLD_TESTS == 'undefined' ? {} : TEST_WORLD_
 // What must be seen: '+gas' more layers of it than before, '-gas' fewer, '=text' a block whose state holds the text,
 // '!block' that block gone. Weather and ignition come last: a storm darkens the day, and ignition breaks the plot.
 var E3_REACTIONS = {
-  acid_mist: ['+vitriol_condensate'],
+  acid_mist: ['+sulfuric_acid_mist'],
   annihilation: ['-chlorine', '-hydrogen'],
   bleaching: ['-glimmermist', '-chlorine'],
   burn_off: ['+carbon_dioxide'],
@@ -17,7 +17,7 @@ var E3_REACTIONS = {
   fading: ['-glimmermist'],
   fertilizing: ['=minecraft:wheat', '!age=0'],
   flash_boil: ['+steam'],
-  fouling: ['-rime', '-reek'],
+  fouling: ['-rime', '-sulfur_dioxide'],
   freezing: ['=minecraft:ice'],
   frost_condensation: ['+condensate'],
   grounding: ['-zephyr'],
@@ -35,13 +35,13 @@ var E3_REACTIONS = {
   smothering: ['!minecraft:fire'],
   snuffing: ['=lit=false'],
   souring: ['+bog_miasma', '-glimmermist'],
-  souring_reek: ['+reek', '-glimmermist'],
+  souring_sulfur_dioxide: ['+sulfur_dioxide', '-glimmermist'],
   sublimate: ['-argent', '-chlorine'],
   sublimation: ['+steam'],
   sweetening: ['-bog_miasma', '-chlorine'],
   thaw: ['+steam'],
-  ventilation: ['-firedamp', '-zephyr'],
-  vitriol_scrub: ['=faetouched:vitriol', '-reek'],
+  ventilation: ['-methane', '-zephyr'],
+  acid_scrub: ['=faetouched:sulfuric_acid', '-sulfur_dioxide'],
   afterdamp: ['+carbon_dioxide'],
   thunder_flash: ['+carbon_dioxide'],
   ignition: ['-hydrogen']
@@ -49,7 +49,8 @@ var E3_REACTIONS = {
 var E3_NETHER = { evaporation: ['condensate', 'steam'], thaw_ultrawarm: ['rime', 'steam'] }
 var E3_EVERY = 2       // ticks between two looks
 var E3_CEILING = 600   // ticks until what has not happened has failed
-var E3_RARE = { sublimation: 4000, thunder_flash: 4000 } // a chance of 2% at each check
+// A chance of 2% at each check; and wheat on dry soil grows at one random tick in 13, of which the gas gives about one in 46 ticks.
+var E3_RARE = { sublimation: 4000, thunder_flash: 4000, fertilizing: 4000 }
 var E3_BUILD = 200     // ticks a chamber may take to be built: the chunks beside the plot must tick first
 
 TEST_WORLD_TESTS['E3'] = {

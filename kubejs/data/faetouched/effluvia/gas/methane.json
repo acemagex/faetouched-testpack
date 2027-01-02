@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "cloud": "faetouched:methane_cloud",
+  "fluid": "faetouched:methane",
+  "density": -1400,
+  "interval": 2,
+  "ceiling": "top",
+  "ceilings": {
+    "minecraft:the_nether": 245
+  }
+}

@@ -39,6 +39,13 @@
           ],
           "heap": "faetouched:wool_heap",
           "ticks": 160
+        },
+        {
+          "id": "faetouched:comb_byssus",
+          "takes": "faetouched:byssus",
+          "gives": [{ "item": "faetouched:combed_byssus", "count": 2, "quality": "best" }],
+          "heap": "none",
+          "ticks": 160
         }
       ]
     },

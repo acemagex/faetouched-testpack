@@ -7,7 +7,7 @@
 //   2  carved free, it is a staff; a chip out of the stave leaves a broken one
 //   3  the staff used on the tracing table, which shows it from then on, and the line on it followed: a glyph
 //   4  the line on the study followed: a cut learned
-//   5  the workstation: the raw gem cut, set, and the staff made one's own
+//   5  the workshop: the raw gem cut on the cutting block, set on the staff stand, and the staff made one's own at the attuning stone
 
 // A player's UUID, the last word they were told: { word, beside, gone }. Out here because a var inside an if block is not seen by
 // other scripts, and test C3 reads it.
@@ -30,12 +30,16 @@ if (Item.exists('faetouched:cantrip_carving_tool')) {
   var SmVec = Java.loadClass('net.minecraft.world.phys.Vec3')
   var SM_BEGUN = {}                             // a player's UUID, the tick they last used the tool on a log
   var SM_TABLE = 'faetouched:cantrip_tracing_table'
+  // Stint's own table (0.31.0) takes the staff on every side, by its own files and words. Both are there until the author has tried it:
+  // true takes the recipe of the one above away, and gives this one what it was made of.
+  var SM_OLD_TABLE_GOES = false
   var SM_LAID = {}                              // a tracing table's place, when the stint began whose staff is shown there
   var SM_LAID_TAG = 'faetouched_staff_making'
   // What a finished step says and sounds like, by its sequence. The study's word is Cantrip's own.
   var SM_DONE = {
     'faetouched:staff/carve': { word: 'carved', sound: 'minecraft:block.amethyst_block.chime' },
     'faetouched:staff/glyph': { word: 'traced', part: 'cantrip.glyph.faetouched.l1', sound: 'minecraft:block.enchantment_table.use' },
+    'faetouched:staff/table_glyph': { sound: 'minecraft:block.enchantment_table.use' },
     'faetouched:staff/study': { sound: 'minecraft:block.enchantment_table.use' }
   }
 
@@ -221,9 +225,9 @@ if (Item.exists('faetouched:cantrip_carving_tool')) {
 
   ServerEvents.recipes(function (e) {
     e.shapeless(SM_TOOL, ['minecraft:iron_ingot', 'minecraft:flint', 'minecraft:stick']).id('faetouched:staff_making/carving_tool')
-    e.shapeless('faetouched:cantrip_tracing_table', ['minecraft:crafting_table', 'minecraft:flint', 'minecraft:amethyst_shard']).id('faetouched:staff_making/tracing_table')
+    if (!SM_OLD_TABLE_GOES) e.shapeless('faetouched:cantrip_tracing_table', ['minecraft:crafting_table', 'minecraft:flint', 'minecraft:amethyst_shard']).id('faetouched:staff_making/tracing_table')
+    if (Item.exists('stint:tracing_table')) e.shapeless('stint:tracing_table', ['minecraft:crafting_table', 'minecraft:flint', SM_OLD_TABLE_GOES ? 'minecraft:amethyst_shard' : 'minecraft:stick']).id('faetouched:staff_making/table_of_sides')
     e.shapeless('faetouched:cantrip_study', ['minecraft:bookshelf', 'minecraft:amethyst_shard']).id('faetouched:staff_making/study')
-    if (Item.exists('faetouched:cantrip_workstation')) e.shapeless('faetouched:cantrip_workstation', ['minecraft:crafting_table', 'minecraft:iron_ingot', 'minecraft:amethyst_shard']).id('faetouched:staff_making/workstation')
     if (Item.exists('faetouched:cantrip_staff_stand')) e.shapeless('faetouched:cantrip_staff_stand', ['minecraft:armor_stand', 'minecraft:amethyst_shard']).id('faetouched:staff_making/staff_stand')
     if (Item.exists('faetouched:cantrip_cutting_block')) e.shapeless('faetouched:cantrip_cutting_block', ['minecraft:stonecutter', 'minecraft:amethyst_shard']).id('faetouched:staff_making/cutting_block')
     if (Item.exists('faetouched:cantrip_attuning_stone')) e.shapeless('faetouched:cantrip_attuning_stone', ['minecraft:lapis_block', 'minecraft:amethyst_shard']).id('faetouched:staff_making/attuning_stone')

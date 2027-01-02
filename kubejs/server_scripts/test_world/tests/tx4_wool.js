@@ -3,6 +3,7 @@
 //   files     every station, process and recipe is there, and Create's own washing of wool is not
 //   fleece    a stand-in's shears give a fine sheep's wool as fine and wear by one; shorn, it gives nothing; a plain one's is plain
 //   lambs     a lamb of two fine sheep is fine or plain, never poor; among sixty of two plain ones some are better and some worse
+//   wild      of 600 sheep as they appear by themselves about one in twenty is fine and none poor; one made with the land is judged once, others never
 //   washing   white wool comes clean and keeps its grade, with lanolin now and then; dyed wool turns white and keeps it too
 //   combing   too little can't be lifted, then poor, plain and fine, and one pull too many leaves noils
 //   spinning  combed wool as flax's fibre; noils make coarse thread alone
@@ -121,6 +122,26 @@ TEST_WORLD_TESTS['TX4'] = {
         ok(plain.fine > 0 && plain.poor > 0 && plain.plain > 20 && plain.fine + plain.poor + plain.plain == 60, 'of two plain ones: ' + JSON.stringify(plain))
       })
     }
+
+    check('wild', 'about one in twenty is fine, and land-made ones are judged once', function (ok) {
+      var made = { plain: 0, fine: 0, poor: 0 }
+      function one(how) {
+        var sheep = t.level.createEntity('minecraft:sheep')
+        if (how) sheep.mergeNbt({ 'neoforge:spawn_type': how })
+        return sheep
+      }
+      for (var n = 0; n < 600; n++) {
+        var wild = one()
+        Qualia.spawned(wild, { type: 'natural' })
+        made[level(wild, GRADE)]++
+      }
+      // 30 on average, give or take 5
+      ok(made.fine >= 11 && made.fine <= 51 && made.poor == 0, 'of 600: ' + JSON.stringify(made))
+      var land = one('CHUNK_GENERATION'), again = one('CHUNK_GENERATION')
+      again.persistentData.putBoolean('faetouched_fleece_judged', true)
+      ok(wildSheepComes(land) && !wildSheepComes(land), 'one made with the land is not judged exactly once')
+      ok(!wildSheepComes(again) && !wildSheepComes(one('BREEDING')) && !wildSheepComes(one()), 'a lamb, or one that was judged, is judged')
+    })
 
     check('washing', 'clean wool keeps its grade, with lanolin now and then', function (ok) {
       function wash(stack) {
