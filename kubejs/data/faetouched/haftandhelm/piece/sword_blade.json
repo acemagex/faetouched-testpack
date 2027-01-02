@@ -1,6 +1,9 @@
 {
   "format": 1,
-  "items": "faetouched:haft_sword_blade",
+  "items": [
+    "faetouched:haft_sword_blade",
+    "#faetouched:smith_blades"
+  ],
   "place": "blade",
   "shape": "sword",
   "parts": {

@@ -1,0 +1,4 @@
+#Which castle it is: the name of a file in config/wicket/castles without its .zip.
+which = "crescent"
+#Whether the game begins in a castle instead of the title menu.
+castle = false

@@ -1,7 +1,7 @@
 {
   "format": 1,
   "order": 270,
-  "gas": "faetouched:firedamp",
+  "gas": "faetouched:methane",
   "with": [
     {
       "gas": "faetouched:zephyr"

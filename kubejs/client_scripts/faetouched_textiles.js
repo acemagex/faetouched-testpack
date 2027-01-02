@@ -5,7 +5,8 @@ RecipeViewerEvents.addInformation('item', function (e) {
   if (Item.exists('faetouched:thistle_seeds')) {
     e.add('faetouched:thistle_seeds', [Text.translate('info.faetouched.textiles.thistle_seeds'), Text.translate('info.faetouched.textiles.thistle_wind')])
   }
-  ['bamboo_frame', 'leaf_lined_frame', 'moon_moth_egg', 'moon_cocoon'].forEach(function (name) {
+  if (Item.exists('faetouched:byssus')) e.add('faetouched:byssus', [Text.translate('info.faetouched.textiles.byssus'), Text.translate('info.faetouched.textiles.clam_care')])
+  ;['bamboo_frame', 'leaf_lined_frame', 'moon_moth_egg', 'moon_cocoon', 'rotting_wrack'].forEach(function (name) {
     if (Item.exists('faetouched:' + name)) e.add('faetouched:' + name, [Text.translate('info.faetouched.textiles.' + name)])
   })
 })

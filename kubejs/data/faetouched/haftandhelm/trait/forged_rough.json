@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "name": "haft.faetouched.trait.forged_rough",
+  "places": [
+    "blade",
+    "head"
+  ],
+  "when": {
+    "type": "all",
+    "conditions": [
+      {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "qualia:quale_is",
+            "quale": "anneal:forging",
+            "at_least": 1,
+            "carrier": "item"
+          },
+          {
+            "type": "qualia:quale_is",
+            "quale": "anneal:temper",
+            "at_least": "straw",
+            "carrier": "item"
+          }
+        ]
+      },
+      {
+        "type": "qualia:quale_is",
+        "quale": "anneal:forging",
+        "at_most": 29,
+        "carrier": "item"
+      }
+    ]
+  },
+  "lasts": {
+    "edge": {
+      "type": "curve",
+      "input": {
+        "type": "qualia:quale",
+        "quale": "anneal:forging",
+        "carrier": "item"
+      },
+      "points": [
+        [
+          0,
+          0.75
+        ],
+        [
+          100,
+          1.5
+        ]
+      ]
+    },
+    "head": {
+      "type": "curve",
+      "input": {
+        "type": "qualia:quale",
+        "quale": "anneal:forging",
+        "carrier": "item"
+      },
+      "points": [
+        [
+          0,
+          0.75
+        ],
+        [
+          100,
+          1.5
+        ]
+      ]
+    }
+  }
+}

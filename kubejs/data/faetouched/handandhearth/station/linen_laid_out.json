@@ -49,6 +49,165 @@
           }
         }
       }
+    },
+    "layers": {
+      "is": {
+        "type": "sum",
+        "terms": [
+          {
+            "type": "if",
+            "then": 1,
+            "condition": {
+              "type": "predicate",
+              "predicate": {
+                "condition": "minecraft:location_check",
+                "offsetY": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "faetouched:linen_laid_out",
+                    "state": {
+                      "layers": "1"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "if",
+            "then": 2,
+            "condition": {
+              "type": "predicate",
+              "predicate": {
+                "condition": "minecraft:location_check",
+                "offsetY": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "faetouched:linen_laid_out",
+                    "state": {
+                      "layers": "2"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "if",
+            "then": 3,
+            "condition": {
+              "type": "predicate",
+              "predicate": {
+                "condition": "minecraft:location_check",
+                "offsetY": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "faetouched:linen_laid_out",
+                    "state": {
+                      "layers": "3"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "if",
+            "then": 4,
+            "condition": {
+              "type": "predicate",
+              "predicate": {
+                "condition": "minecraft:location_check",
+                "offsetY": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "faetouched:linen_laid_out",
+                    "state": {
+                      "layers": "4"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "if",
+            "then": 5,
+            "condition": {
+              "type": "predicate",
+              "predicate": {
+                "condition": "minecraft:location_check",
+                "offsetY": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "faetouched:linen_laid_out",
+                    "state": {
+                      "layers": "5"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "if",
+            "then": 6,
+            "condition": {
+              "type": "predicate",
+              "predicate": {
+                "condition": "minecraft:location_check",
+                "offsetY": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "faetouched:linen_laid_out",
+                    "state": {
+                      "layers": "6"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "if",
+            "then": 7,
+            "condition": {
+              "type": "predicate",
+              "predicate": {
+                "condition": "minecraft:location_check",
+                "offsetY": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "faetouched:linen_laid_out",
+                    "state": {
+                      "layers": "7"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "if",
+            "then": 8,
+            "condition": {
+              "type": "predicate",
+              "predicate": {
+                "condition": "minecraft:location_check",
+                "offsetY": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "faetouched:linen_laid_out",
+                    "state": {
+                      "layers": "8"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
     }
   }
 }

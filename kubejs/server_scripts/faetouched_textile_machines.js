@@ -87,13 +87,16 @@ function textileSend(machine) {
   return !left
 }
 
+// Whether what a run takes is there: with an older Effluvia there is no byssus, and one missing item would cost every machine its recipes.
+function textileRunThere(run) { return String(run.takes).charAt(0) == '#' || Item.exists(run.takes) }
+
 ServerEvents.tags('block', function (event) {
   TEXTILE_FILLERS.forEach(function (tier) { event.add('faetouched:textile_filler', tier.blocks) })
 })
 ServerEvents.tags('item', function (event) {
   if (!textileMachinesThere()) return
   Object.keys(TEXTILE_MACHINES.machines).forEach(function (id) {
-    TEXTILE_MACHINES.machines[id].runs.forEach(function (run) { event.add(id + '_takes', run.takes) })
+    TEXTILE_MACHINES.machines[id].runs.filter(textileRunThere).forEach(function (run) { event.add(id + '_takes', run.takes) })
   })
 })
 
@@ -101,7 +104,7 @@ ServerEvents.recipes(function (event) {
   if (!textileMachinesThere()) return
   Object.keys(TEXTILE_MACHINES.machines).forEach(function (id) {
     var machine = TEXTILE_MACHINES.machines[id]
-    machine.runs.forEach(function (run) {
+    machine.runs.filter(textileRunThere).forEach(function (run) {
       var recipe = event.recipes.faetouched[machine.type]().id(run.id).duration(run.ticks).inputItems(run.takes)
       run.gives.forEach(function (made) { recipe.outputItems(made.count + 'x ' + made.item) })
       recipe.rotationCondition(TEXTILE_MACHINES.rpm, 256, 0, 1000000)

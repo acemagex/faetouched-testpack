@@ -1,7 +1,7 @@
 // The placeholder way into a garden (server_scripts/faetouched_garden_start.js, issue 124); it goes when that file goes.
 //   recipe   the four things on the crafting grid give the gardening tool, by that recipe and no other
 //   grass    4,000 tufts of short grass give the garden's seeds about once in twenty, all four kinds, each with its species;
-//            thistle seeds still come, once in forty and not twice that; and so do AgriCraft's seeds, whose
+//            no thistle seeds, which come from wild thistles alone; and AgriCraft's seeds still come, whose
 //            drop throws away what the grass gave before it (so the garden's list must come after AgriCraft's)
 //   shears   shears get none of them
 var TEST_WORLD_TESTS = typeof TEST_WORLD_TESTS == 'undefined' ? {} : TEST_WORLD_TESTS
@@ -38,10 +38,10 @@ TEST_WORLD_TESTS['G2'] = {
       }
       return got
     }
-    // Of 4,000 about 200 and 100. Ran either twice, it would be about 400 and 200.
+    // Of 4,000 about 200. Ran it twice, it would be about 400.
     var g = mow('minecraft:stick', 4000), kinds = Object.keys(g.kinds).sort()
     var four = kinds.join() == 'faetouched:dewcap,faetouched:glimmerbean,faetouched:hushmoss,faetouched:thimbleroot'
-    var right = g.garden > 130 && g.garden < 280 && four && g.thistle > 50 && g.thistle < 160 && g.agri > 0
+    var right = g.garden > 130 && g.garden < 280 && four && g.thistle == 0 && g.agri > 0
     t.row('grass', right ? 'pass' : 'fail', '4,000 tufts gave ' + g.garden + ' garden seeds (' + kinds.map(function (k) { return k + ' ' + g.kinds[k] }).join(', ') + '), ' + g.thistle + ' thistle seeds and ' + g.agri + ' of AgriCraft\'s')
 
     var s = mow('minecraft:shears', 400)

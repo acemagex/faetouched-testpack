@@ -4,8 +4,8 @@
 //   runs         Effluvia runs every gas: a layer goes in at a cell, is read back by name and is taken out again
 var TEST_WORLD_TESTS = typeof TEST_WORLD_TESTS == 'undefined' ? {} : TEST_WORLD_TESTS
 
-var E1_GASES = ['thistledown', 'steam', 'hydrogen', 'glimmermist', 'bog_miasma', 'carbon_dioxide', 'chlorine', 'condensate', 'zephyr', 'firedamp',
-  'scalding_steam', 'reek', 'rime', 'argent', 'moonwater_condensate', 'vitriol_condensate', 'vermilion_condensate', 'quicksilver_condensate']
+var E1_GASES = ['thistledown', 'steam', 'hydrogen', 'glimmermist', 'bog_miasma', 'carbon_dioxide', 'chlorine', 'condensate', 'zephyr', 'methane',
+  'scalding_steam', 'sulfur_dioxide', 'rime', 'argent', 'moonwater_condensate', 'sulfuric_acid_mist', 'vermilion_condensate', 'quicksilver_condensate']
 
 TEST_WORLD_TESTS['E1'] = {
   id: 'E1',

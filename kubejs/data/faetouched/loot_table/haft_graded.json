@@ -1,0 +1,377 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "faetouched:haft_sword_blade"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "anneal"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "qualia"
+    }
+  ],
+  "type": "minecraft:command",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "haftandhelm:made_of": [
+                  {
+                    "place": "blade",
+                    "item": {
+                      "id": "faetouched:haft_sword_blade",
+                      "count": 1,
+                      "components": {
+                        "qualia:values": {
+                          "format": 1,
+                          "values": {
+                            "anneal:forging": 10
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "place": "hilt",
+                    "item": {
+                      "id": "faetouched:haft_sword_hilt",
+                      "count": 1
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "haftandhelm:made_of": [
+                  {
+                    "place": "blade",
+                    "item": {
+                      "id": "faetouched:haft_sword_blade",
+                      "count": 1,
+                      "components": {
+                        "qualia:values": {
+                          "format": 1,
+                          "values": {
+                            "anneal:temper": 4,
+                            "anneal:forging": 50
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "place": "hilt",
+                    "item": {
+                      "id": "faetouched:haft_sword_hilt",
+                      "count": 1
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "haftandhelm:made_of": [
+                  {
+                    "place": "blade",
+                    "item": {
+                      "id": "faetouched:haft_sword_blade",
+                      "count": 1,
+                      "components": {
+                        "qualia:values": {
+                          "format": 1,
+                          "values": {
+                            "anneal:temper": 2,
+                            "anneal:forging": 95
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "place": "hilt",
+                    "item": {
+                      "id": "faetouched:haft_sword_hilt",
+                      "count": 1
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "haftandhelm:made_of": [
+                  {
+                    "place": "blade",
+                    "item": {
+                      "id": "faetouched:haft_sword_blade",
+                      "count": 1,
+                      "components": {
+                        "qualia:values": {
+                          "format": 1,
+                          "values": {
+                            "anneal:temper": 5,
+                            "anneal:forging": 95
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "place": "hilt",
+                    "item": {
+                      "id": "faetouched:haft_sword_hilt",
+                      "count": 1
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_pickaxe",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "haftandhelm:made_of": [
+                  {
+                    "place": "head",
+                    "item": {
+                      "id": "faetouched:haft_pickaxe_head",
+                      "count": 1,
+                      "components": {
+                        "qualia:values": {
+                          "format": 1,
+                          "values": {
+                            "anneal:forging": 10
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "place": "haft",
+                    "item": {
+                      "id": "faetouched:haft_handle",
+                      "count": 1
+                    }
+                  },
+                  {
+                    "place": "joint",
+                    "item": {
+                      "id": "faetouched:haft_wedge",
+                      "count": 1
+                    }
+                  }
+                ],
+                "minecraft:rarity": "uncommon"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_pickaxe",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "haftandhelm:made_of": [
+                  {
+                    "place": "head",
+                    "item": {
+                      "id": "faetouched:haft_pickaxe_head",
+                      "count": 1,
+                      "components": {
+                        "qualia:values": {
+                          "format": 1,
+                          "values": {
+                            "anneal:temper": 4,
+                            "anneal:forging": 50
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "place": "haft",
+                    "item": {
+                      "id": "faetouched:haft_handle",
+                      "count": 1
+                    }
+                  },
+                  {
+                    "place": "joint",
+                    "item": {
+                      "id": "faetouched:haft_wedge",
+                      "count": 1
+                    }
+                  }
+                ],
+                "minecraft:rarity": "uncommon"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_pickaxe",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "haftandhelm:made_of": [
+                  {
+                    "place": "head",
+                    "item": {
+                      "id": "faetouched:haft_pickaxe_head",
+                      "count": 1,
+                      "components": {
+                        "qualia:values": {
+                          "format": 1,
+                          "values": {
+                            "anneal:temper": 2,
+                            "anneal:forging": 95
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "place": "haft",
+                    "item": {
+                      "id": "faetouched:haft_handle",
+                      "count": 1
+                    }
+                  },
+                  {
+                    "place": "joint",
+                    "item": {
+                      "id": "faetouched:haft_wedge",
+                      "count": 1
+                    }
+                  }
+                ],
+                "minecraft:rarity": "uncommon"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "faetouched:haft_pickaxe",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "haftandhelm:made_of": [
+                  {
+                    "place": "head",
+                    "item": {
+                      "id": "faetouched:haft_pickaxe_head",
+                      "count": 1,
+                      "components": {
+                        "qualia:values": {
+                          "format": 1,
+                          "values": {
+                            "anneal:temper": 5,
+                            "anneal:forging": 95
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "place": "haft",
+                    "item": {
+                      "id": "faetouched:haft_handle",
+                      "count": 1
+                    }
+                  },
+                  {
+                    "place": "joint",
+                    "item": {
+                      "id": "faetouched:haft_wedge",
+                      "count": 1
+                    }
+                  }
+                ],
+                "minecraft:rarity": "uncommon"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

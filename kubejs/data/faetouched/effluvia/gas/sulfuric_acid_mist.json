@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "cloud": "faetouched:sulfuric_acid_mist_cloud",
+  "fluid": "faetouched:sulfuric_acid_mist",
+  "density": 6500,
+  "interval": 1,
+  "settles": {
+    "into": "faetouched:sulfuric_acid",
+    "after": 20
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "faetouched:block/fae_clam"
+    },
+    "open=true": {
+      "model": "faetouched:block/fae_clam_open"
+    }
+  }
+}

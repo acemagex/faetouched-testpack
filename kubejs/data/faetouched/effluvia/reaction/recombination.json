@@ -4,7 +4,7 @@
   "gas": "faetouched:argent",
   "with": [
     {
-      "gas": "faetouched:reek"
+      "gas": "faetouched:sulfur_dioxide"
     }
   ],
   "min_layers": 8,

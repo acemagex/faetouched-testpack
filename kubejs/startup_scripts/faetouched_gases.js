@@ -16,13 +16,13 @@ var GAS_LOOKS = [
   { key: 'chlorine', name: 'Chlorine', density: 3000, tint: 0xD8E85A, light: 0, temperature: 293 },
   { key: 'condensate', name: 'Condensate', density: 5000, tint: 0x3F76E4, light: 0, temperature: 293 },
   { key: 'zephyr', name: 'Zephyr', density: -2000, tint: 0xB8F0E0, light: 0, temperature: 293 },
-  { key: 'firedamp', name: 'Firedamp', density: -1400, tint: 0xE3D9A6, light: 0, temperature: 293 },
+  { key: 'methane', name: 'Methane', density: -1400, tint: 0xE3D9A6, light: 0, temperature: 293 },
   { key: 'scalding_steam', name: 'Scalding Steam', density: -1200, tint: 0xFFE4D6, light: 0, temperature: 473 },
-  { key: 'reek', name: 'Reek', density: 900, tint: 0xA8843A, light: 0, temperature: 293 },
+  { key: 'sulfur_dioxide', name: 'Sulfur Dioxide', density: 900, tint: 0xA8843A, light: 0, temperature: 293 },
   { key: 'rime', name: 'Rime', density: 2200, tint: 0xCFEFFF, light: 0, temperature: 263 },
   { key: 'argent', name: 'Argent', density: 8000, tint: 0x9AA4B4, light: 0, temperature: 293 },
   { key: 'moonwater_condensate', name: 'Moonwater Condensate', density: 5500, tint: 0xD8D0FF, light: 0, temperature: 293 },
-  { key: 'vitriol_condensate', name: 'Vitriol Condensate', density: 6500, tint: 0xC8D86A, light: 0, temperature: 293 },
+  { key: 'sulfuric_acid_mist', name: 'Sulfuric Acid Mist', density: 6500, tint: 0xC8D86A, light: 0, temperature: 293 },
   { key: 'vermilion_condensate', name: 'Vermilion Condensate', density: 9000, tint: 0xC8302C, light: 0, temperature: 293 },
   { key: 'quicksilver_condensate', name: 'Quicksilver Condensate', density: 10000, tint: 0xC8CED6, light: 0, temperature: 293 }
 ]
@@ -40,7 +40,7 @@ StartupEvents.registry('fluid', e => {
       .type(t => t.density(g.density).temperature(g.temperature)).displayName(g.name)
   })
   // Made by reactions, or settled out of a condensate. Quicksilver is in faetouched_metals.js.
-  e.create('faetouched:vitriol', 'thin').tint(0xC8D86A).displayName('Vitriol')
+  e.create('faetouched:sulfuric_acid', 'thin').tint(0xC8D86A).displayName('Sulfuric Acid')
   e.create('faetouched:moonwater', 'thin').tint(0xD8D0FF).displayName('Moonwater')
   e.create('faetouched:vermilion', 'thick').tint(0xC8302C).displayName('Vermilion')
 })
@@ -48,6 +48,24 @@ StartupEvents.registry('fluid', e => {
 StartupEvents.registry('item', e => {
   e.create('faetouched:beaked_mask').displayName('Beaked Mask').maxStackSize(1)
   e.create('faetouched:safety_lamp').displayName("Sapper's Safety Lamp").maxStackSize(1)
+})
+
+// What was saved before January 2027 holds these under their old names: worlds, tanks, buckets, filters. The game follows an alias
+// wherever it looks something up by name, so old things become the new ones as they load.
+StartupEvents.registry('fluid', () => {
+  var Registries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+  var Id = Java.loadClass('net.minecraft.resources.ResourceLocation')
+  var once = (registry, from, to) => registry.addAlias(Id.parse('faetouched:' + from), Id.parse('faetouched:' + to))
+  var gases = { firedamp: 'methane', reek: 'sulfur_dioxide', vitriol_condensate: 'sulfuric_acid_mist' }
+  Object.keys(gases).forEach(old => {
+    once(Registries.FLUID, old, gases[old])
+    once(Registries.FLUID, 'flowing_' + old, 'flowing_' + gases[old])
+    once(Registries.BLOCK, old + '_cloud', gases[old] + '_cloud')
+  })
+  once(Registries.FLUID, 'vitriol', 'sulfuric_acid')
+  once(Registries.FLUID, 'flowing_vitriol', 'flowing_sulfuric_acid')
+  once(Registries.BLOCK, 'vitriol', 'sulfuric_acid')
+  once(Registries.ITEM, 'vitriol_bucket', 'sulfuric_acid_bucket')
 })
 
 if (GAS_ON) {

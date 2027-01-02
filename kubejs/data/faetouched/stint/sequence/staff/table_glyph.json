@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "harvest": false,
+  "steps": [
+    {
+      "id": "trace",
+      "type": "stint:trace",
+      "needs": {
+        "type": "cantrip:staff_takes",
+        "glyph": "faetouched:l1",
+        "face": {
+          "type": "heddle:target_number",
+          "name": "side"
+        },
+        "subject": "workpiece"
+      },
+      "settings": {
+        "path": {
+          "type": "stint:side",
+          "lines": [
+            [
+              [
+                -0.04,
+                -0.2
+              ],
+              [
+                0.04,
+                0
+              ],
+              [
+                -0.04,
+                0.2
+              ]
+            ]
+          ]
+        },
+        "tolerance": 0.025,
+        "complete": 0.85,
+        "look": {
+          "guide_colour": 4280887858,
+          "stroke_colour": 4294941732,
+          "width": 0.018
+        }
+      }
+    }
+  ],
+  "yield": [
+    {
+      "run": {
+        "type": "cantrip:carve_glyph",
+        "glyph": "faetouched:l1",
+        "face": {
+          "type": "heddle:target_number",
+          "name": "side"
+        },
+        "subject": "workpiece"
+      }
+    }
+  ]
+}

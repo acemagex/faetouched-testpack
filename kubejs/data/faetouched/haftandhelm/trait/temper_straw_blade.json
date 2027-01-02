@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "name": "haft.faetouched.trait.temper_straw_blade",
+  "places": "blade",
+  "when": {
+    "type": "qualia:quale_is",
+    "quale": "anneal:temper",
+    "exactly": "straw",
+    "carrier": "item"
+  },
+  "lasts": {
+    "edge": 0.75
+  },
+  "damage": 1.1
+}

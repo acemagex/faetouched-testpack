@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "entities": [
+    "minecraft:sheep"
+  ],
+  "spawn_types": [
+    "natural"
+  ],
+  "outcome": {
+    "type": "if",
+    "condition": {
+      "type": "chance",
+      "probability": 0.05
+    },
+    "then": {
+      "type": "qualia:set_quale",
+      "quale": "faetouched:textile_grade",
+      "carrier": "entity",
+      "value": "fine"
+    }
+  }
+}

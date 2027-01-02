@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "faetouched:seeping_silt"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#faetouched:clam_seas",
+  "features": "faetouched:methane_pocket",
+  "step": "vegetal_decoration"
+}

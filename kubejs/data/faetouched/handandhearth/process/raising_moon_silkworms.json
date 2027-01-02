@@ -25,21 +25,153 @@
       "doses": [
         {
           "name": "fed",
-          "gains": 0.001,
+          "gains": 0.003,
           "eats": "leaves",
           "right": {
-            "min": 12
+            "min": 36
+          }
+        },
+        {
+          "name": "hungry",
+          "gains": [
+            {
+              "add": 1,
+              "short_of": "leaves"
+            }
+          ],
+          "right": {
+            "max": 600
           }
         }
       ],
       "goes": {
-        "right": "cocoon"
+        "right": "fine_cocoon",
+        "too_much": "hungry_worm"
       },
       "look": {
         "model": "faetouched:heddle_prop/moon_silkworm"
       },
       "lift": {
-        "too_little": "refused"
+        "too_little": "refused",
+        "right": "refused",
+        "too_much": "refused"
+      }
+    },
+    {
+      "name": "hungry_worm",
+      "doses": [
+        {
+          "name": "fed",
+          "gains": 0.003,
+          "eats": "leaves",
+          "carries": true,
+          "right": {
+            "min": 36
+          }
+        },
+        {
+          "name": "hungry",
+          "gains": [
+            {
+              "add": 1,
+              "short_of": "leaves"
+            }
+          ],
+          "right": {
+            "max": 5400
+          }
+        }
+      ],
+      "goes": {
+        "right": "cocoon",
+        "too_much": "starved_worm"
+      },
+      "look": {
+        "model": "faetouched:heddle_prop/moon_silkworm"
+      },
+      "lift": {
+        "too_little": "refused",
+        "right": "refused",
+        "too_much": "refused"
+      }
+    },
+    {
+      "name": "starved_worm",
+      "doses": [
+        {
+          "name": "fed",
+          "gains": 0.003,
+          "eats": "leaves",
+          "carries": true,
+          "right": {
+            "min": 36
+          }
+        }
+      ],
+      "goes": {
+        "right": "poor_cocoon"
+      },
+      "look": {
+        "model": "faetouched:heddle_prop/moon_silkworm"
+      },
+      "lift": {
+        "too_little": "refused",
+        "right": "refused"
+      }
+    },
+    {
+      "name": "fine_cocoon",
+      "machines": false,
+      "doses": [
+        {
+          "name": "steamed",
+          "gains": [
+            {
+              "add": 1,
+              "when": {
+                "steam": "any"
+              }
+            }
+          ],
+          "right": {
+            "min": 100
+          }
+        }
+      ],
+      "goes": {
+        "right": "fine_loose"
+      },
+      "lift": {
+        "too_little": {
+          "item": "faetouched:moon_cocoon",
+          "run": {
+            "type": "qualia:set_quale",
+            "quale": "faetouched:textile_grade",
+            "value": "fine"
+          }
+        },
+        "right": {
+          "item": "faetouched:moon_cocoon",
+          "run": {
+            "type": "qualia:set_quale",
+            "quale": "faetouched:textile_grade",
+            "value": "fine"
+          }
+        }
+      }
+    },
+    {
+      "name": "fine_loose",
+      "drops": true,
+      "lift": {
+        "right": {
+          "item": "faetouched:moon_cocoon",
+          "run": {
+            "type": "qualia:set_quale",
+            "quale": "faetouched:textile_grade",
+            "value": "fine"
+          }
+        }
       }
     },
     {
@@ -68,27 +200,17 @@
         "too_little": {
           "item": "faetouched:moon_cocoon",
           "run": {
-            "type": "qualia:set_quale_from_number",
+            "type": "qualia:set_quale",
             "quale": "faetouched:textile_grade",
-            "carrier": "item",
-            "number": {
-              "type": "qualia:quale",
-              "quale": "faetouched:textile_grade",
-              "carrier": "item"
-            }
+            "value": "plain"
           }
         },
         "right": {
           "item": "faetouched:moon_cocoon",
           "run": {
-            "type": "qualia:set_quale_from_number",
+            "type": "qualia:set_quale",
             "quale": "faetouched:textile_grade",
-            "carrier": "item",
-            "number": {
-              "type": "qualia:quale",
-              "quale": "faetouched:textile_grade",
-              "carrier": "item"
-            }
+            "value": "plain"
           }
         }
       }
@@ -100,14 +222,64 @@
         "right": {
           "item": "faetouched:moon_cocoon",
           "run": {
-            "type": "qualia:set_quale_from_number",
+            "type": "qualia:set_quale",
             "quale": "faetouched:textile_grade",
-            "carrier": "item",
-            "number": {
-              "type": "qualia:quale",
-              "quale": "faetouched:textile_grade",
-              "carrier": "item"
+            "value": "plain"
+          }
+        }
+      }
+    },
+    {
+      "name": "poor_cocoon",
+      "machines": false,
+      "doses": [
+        {
+          "name": "steamed",
+          "gains": [
+            {
+              "add": 1,
+              "when": {
+                "steam": "any"
+              }
             }
+          ],
+          "right": {
+            "min": 100
+          }
+        }
+      ],
+      "goes": {
+        "right": "poor_loose"
+      },
+      "lift": {
+        "too_little": {
+          "item": "faetouched:moon_cocoon",
+          "run": {
+            "type": "qualia:set_quale",
+            "quale": "faetouched:textile_grade",
+            "value": "poor"
+          }
+        },
+        "right": {
+          "item": "faetouched:moon_cocoon",
+          "run": {
+            "type": "qualia:set_quale",
+            "quale": "faetouched:textile_grade",
+            "value": "poor"
+          }
+        }
+      }
+    },
+    {
+      "name": "poor_loose",
+      "drops": true,
+      "lift": {
+        "right": {
+          "item": "faetouched:moon_cocoon",
+          "run": {
+            "type": "qualia:set_quale",
+            "quale": "faetouched:textile_grade",
+            "value": "poor"
           }
         }
       }

@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "name": "haft.faetouched.trait.temper_straw_head",
+  "places": "head",
+  "when": {
+    "type": "qualia:quale_is",
+    "quale": "anneal:temper",
+    "exactly": "straw",
+    "carrier": "item"
+  },
+  "lasts": {
+    "edge": 0.75
+  },
+  "mining_speed": 1.1
+}

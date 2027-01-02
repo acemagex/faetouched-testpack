@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "says": "The fae clam and its strand (knowledge/gameplay/textiles-sea-silk.md). Placeholder numbers. At each of the game's random ticks (68 seconds apart on average) a clam takes one layer of gas from the cell under the block it sits on and grows one block of strand, or at the top of the water one byssus. Where it finds no gas it misses. plain_from and poor_from: misses in one strand from which its byssus is no better than that. highest: blocks of strand at most. Read as the game starts.",
+  "gas": "faetouched:methane",
+  "plain_from": 1,
+  "poor_from": 3,
+  "highest": 64
+}

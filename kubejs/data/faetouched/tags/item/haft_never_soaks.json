@@ -4,6 +4,10 @@
     {
       "id": "faetouched:haft_sea_silk",
       "required": false
+    },
+    {
+      "id": "faetouched:sea_silk",
+      "required": false
     }
   ]
 }

@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "faetouched:pattern_pickaxe_head"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "faetouched:haft_pickaxe_head"
+    }
+  ],
+  "metal": "anneal:iron",
+  "blank": "anneal:blade_blank",
+  "look": "faetouched:haft_pickaxe_head",
+  "pattern": "faetouched:pattern_pickaxe_head",
+  "result": {
+    "item": "faetouched:haft_pickaxe_head"
+  },
+  "blows": 18,
+  "chill": 20,
+  "burn": {
+    "limit": 100,
+    "warn": 40,
+    "leaves": [
+      {
+        "item": "minecraft:iron_nugget",
+        "count": 3
+      }
+    ]
+  },
+  "crack": {
+    "limit": 4,
+    "warn": 3,
+    "leaves": [
+      {
+        "item": "minecraft:iron_nugget",
+        "count": 9
+      }
+    ]
+  },
+  "forging": {
+    "heats": 2,
+    "per_heat": 0.1,
+    "per_crack": 0.15,
+    "burnt": 0.4
+  },
+  "quench": {
+    "soft": 0.3,
+    "warp": 0.3
+  },
+  "finish": {
+    "neoforge:conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "qualia"
+      }
+    ],
+    "type": "sequence",
+    "outcomes": [
+      {
+        "type": "qualia:set_quale_from_score",
+        "quale": "anneal:forging",
+        "carrier": "item"
+      },
+      {
+        "type": "qualia:set_quale_from_number",
+        "quale": "anneal:temper",
+        "carrier": "item",
+        "number": {
+          "type": "sum",
+          "terms": [
+            {
+              "type": "anneal:temper"
+            },
+            1
+          ]
+        }
+      },
+      {
+        "type": "qualia:set_quale_from_number",
+        "quale": "anneal:purity",
+        "carrier": "item",
+        "number": {
+          "type": "anneal:purity"
+        }
+      }
+    ]
+  }
+}

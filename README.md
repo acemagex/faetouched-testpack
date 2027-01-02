@@ -12,7 +12,7 @@ A self-updating test copy of [Faetouched](https://github.com/acemagex/Faetouched
 3. Click OK. A "Faetouched (test)" instance appears.
 4. Launch it. Before the game starts, a small packwiz window downloads the mods (about 650 MB the first time). Then the game starts.
 
-**Use 8 GB of memory.** The instance asks for 10 GB, and 8 is enough, above all on a computer with 16 GB: right-click the instance, **Edit** > **Settings** > **Java**, and set the maximum to 8192 MB. With less than 16 GB, set about half your RAM (at least 6 GB).
+**Memory.** A new instance asks for 8 GB. One from before January 2, 2027 still asks for 10, and 8 is enough: right-click the instance, **Edit** > **Settings** > **Java**, and set the maximum to 8192 MB. With less than 16 GB, set about half your RAM (at least 6 GB).
 
 ## What you see at first
 
@@ -21,6 +21,24 @@ All of this is known and harmless:
 - **"Welcome using Immersive Portals mod!"** comes before the main menu, on four pages. Click **I know** on each.
 - **Red warnings in the chat** when a world opens say that Immersive Portals may not get along with Create, the Twilight Forest and some other mods. You can ignore them.
 - **A screen from BCLib** may ask about fixes and a backup when you open a world again. Let it apply its fixes.
+
+## The castle (optional)
+
+Instead of the title menu, the game can begin in a castle you walk around in. Its door leads into your worlds. It is new, and switched off until you want it:
+
+1. In the title menu, click **Mods**, pick **Wicket** and click **Config**.
+2. Switch on **Begin in the castle instead of the title menu**, and close the game.
+3. Start it again. The first time, a page asks about Minecraft's terms, because the castle runs on Minecraft's own server program, on your computer alone. Accept them, or play without the castle.
+
+The castle takes about 3 GB of memory on top of the game's. On a computer with 16 GB, do three things first:
+
+- Close your browser and other big programs.
+- Set the instance to 5120 MB.
+- On the same **Config** page, set **Free memory it needs to start, in MB** to 3000.
+
+If there isn't enough memory for the castle, the title menu comes as always, with a line that says so. If there isn't enough for the castle and your world together, the castle closes and the world opens with the usual loading screen.
+
+Escape leads from the castle to your worlds, servers and options. To be rid of it, switch it off in the same place.
 
 ## Updates
 

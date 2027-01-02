@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "steps": [
+    {
+      "id": "carve",
+      "type": "stint:carve",
+      "on_fail": "fail_stint",
+      "fail_text": "nock.stave.spoiled",
+      "needs": {
+        "type": "heddle:item_is",
+        "item": "#nock:scrapers",
+        "reason": "nock.stave.knife"
+      },
+      "settings": {
+        "resolution": 16,
+        "guide": {
+          "pattern": "nock:rough_bow"
+        }
+      }
+    }
+  ],
+  "yield": [
+    {
+      "run": {
+        "type": "nock:rough_out",
+        "evenness": {
+          "type": "if",
+          "condition": {
+            "type": "qualia:quale_is",
+            "quale": "pollard:soundness",
+            "at_least": "clear"
+          },
+          "then": 0.3
+        }
+      }
+    },
+    {
+      "run": {
+        "type": "qualia:set_quale",
+        "quale": "pollard:soundness",
+        "value": "plain"
+      }
+    }
+  ],
+  "remains": {
+    "items": [
+      {
+        "id": "minecraft:stick",
+        "count": 2
+      }
+    ],
+    "consume": true
+  }
+}

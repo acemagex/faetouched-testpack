@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "faetouched:rotting_wrack",
+      "required": false
+    },
+    {
+      "id": "faetouched:wasting_wrack",
+      "required": false
+    },
+    {
+      "id": "faetouched:spent_wrack",
+      "required": false
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "format": 1,
   "order": 200,
-  "gas": "faetouched:reek",
+  "gas": "faetouched:sulfur_dioxide",
   "with": [
     {
       "gas": "faetouched:steam"
@@ -15,7 +15,7 @@
   "consume": 8,
   "consume_other": 4,
   "result": {
-    "gas": "faetouched:vitriol_condensate",
+    "gas": "faetouched:sulfuric_acid_mist",
     "layers": "same"
   }
 }

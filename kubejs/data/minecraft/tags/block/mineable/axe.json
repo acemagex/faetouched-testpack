@@ -1,10 +1,6 @@
 {
   "values": [
     {
-      "id": "faetouched:cantrip_workstation",
-      "required": false
-    },
-    {
       "id": "faetouched:cantrip_staff_stand",
       "required": false
     },

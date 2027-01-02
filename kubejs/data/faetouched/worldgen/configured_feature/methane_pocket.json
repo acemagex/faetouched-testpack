@@ -1,0 +1,98 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "faetouched:seeping_silt"
+    }
+  ],
+  "type": "effluvia:pocket",
+  "config": {
+    "gas": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "faetouched:methane_cloud",
+        "Properties": {
+          "layers": "8"
+        }
+      }
+    },
+    "filled": 0.5,
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 4
+    },
+    "height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 3
+    },
+    "wall": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:clay"
+      }
+    },
+    "floor": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "faetouched:blackened_silt"
+      }
+    },
+    "spread": 0.35,
+    "litter": {
+      "state": {
+        "type": "minecraft:weighted_state_provider",
+        "entries": [
+          {
+            "weight": 4,
+            "data": {
+              "Name": "faetouched:rotting_wrack"
+            }
+          },
+          {
+            "weight": 2,
+            "data": {
+              "Name": "faetouched:wasting_wrack"
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "Name": "faetouched:spent_wrack"
+            }
+          }
+        ]
+      },
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 3,
+        "max_inclusive": 6
+      }
+    },
+    "seep": {
+      "state": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "faetouched:seeping_silt"
+        }
+      },
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 2,
+        "max_inclusive": 3
+      }
+    },
+    "host": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "faetouched:fae_clam",
+        "Properties": {
+          "waterlogged": "true",
+          "open": "true",
+          "age": "0"
+        }
+      }
+    }
+  }
+}

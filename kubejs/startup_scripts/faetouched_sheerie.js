@@ -148,6 +148,27 @@ global.sheerieUncaught = (event, player, target) => {
   if (global.sheerieGlow(target) <= 0) event.setCanceled(true)
 }
 
+// A jar with a Sheerie lights the ground round whoever holds it, like a torch (the author, 2027-01-01). LambDynamicLights asks this for each jar in
+// a hand, on the player's computer. A file of its own can't say it: each jar keeps its creature's ID, so no two are equal.
+global.sheerieIsHeld = (stack, content) => {
+  let held = stack.get(content), kept = held == null ? null : held.getDataUnsafe()
+  // a fish is kept as its bucket, which has no such data
+  return kept != null && typeof kept.getTag == 'function' && String(kept.getTag().getString('id')) == 'faetouched:sheerie'
+}
+global.sheerieLantern = () => {
+  let Predicate = Java.loadClass('net.minecraft.advancements.critereon.ItemPredicate$Builder')
+  let Part = Java.loadClass('net.minecraft.advancements.critereon.ItemSubPredicate'), Parts = Java.loadClass('net.minecraft.advancements.critereon.ItemSubPredicates')
+  let Source = Java.loadClass('dev.lambdaurora.lambdynlights.api.item.ItemLightSource'), Luminance = Java.loadClass('dev.lambdaurora.lambdynlights.api.item.ItemLuminance')
+  let Register = Java.loadClass('dev.lambdaurora.lambdynlights.api.item.ItemLightSourceManager$OnRegister')
+  let content = Java.loadClass('net.mehvahdjukaar.supplementaries.reg.ModComponents').MOB_HOLDER_CONTENT.get()
+  // Java.cast, since both methods take a generic type, which Java forgets: nothing else tells Rhino what the function is to become
+  let isHeld = Java.cast(Part, stack => global.sheerieIsHeld(stack, content))
+  let match = Predicate.item().of([Item.of('supplementaries:jar').getItem()]).withSubPredicate(Parts.CUSTOM_DATA, isHeld).build()
+  let event = Java.loadClass('dev.lambdaurora.lambdynlights.LambDynLights').get().itemLightSourceManager().onRegisterEvent()
+  // asked again at each joined world and each reload of the resources, so this is done once
+  event.register(event.defaultPhaseId(), Java.cast(Register, context => context.register(new Source(match, Luminance.of(SHEERIE_JAR.glow)))))
+}
+
 // Only now, on one thread and with every mod loaded. At the top of a startup script the text 'highest' has KubeJS go through
 // all classes that register things, while other threads still load them: they can wait for each other for ever, and the game never starts
 // (a test client on 2026-12-30, with FramedBlocks; minecraft/kubejs/AGENTS.md).
@@ -155,6 +176,10 @@ StartupEvents.postInit(() => {
   NativeEvents.onEvent('net.neoforged.neoforge.event.entity.EntityJoinLevelEvent', event => global.sheerieJoins(event))
   NativeEvents.onEvent('highest', 'net.neoforged.neoforge.event.entity.player.AttackEntityEvent', event => global.sheerieUncaught(event, event.getEntity(), event.getTarget())) // kubejs-lint-ignore getEntity: the event's own
   NativeEvents.onEvent('highest', 'net.neoforged.neoforge.event.entity.player.PlayerInteractEvent$EntityInteract', event => global.sheerieUncaught(event, event.getEntity(), event.getTarget())) // kubejs-lint-ignore getEntity: the event's own
+  if (Platform.isClientEnvironment() && Platform.isLoaded('lambdynlights')) {
+    // without it a jar in the hand is dark, as before, and nothing else changes
+    try { global.sheerieLantern() } catch (err) { console.warn('A Sheerie in a held jar gives no light: ' + err) }
+  }
 })
 
 StartupEvents.registry('entity_type', event => {

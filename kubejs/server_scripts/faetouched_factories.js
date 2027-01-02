@@ -129,8 +129,8 @@ if (FACTORIES_ON) {
     var missing = factoryMissing(machine), it = FACTORY_FILE.bone_works, data = machine.getCustomData()
     if (missing != null) { player.tell(Text.of('The Bone Works is not whole. ' + missing).yellow()); return }
     var tier = Number(data.getInt(FACTORY_TIER)), better = Number(data.getInt(FACTORY_BETTER))
-    player.tell(Text.of('The Bone Works stands, with ' + FACTORY_FILE.fillers[tier].name + ' fillers: ' + it.raw_per_charge + ' bones give '
-      + factoryYield(it, tier) + ' bone meal.' + (better > 0 ? ' ' + better + ' of its fillers are better, which helps once all are.' : '')).green())
+    player.tell(Text.of('The Bone Works stands, with ' + FACTORY_FILE.fillers[tier].name + ' parts: ' + it.raw_per_charge + ' bones give '
+      + factoryYield(it, tier) + ' bone meal.' + (better > 0 ? ' ' + better + ' of its parts are better, which helps once all are.' : '')).green())
   })
 
   // The ports by hand: a click with goods puts them in, one with an empty hand takes out what lies there.
@@ -162,6 +162,15 @@ if (FACTORIES_ON) {
   MBDMachineEvents.onUseWithoutItem(BONE_WORKS + '_intake', function (e) { factoryPort(e.event, ['raw', 'charge'], ['raw']) })
   MBDMachineEvents.onUseWithoutItem(BONE_WORKS + '_outlet', function (e) { factoryPort(e.event, [], ['product']) })
 
+  // The pack's guide book (client_scripts/faetouched_factory_guide.js), or null: Faetouched Fixes brings it, and may be older or
+  // have it switched off.
+  var factoryGuideBook = function () {
+    if (!Platform.isLoaded('patchouli')) return null
+    var books = Java.loadClass('vazkii.patchouli.common.book.BookRegistry').INSTANCE.books, found = null
+    books.forEach(function (id, book) { if (String(id) == 'faetouched:guide') found = book.getBookItem() })
+    return found
+  }
+
   // /faetouched_factory kit: everything for one Bone Works.
   ServerEvents.commandRegistry(function (e) {
     var Commands = e.commands
@@ -175,7 +184,9 @@ if (FACTORIES_ON) {
         player.give(Item.of(FACTORY_FILE.bone_works.raw, 64))
         player.give(Item.of('create:creative_motor'))
         player.give(Item.of('create:cogwheel'))
-        ctx.source.sendSystemMessage(Text.of('A schematic of the Bone Works, all its blocks, ' + frame.slots + ' fillers of each tier, 64 bones, and a motor with a cogwheel for the back.'))
+        var book = factoryGuideBook()
+        if (book != null) player.give(book)
+        ctx.source.sendSystemMessage(Text.of('A schematic of the Bone Works, all its blocks, ' + frame.slots + ' parts of each tier for the open places, 64 bones, and a motor with a cogwheel for the back' + (book == null ? '.' : ', and the guide book.')))
         return 1
       })))
   })

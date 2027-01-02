@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "name": "haft.faetouched.trait.temper_blue_head",
+  "places": "head",
+  "when": {
+    "type": "qualia:quale_is",
+    "quale": "anneal:temper",
+    "exactly": "blue",
+    "carrier": "item"
+  },
+  "lasts": {
+    "edge": 1.3333
+  },
+  "mining_speed": 0.95
+}

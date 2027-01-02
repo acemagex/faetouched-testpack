@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "quale": "faetouched:textile_grade",
+  "on": {
+    "entities": [
+      "minecraft:sheep"
+    ]
+  },
+  "fleece": [
+    {
+      "when": {
+        "exactly": "poor"
+      },
+      "colourise": {
+        "paler": 8
+      }
+    },
+    {
+      "when": {
+        "exactly": "fine"
+      },
+      "colourise": {
+        "paler": -6
+      },
+      "thicker": 1
+    }
+  ]
+}

@@ -72,6 +72,18 @@ if (Platform.isLoaded('handandhearth')) {
   })
 }
 
+// The thistle that grows wild (data/faetouched/worldgen/, biome tag wild_thistle_lands), a flower of the game's own: making land runs no script.
+// It is there whatever mods are: a feature that names a block which is missing keeps every world from loading.
+StartupEvents.registry('block', function (event) {
+  event.createCustom('faetouched:wild_thistle', function () {
+    var Flower = Java.loadClass('net.minecraft.world.level.block.FlowerBlock')
+    var Like = Java.loadClass('net.minecraft.world.level.block.state.BlockBehaviour$Properties')
+    var Blocks = Java.loadClass('net.minecraft.world.level.block.Blocks')
+    var Effects = Java.loadClass('net.minecraft.world.effect.MobEffects')
+    return new Flower(Effects.REGENERATION, 4, Like.ofFullCopy(Blocks.DANDELION))
+  })
+})
+
 // Thistle, and the silk its down is woven into. The down is a gas (faetouched_gases.js), so without Effluvia there is no thistle.
 //   thistle 0 to 2 -> 3, ripe -> silvered, where it stands long enough in still air
 // Growing in a fan's wind it withers. What the wind does to a ripe one is server_scripts/faetouched_thistledown.js's; every number is

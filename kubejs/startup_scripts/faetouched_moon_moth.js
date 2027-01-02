@@ -2,7 +2,7 @@
 // author's to make. Here is its body; what it does is its tree's (data/faetouched/instinct/moon_moth.tree.json, played by Instinct).
 // Where it comes by itself, and what it lays: server_scripts/faetouched_moon_moth.js. Every number: data/faetouched/moon_moth.json.
 
-// Those that have just begun to lay. The server script sees to them in the same tick, and empties it: a startup script can write no grade.
+// Those that have just begun to lay. The server script sees to them in the same tick, and empties it.
 global.moonMothsLaying = new (Java.loadClass('java.util.ArrayList'))()
 
 if (Platform.isLoaded('entityjs') && Platform.isLoaded('handandhearth')) {
